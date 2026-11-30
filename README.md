@@ -7,7 +7,7 @@ half-remembered word lives in [`database/`](database/) as one JSON file, validat
 push — so the lore cannot quietly contradict itself, and a machine can hand any of it to a
 reader, a game, or a language model.
 
-**v3.11.0 · 1045 entities · all cross-references resolving**
+**v3.12.0 · 1046 entities · all cross-references resolving**
 
 | | |
 |---|---|

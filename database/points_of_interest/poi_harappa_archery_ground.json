@@ -1,0 +1,15 @@
+{
+  "id": "poi_harappa_archery_ground",
+  "type": "point_of_interest",
+  "epochs": ["epoch_post_cataclysm"],
+  "canon": "primary",
+  "sources": ["Owner-approved Pinaka and Gandiv Milestone 1 plan"],
+  "name": "Archery Ground",
+  "field_map": "field_map_twins",
+  "kind": "settlement",
+  "terrain": ["settlement"],
+  "arrival": "A gate beside the shaded courtyard opens onto a broad yard with reed targets.",
+  "description": "A practice ground beside Harappa's shaded courtyard, with reed targets and room to walk around them.",
+  "discoveries": [],
+  "npcs": []
+}
