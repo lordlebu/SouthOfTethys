@@ -40,7 +40,8 @@
     "poi_dune_windbreak",
     "poi_reedwright_bank",
     "poi_nesting_cove",
-    "poi_northwest_cave_camp"
+    "poi_northwest_cave_camp",
+    "poi_harappa_archery_ground"
   ],
   "neighbours": [
     "field_map_aravali",

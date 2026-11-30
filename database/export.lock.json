@@ -5,7 +5,7 @@
     "flora": 113,
     "regions": 8,
     "field_maps": 5,
-    "points_of_interest": 53,
+    "points_of_interest": 54,
     "npcs": 41,
     "happenings": 36,
     "sayings": 33,
@@ -15,9 +15,9 @@
     "vocabulary": 10
   },
   "sha256": {
-    "canon.lock.json": "45d37578778e8fc8d7ac65ef4ae7aafdd2e983c828af665077c30404538128f1",
-    "knowledge.json": "97577f770f607d816f502864a437651fcaec0d2a8aa275a62d8362caef9b03d9",
-    "places.json": "5662b2ad19e5a5a6d112896074a60f5867c943190657f5ea2b47e31c22674e2e",
-    "species.json": "25a1fc4695e280a0257335c481ef65c94aaa8855e246fde04481055625a59ef3"
+    "canon.lock.json": "c741c183b8c1c96d5ddeee48d39c3fefdfef038c113fbeaa84ee3aa4420b65e3",
+    "knowledge.json": "534ef487929941b53f2a5dbfbc52ec30e4e208265f8e31b77d2868c8b3e26367",
+    "places.json": "02739869c3ca844d4915153eba5ac7065e243db35f6d723ad281c30f8394febe",
+    "species.json": "6f3eaa8ec6dadf66cea31efa71143d8fa87d67ec90d0425a31169fea3293d001"
   }
 }

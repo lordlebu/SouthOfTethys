@@ -1,5 +1,5 @@
 {
-  "version": "3.11.0",
+  "version": "3.12.0",
   "description": "SouthOfTethys canonical entity index",
   "counts": {
     "artifacts": 6,
@@ -16,7 +16,7 @@
     "mythology": 11,
     "npcs": 41,
     "places": 112,
-    "points_of_interest": 53,
+    "points_of_interest": 54,
     "regions": 8,
     "sayings": 33,
     "settlements": 2,
@@ -1009,6 +1009,7 @@
       "poi_gate_court",
       "poi_glass_scar",
       "poi_grit_mill",
+      "poi_harappa_archery_ground",
       "poi_harappa_court",
       "poi_harappa_station",
       "poi_herders_terraces",
