@@ -1,0 +1,34 @@
+{
+  "id": "field_map_meru_foothills",
+  "type": "field_map",
+  "name": "Meru Foothills",
+  "region": "region_meru_foothills",
+  "seed_biomes": [
+    "hills",
+    "mountains",
+    "plains",
+    "forest"
+  ],
+  "scale": "small",
+  "relief": "plateau",
+  "points_of_interest": [
+    "poi_meru_base_camp",
+    "poi_meru_west_habitat",
+    "poi_meru_east_habitat",
+    "poi_meru_north_lookout",
+    "poi_meru_west_clearing",
+    "poi_meru_east_clearing"
+  ],
+  "neighbours": [],
+  "arrives_at": "poi_meru_base_camp",
+  "arrival": "The shelters below Meru face a shared hearth. One track goes west into pale stone. Another runs east under the hill.",
+  "notes": "The expedition map covers the southern approach and the surviving western and eastern foothill habitats. It includes a view of the northern scar. No present-day inter-regional route has been established here.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "poi_meru_west_habitat",
+  "type": "point_of_interest",
+  "name": "Western Foothill Habitat",
+  "field_map": "field_map_meru_foothills",
+  "kind": "eco_site",
+  "stands": "high",
+  "terrain": [
+    "hills",
+    "mountains"
+  ],
+  "description": "Pale shelves of broken stone hold a few pockets of soil.",
+  "arrival": "The west path rises onto an open shelf. A few green stalks are visible between the rocks, close to the ground.",
+  "notes": "One of two protected Soma observation sites in the foothills.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ],
+  "discoveries": [
+    "discovery_meru_western_stalks"
+  ]
+}

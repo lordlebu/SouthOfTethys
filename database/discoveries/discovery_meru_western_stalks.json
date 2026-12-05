@@ -1,0 +1,26 @@
+{
+  "id": "discovery_meru_western_stalks",
+  "type": "discovery",
+  "name": "Stalks on the Western Shelf",
+  "discipline": "botany",
+  "found_at": [
+    "poi_meru_west_habitat"
+  ],
+  "levels": [
+    {
+      "prompt": "Look into the shallow cracks where the loose stone comes to rest.",
+      "entry": "A few low green stalks rise from a crack in the open shelf. The sections meet at dark joints, and the plant has almost no leaves."
+    },
+    {
+      "entry": "There is more bare shelf than soil here. The shrubs are scattered where the stone has caught a little grit."
+    }
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ]
+}

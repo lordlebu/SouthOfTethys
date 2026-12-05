@@ -1,0 +1,22 @@
+{
+  "id": "poi_meru_east_clearing",
+  "type": "point_of_interest",
+  "name": "East Path Clearing",
+  "field_map": "field_map_meru_foothills",
+  "kind": "travel_node",
+  "stands": "low",
+  "terrain": [
+    "plains"
+  ],
+  "description": "Short grass opens out on a level bench off the east path.",
+  "arrival": "The path stays above the clearing. There is space to stop together and get out of the wind.",
+  "notes": "An open stopping place east of Base Camp. Shelters are temporary when a party pitches here.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ]
+}

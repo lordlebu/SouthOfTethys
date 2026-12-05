@@ -1,0 +1,19 @@
+{
+  "id": "region_meru_foothills",
+  "type": "region",
+  "name": "Meru Foothills",
+  "continent": "jambhudweepa",
+  "bestiary_region": "narmada-vindhya",
+  "biomes": [
+    "hills",
+    "mountains",
+    "plains",
+    "forest"
+  ],
+  "notes": "The inhabited foothills below Meru on Jambhudweepa. The old chart locates the mountain in the Age of Machinery. No extent or present-day coordinates are established here.",
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ]
+}

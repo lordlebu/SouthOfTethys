@@ -1,0 +1,26 @@
+{
+  "id": "poi_meru_east_habitat",
+  "type": "point_of_interest",
+  "name": "Eastern Foothill Habitat",
+  "field_map": "field_map_meru_foothills",
+  "kind": "eco_site",
+  "stands": "high",
+  "terrain": [
+    "hills",
+    "mountains"
+  ],
+  "description": "Shaded cracks open between stones on the eastern slope.",
+  "arrival": "The stones on this side keep their shade longer. Green joints show in a narrow crack where a little grit has collected.",
+  "notes": "One of two protected Soma observation sites in the foothills.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ],
+  "discoveries": [
+    "discovery_meru_eastern_stalks"
+  ]
+}
