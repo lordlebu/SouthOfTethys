@@ -2,7 +2,7 @@
   "description": "What canon's exported surface hashes to. Written by utils/check_export_boundary.py --update, and updated deliberately when a lore change is meant to reach the game.",
   "counts": {
     "fauna": 235,
-    "flora": 113,
+    "flora": 114,
     "regions": 9,
     "field_maps": 6,
     "points_of_interest": 60,
@@ -15,9 +15,9 @@
     "vocabulary": 10
   },
   "sha256": {
-    "canon.lock.json": "c21ff5118bdf3e9840e7fc3b39419eba931a5af69fe68b3af50542d1c69e4fe6",
+    "canon.lock.json": "e6f538b5b5b718965fcbfc57f6399c6b9290fa3451c795b24aa26c94d5e1b8fe",
     "knowledge.json": "14069a83cf1f2599e2677e5357ddbeaf6d7ed6359ffecd65b12d854079c0c0cd",
-    "places.json": "a23fe9c6a775188aacd0e6fcc02b3c9ffe215497de8628b30723705ed5433613",
-    "species.json": "fbdf6866a7cc8d28d6827089270bc1f90bb9af1bf29dbba11e2a920b3d522cd2"
+    "places.json": "897cb25690b085637555a1774420f0be902107a9144d1155867bd0c31bf95a07",
+    "species.json": "c1739d84842d4599b4cebe7f441a09142a0bdb5ace3613c0ab03f0a1af45fce8"
   }
 }
