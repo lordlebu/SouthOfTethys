@@ -1837,6 +1837,16 @@ the original S2 tree while the approved Meru S2B and S2C code and art were still
 byte. Both repositories now require verification of the published PR diff, exact-head CI and the
 post-merge main tree. Use the checklist in [AGENTS.md](../AGENTS.md#implementation-handoff-integrity).
 
+## The Soma party walks south to Meru — settled 2026-12-05
+
+The owner placed Aravali at the northern end of Jambhudweep, Narmada in the central region, and
+Mount Meru south of the island’s midpoint. Ila’s party makes the interim journey on foot, starting
+at The Rail-Head and arriving at Mount Meru Base Camp. The account gives a direction and two
+places for this expedition. It establishes no measured distance, railway service or public route.
+
+The game owns the provisional clock costs. The narrated foot journey uses five in-game days per
+leg. A twelve-hour railway leg is a provisional gameplay target for separate S4 approval.
+
 ## Security
 
 Two Hugging Face tokens were exposed during setup and must be treated as burned: one pasted
