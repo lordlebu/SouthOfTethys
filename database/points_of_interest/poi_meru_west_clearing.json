@@ -1,0 +1,22 @@
+{
+  "id": "poi_meru_west_clearing",
+  "type": "point_of_interest",
+  "name": "West Path Clearing",
+  "field_map": "field_map_meru_foothills",
+  "kind": "travel_node",
+  "stands": "low",
+  "terrain": [
+    "plains"
+  ],
+  "description": "A level patch of grass lies beyond the edge of the west path.",
+  "arrival": "There is room here to set down bags and leave the path clear. A low run of stones cuts the wind.",
+  "notes": "An open stopping place west of Base Camp. Shelters are temporary when a party pitches here.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ]
+}

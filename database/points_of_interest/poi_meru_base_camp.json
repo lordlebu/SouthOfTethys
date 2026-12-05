@@ -1,0 +1,22 @@
+{
+  "id": "poi_meru_base_camp",
+  "type": "point_of_interest",
+  "name": "Mount Meru Base Camp",
+  "field_map": "field_map_meru_foothills",
+  "kind": "settlement",
+  "stands": "low",
+  "terrain": [
+    "plains"
+  ],
+  "description": "Felt shelters and a shared hearth stand at the foot of two paths.",
+  "arrival": "Stones weigh down the shelter ropes. The path west climbs over pale scree, and the one east follows the shade. Both come back to this hearth.",
+  "notes": "The expedition headquarters on the southern approach. The camp is an assembly and resting place for visitors to the foothills.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ]
+}

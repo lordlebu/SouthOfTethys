@@ -1,0 +1,23 @@
+{
+  "id": "poi_meru_north_lookout",
+  "type": "point_of_interest",
+  "name": "North Scar Lookout",
+  "field_map": "field_map_meru_foothills",
+  "kind": "wilderness",
+  "stands": "high",
+  "terrain": [
+    "hills",
+    "mountains"
+  ],
+  "description": "A foothill shelf overlooks the breaks in Meru’s upper north face.",
+  "arrival": "Both foothill paths reach this shelf. Beyond it the rock breaks away. From here you can see where the old slope ended.",
+  "notes": "A viewpoint from the foothills. The former habitat, dig itself and summit lie beyond the playable map. The cause of the Shattering is unestablished.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ]
+}

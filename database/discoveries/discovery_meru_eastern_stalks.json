@@ -1,0 +1,26 @@
+{
+  "id": "discovery_meru_eastern_stalks",
+  "type": "discovery",
+  "name": "Stalks in the Eastern Shade",
+  "discipline": "botany",
+  "found_at": [
+    "poi_meru_east_habitat"
+  ],
+  "levels": [
+    {
+      "prompt": "Look along the shaded side of the break in the rock.",
+      "entry": "The same green joints show in a shaded crack. Here the stems lean out over the little soil the rock has held."
+    },
+    {
+      "entry": "Shade changes where the stems can be seen. The useful comparison is how little ground both sides have left for them."
+    }
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Soma Expedition Stage S1 owner-approved design",
+    "place_mount_meru"
+  ]
+}
