@@ -163,6 +163,21 @@
       ],
       "description": "Whether the species can be met (`encounter`), only mentioned in passing (`flavour`), or exists in the record alone (`lore`)."
     },
+    "encounter_sites": {
+      "type": "object",
+      "description": "Restricts a species to authored habitats, outside ambient biome encounters.",
+      "required": ["field_map", "points_of_interest"],
+      "properties": {
+        "field_map": { "type": "string", "pattern": "^field_map_" },
+        "points_of_interest": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^poi_" },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
     "rarity": {
       "type": "string",
       "enum": [
