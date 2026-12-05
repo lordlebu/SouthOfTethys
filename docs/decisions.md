@@ -1829,6 +1829,14 @@ then a small expansion. The first batch adds two residents, three places and six
 through existing schemas and discoveries; future work can extend it without a new
 progression system. Canon v3.7.0 records these additions.
 
+## Implementation handoff integrity
+
+On 5 December 2026, game [PR #298](https://github.com/lordlebu/4000BCESaraswathy/pull/298) merged
+the original S2 tree while the approved Meru S2B and S2C code and art were still local.
+[PR #299](https://github.com/lordlebu/4000BCESaraswathy/pull/299) recovered those files byte for
+byte. Both repositories now require verification of the published PR diff, exact-head CI and the
+post-merge main tree. Use the checklist in [AGENTS.md](../AGENTS.md#implementation-handoff-integrity).
+
 ## Security
 
 Two Hugging Face tokens were exposed during setup and must be treated as burned: one pasted
