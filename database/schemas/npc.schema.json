@@ -105,6 +105,50 @@
         "type": "string"
       }
     },
+    "soma_expedition": {
+      "type": "object",
+      "description": "Ila’s optional invitation and narrated foot transfer for the Meru field party.",
+      "required": [
+        "invitation",
+        "meru",
+        "preparation",
+        "outbound",
+        "inbound"
+      ],
+      "properties": {
+        "invitation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "meru": {
+          "type": "string",
+          "minLength": 1
+        },
+        "preparation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "outbound": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "inbound": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "additionalProperties": false
+    },
     "notes": {
       "type": "string"
     },
