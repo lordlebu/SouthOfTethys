@@ -116,6 +116,39 @@
         "inbound"
       ],
       "properties": {
+        "vigil": {
+          "type": "object",
+          "required": [
+            "introduction",
+            "keeping",
+            "dawn",
+            "noon",
+            "dusk"
+          ],
+          "properties": {
+            "introduction": {
+              "type": "string",
+              "minLength": 1
+            },
+            "keeping": {
+              "type": "string",
+              "minLength": 1
+            },
+            "dawn": {
+              "type": "string",
+              "minLength": 1
+            },
+            "noon": {
+              "type": "string",
+              "minLength": 1
+            },
+            "dusk": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        },
         "permission": { "type": "string", "minLength": 1 },
         "invitation": {
           "type": "string",
