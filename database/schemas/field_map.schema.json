@@ -83,6 +83,36 @@
       },
       "description": "field_map ids reachable from here, forming the overworld's travel graph."
     },
+    "rail_services": {
+      "type": "array",
+      "description": "Passenger services centred on this map. Ordered stations anchor to existing points of interest without adding to ordinary road travel or map placement. The game owns timetable and capacity.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "vehicle", "description", "stations"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^rail_service_[a-z0-9_]+$" },
+          "name": { "type": "string", "minLength": 1 },
+          "vehicle": { "type": "string", "pattern": "^vehicle_[a-z0-9_]+$" },
+          "description": { "type": "string", "minLength": 1 },
+          "stations": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "name", "anchor", "description"],
+              "properties": {
+                "id": { "type": "string", "pattern": "^station_[a-z0-9_]+$" },
+                "name": { "type": "string", "minLength": 1 },
+                "anchor": { "type": "string", "pattern": "^poi_[a-z0-9_]+$" },
+                "description": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        }
+      }
+    },
     "epochs": {
       "type": "array",
       "items": {

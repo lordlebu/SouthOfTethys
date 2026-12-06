@@ -574,6 +574,7 @@ def main() -> int:
             errors.append(f"{path.name}: no `scientific`")
 
     # --- a map is left from its own cart points ------------------------------------
+    rail_service_ids = set()
     for eid, (path, payload) in entities.items():
         if path.parent.name != "field_maps":
             continue
@@ -589,6 +590,26 @@ def main() -> int:
         arrives = payload.get("arrives_at")
         if arrives and arrives not in own:
             errors.append(f"{path.name}: arrives at {arrives}, which is not on this map")
+
+        for service in payload.get("rail_services") or []:
+            service_id = service.get("id")
+            if service_id in rail_service_ids:
+                errors.append(f"{path.name}: duplicate rail service {service_id}")
+            rail_service_ids.add(service_id)
+            stations = service.get("stations") or []
+            station_ids = set()
+            if stations and stations[0].get("anchor") not in own:
+                errors.append(f"{path.name}: rail service {service_id} must start on its defining map")
+            for station in stations:
+                station_id = station.get("id")
+                if station_id in station_ids:
+                    errors.append(f"{path.name}: duplicate station {station_id} on {service_id}")
+                station_ids.add(station_id)
+                anchor_id = station.get("anchor")
+                anchor = entities.get(anchor_id, (None, {}))[1]
+                anchor_map = entities.get(anchor.get("field_map"), (None, {}))[1]
+                if anchor.get("type") != "point_of_interest" or anchor_id not in (anchor_map.get("points_of_interest") or []):
+                    errors.append(f"{path.name}: station {station_id} has no placed anchor {anchor_id}")
 
         # The opening's sayings must be sayings, and ones meant for an opening. The reference walk
         # would resolve the id; it cannot see a fireside line pressed into the first minute.
