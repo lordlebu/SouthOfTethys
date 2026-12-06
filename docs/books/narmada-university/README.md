@@ -45,3 +45,6 @@ All nineteen individuals in the Nine Houses register are mortal political actors
 
 ## Reclamation authoring register
 Volumes IX–XII explicitly identify their principal epoch as proposed Deep Antiquity. [Volume XII's editorial extraction register](12-reclamation-of-jambhudweepa.md#editorial-extraction-register-out-of-universe) holds fourteen draft event JSON blocks, reciprocal-edge instructions for existing events and manual character update proposals following [AUTHORING.md](../../../database/AUTHORING.md). Run the ingestion utility in read-only mode before any future approved database changes. No database files are modified by these manuscripts.
+
+## Proposed field expedition (Volume XIII)
+[The Hidden Valley of Meru and the Guardians of Soma](13-hidden-valley-of-meru.md) follows the established Meru foothills inquiry into a possible later mountain expedition, exploring the Gandharva custodians, Mariçi's undated judgment by Indra, the survival of Soma and the responsibility of returning safely. The hidden sanctuary and its inhabitants are proposed, not verified discoveries. The existing foothill journey, glass-herbalist custom and structured canon remain unchanged; the Pinaka & Gandiv handoff is narrative only.
