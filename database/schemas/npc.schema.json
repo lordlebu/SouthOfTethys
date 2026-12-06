@@ -116,6 +116,7 @@
         "inbound"
       ],
       "properties": {
+        "permission": { "type": "string", "minLength": 1 },
         "invitation": {
           "type": "string",
           "minLength": 1
