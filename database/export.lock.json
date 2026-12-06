@@ -15,9 +15,9 @@
     "vocabulary": 10
   },
   "sha256": {
-    "canon.lock.json": "e6f538b5b5b718965fcbfc57f6399c6b9290fa3451c795b24aa26c94d5e1b8fe",
+    "canon.lock.json": "a6a7f43b3a84ee3ec0fe85348c983a7fdb4b66f1bc9596ed01880f3d5123dfb9",
     "knowledge.json": "14069a83cf1f2599e2677e5357ddbeaf6d7ed6359ffecd65b12d854079c0c0cd",
-    "places.json": "897cb25690b085637555a1774420f0be902107a9144d1155867bd0c31bf95a07",
+    "places.json": "1fe7e30e6eab9bc15cf1546872ab060881fcf29e5e4dc2179a66173f1d43f775",
     "species.json": "c1739d84842d4599b4cebe7f441a09142a0bdb5ace3613c0ab03f0a1af45fce8"
   }
 }
