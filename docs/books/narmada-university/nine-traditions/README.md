@@ -13,6 +13,10 @@ The direct precedents are [The Chronicle of Convergence](../harappan-convergence
 3. [Age of Machinery — comparative political gazetteer](12-age-of-machinery-gazetteer.md)
 4. [The Two Thousand and Two Hundred Years — continuous chronology, whale blimps and sky-island minerals](13-two-thousand-two-hundred-years.md)
 
+## Companion historical testimony
+
+- [The Mountain That Flew — the inheritance of the ancients](15-the-mountain-that-flew.md): proposed account of Garudasaur ascension, aerial rediscovery and Jaher Era's private ancestry; manuscript only, not a structured canon amendment.
+
 ## Histories of existing nations
 1. [Harappan–Lothal Industrial Union](states/01-harappan-lothal.md)
 2. [Narmada Academic Republic](states/02-narmada.md)
