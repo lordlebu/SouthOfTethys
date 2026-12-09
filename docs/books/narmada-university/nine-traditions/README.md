@@ -17,6 +17,8 @@ The direct precedents are [The Chronicle of Convergence](../harappan-convergence
 
 - [The Mountain That Flew — the inheritance of the ancients](15-the-mountain-that-flew.md): proposed account of Garudasaur ascension, aerial rediscovery and Jaher Era's private ancestry; manuscript only, not a structured canon amendment.
 
+- [The Fall of the House of Four Marbles](16-the-fall-of-four-marbles.md): Jaher Era's civil movement, the decline of aerial mining and the proposed Plateau Station memorial; manuscript only.
+
 ## Histories of existing nations
 1. [Harappan–Lothal Industrial Union](states/01-harappan-lothal.md)
 2. [Narmada Academic Republic](states/02-narmada.md)
