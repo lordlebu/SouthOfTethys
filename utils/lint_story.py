@@ -630,6 +630,7 @@ def main() -> int:
     # painting, the way, and who sees you off. The reference walk resolves the vehicle and the
     # keeper; what it cannot see is a road to a map that is not a neighbour, a neighbour with no
     # road, a keeper who is not at a cart point, or the two ends describing two different roads.
+    private_by_pair = {}
     roads_by_pair = {}
     for eid, (path, payload) in entities.items():
         if path.parent.name != "field_maps":
@@ -650,10 +651,14 @@ def main() -> int:
             expected_art = "journey-" + "-".join(e.replace("field_map_", "") for e in ends)
             if road.get("art") != expected_art:
                 errors.append(f"{path.name}: the road to {to} should be painted as {expected_art}, not {road.get('art')}")
+            private_by_pair.setdefault(tuple(ends), []).append(frozenset(road.get("private_expedition_vehicles", [])))
             roads_by_pair.setdefault(tuple(ends), []).append((path.name, road.get("by")))
         for missing in sorted(neighbours - reached):
             errors.append(f"{path.name}: no road to {missing}, which is a neighbour")
     for pair, ends in roads_by_pair.items():
+        permissions = private_by_pair[pair]
+        if any(permissions) and (len(permissions) != 2 or permissions[0] != permissions[1]):
+            errors.append(f"{pair}: private expedition vehicles must agree at both ends")
         if len({by for _, by in ends}) > 1:
             errors.append(f"{' and '.join(n for n, _ in ends)}: the road between them is travelled by {', '.join(sorted({str(b) for _, b in ends}))} -- one road, one way of going")
 

@@ -1853,3 +1853,11 @@ Two Hugging Face tokens were exposed during setup and must be treated as burned:
 into chat, one printed unmasked by an inspection script I wrote. **Confirm both are revoked.**
 
 `.gitignore:14` covers `.env.*`, verified, so `.env.local` is not tracked.
+
+## Private expeditions on the old river road · 14 December 2026
+
+The owner authorized private Gorur Gari expeditions in both directions between
+the Camp in the Kilns at Lothal and the Caravan Ground at North Dwarka.
+The Elephantbird passenger service retains its keeper, vehicle and illustrated
+crossing. The separate private permission allows the party to explore the road
+on playable maps. It grants no access on other roads or waterways.

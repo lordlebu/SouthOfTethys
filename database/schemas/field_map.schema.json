@@ -235,7 +235,7 @@
     },
     "roads": {
       "type": "array",
-      "description": "The roads off this map, one for each neighbour: what carries the traveller, the painting of the road, two or three lines of what the way is like, and the line the cart point's keeper says as you go. The owner's ruling of 1 October 2026 (Roads and Hands, phase 4): a crossing is a short journey told in cards, never a playable map and never film. The game owns the pacing and the time it takes; canon says only what the road is.\n\nA road is stated from both ends, and the two must agree on the vehicle and the painting -- it is one road.",
+      "description": "The roads off this map, one for each neighbour: what carries the traveller, the painting of the road, two or three lines of what the way is like, and the line the cart point's keeper says as you go. The owner's ruling of 1 October 2026 (Roads and Hands, phase 4): a public crossing is a short journey told in cards. Separately authorized private expeditions can be playable. The game owns the pacing and the time it takes; canon says only what the road is.\n\nA road is stated from both ends, and the two must agree on the vehicle and the painting -- it is one road.",
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -245,6 +245,11 @@
             "type": "string",
             "pattern": "^field_map_[a-z0-9_]+$",
             "description": "The neighbour this road reaches. Must be one of `neighbours`."
+          },
+          "private_expedition_vehicles": {
+            "description": "Game vehicle IDs authorized for independent expeditions on this road in both directions. Omission permits none. The by field names the public service.",
+            "type": "array", "uniqueItems": true, "minItems": 1,
+            "items": { "type": "string", "pattern": "^vehicle_[a-z0-9_]+$" }
           },
           "by": {
             "type": "string",
