@@ -74,7 +74,16 @@
       "keeper": {
         "npc": "npc_twin_stationkeeper",
         "line": "The way is open. Come back when you like."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_harappa_station",
+          "organizers": [
+            "npc_twin_stationkeeper"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_rail_head"
     },
     {
       "to": "field_map_lothal",
@@ -87,7 +96,16 @@
       "keeper": {
         "npc": "npc_twin_landingkeeper",
         "line": "The way is open. Come back when you like."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_twin_landing",
+          "organizers": [
+            "npc_twin_landingkeeper"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_lothal_camp"
     }
   ]
 }

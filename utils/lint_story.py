@@ -605,9 +605,17 @@ def main() -> int:
                 if station_id in station_ids:
                     errors.append(f"{path.name}: duplicate station {station_id} on {service_id}")
                 station_ids.add(station_id)
+                platform = entities.get(station.get("platform"), (None, {}))[1]
+                master = entities.get(station.get("master"), (None, {}))[1]
                 anchor_id = station.get("anchor")
                 anchor = entities.get(anchor_id, (None, {}))[1]
                 anchor_map = entities.get(anchor.get("field_map"), (None, {}))[1]
+                if (platform.get("field_map") != anchor.get("field_map") or
+                        platform.get("id") not in anchor_map.get("points_of_interest", []) or
+                        platform.get("kind") != "travel_node" or master.get("role") != "station master" or
+                        master.get("id") not in platform.get("npcs", []) or
+                        platform.get("id") not in master.get("found_at", [])):
+                    errors.append(f"{path.name}: invalid platform or master for {station_id}")
                 if anchor.get("type") != "point_of_interest" or anchor_id not in (anchor_map.get("points_of_interest") or []):
                     errors.append(f"{path.name}: station {station_id} has no placed anchor {anchor_id}")
 
@@ -644,6 +652,19 @@ def main() -> int:
             if to not in neighbours:
                 errors.append(f"{path.name}: a road to {to}, which is not a neighbour")
             keeper = (road.get("keeper") or {}).get("npc")
+            reverse = entities.get(to, (None, {}))[1].get("roads", [])
+            if road.get("arrival_poi") not in {site["poi"] for back in reverse if back["to"] == eid
+                                               for site in back.get("departures", [])}:
+                errors.append(f"{path.name}: missing reciprocal arrival for {to}")
+            offers = road.get("departures", [])
+            if keeper not in {npc for site in offers for npc in site["organizers"]}:
+                errors.append(f"{path.name}: keeper missing from departures to {to}")
+            for site in offers:
+                point = site["poi"]
+                if (point not in cart_points or point not in payload["points_of_interest"] or
+                        any(point not in entities.get(npc, (None, {}))[1].get("found_at", [])
+                            for npc in site["organizers"])):
+                    errors.append(f"{path.name}: invalid departure at {point} for {to}")
             keeper_payload = entities.get(keeper, (None, {}))[1] if keeper else {}
             if keeper and not cart_points & set(keeper_payload.get("found_at") or []):
                 errors.append(f"{path.name}: the road to {to} is kept by {keeper}, who is not at a cart point here")

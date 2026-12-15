@@ -67,12 +67,23 @@
       "keeper": {
         "npc": "npc_thrali",
         "line": "The boat goes on the tide, not on you. Get in while it's floating."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_lothal_camp",
+          "organizers": [
+            "npc_thrali"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_rail_head"
     },
     {
       "to": "field_map_dwarka",
       "by": "vehicle_elephantbird_cart",
-      "private_expedition_vehicles": ["vehicle_ox_cart"],
+      "private_expedition_vehicles": [
+        "vehicle_ox_cart"
+      ],
       "art": "journey-dwarka-lothal",
       "prose": [
         "The cart road west follows a river that is no longer there.",
@@ -81,7 +92,16 @@
       "keeper": {
         "npc": "npc_kunch",
         "line": "West? Follow the river that isn't there. The cart knows the way better than I do."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_lothal_camp",
+          "organizers": [
+            "npc_kunch"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_caravan_camp"
     },
     {
       "to": "field_map_narmada",
@@ -94,7 +114,16 @@
       "keeper": {
         "npc": "npc_kunch",
         "line": "Up the scarp, then. Sing on the steep part. The bird likes it, and so will you."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_lothal_camp",
+          "organizers": [
+            "npc_kunch"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_high_camp"
     },
     {
       "to": "field_map_twins",
@@ -107,7 +136,16 @@
       "keeper": {
         "npc": "npc_thrali",
         "line": "North to the twin cities. The river still runs there."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_lothal_camp",
+          "organizers": [
+            "npc_thrali"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_twin_landing"
     }
   ],
   "prologue": {

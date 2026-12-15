@@ -17,7 +17,8 @@
     "poi_meru_east_habitat",
     "poi_meru_north_lookout",
     "poi_meru_west_clearing",
-    "poi_meru_east_clearing"
+    "poi_meru_east_clearing",
+    "poi_station_meru_foothills"
   ],
   "neighbours": [],
   "arrives_at": "poi_meru_base_camp",

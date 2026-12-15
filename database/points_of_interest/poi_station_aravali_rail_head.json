@@ -1,0 +1,23 @@
+{
+  "id": "poi_station_aravali_rail_head",
+  "type": "point_of_interest",
+  "name": "Aravali Passenger Platform",
+  "field_map": "field_map_aravali",
+  "kind": "travel_node",
+  "stands": "low",
+  "terrain": [
+    "plains"
+  ],
+  "description": "The landward passenger platform stands at the Rail-Head beside the older crossing entrance. Its line leaves the shore to the south, separate from the Lodestone Line over the strait.",
+  "arrival": "The shore line runs south. For the islands, take the other track.",
+  "npcs": [
+    "npc_station_aravali_rail_head"
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Meru Passenger Railway, The Rail-Head"
+  ]
+}

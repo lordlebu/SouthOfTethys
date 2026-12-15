@@ -61,7 +61,9 @@
     {
       "to": "field_map_lothal",
       "by": "vehicle_elephantbird_cart",
-      "private_expedition_vehicles": ["vehicle_ox_cart"],
+      "private_expedition_vehicles": [
+        "vehicle_ox_cart"
+      ],
       "art": "journey-dwarka-lothal",
       "prose": [
         "The cart road west follows a river that is no longer there.",
@@ -70,7 +72,16 @@
       "keeper": {
         "npc": "npc_jarro",
         "line": "The road goes the long way. It always did. Sit on the left, out of the wind."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_caravan_camp",
+          "organizers": [
+            "npc_jarro"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_lothal_camp"
     }
   ]
 }

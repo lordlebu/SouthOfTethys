@@ -1,0 +1,28 @@
+{
+  "id": "npc_station_narmada_plateau",
+  "type": "npc",
+  "name": "Varni",
+  "role": "station master",
+  "found_at": [
+    "poi_station_narmada_plateau"
+  ],
+  "language": "maru",
+  "would_settle": false,
+  "knows": [],
+  "lines": [
+    {
+      "text": "We take water here. You have time to find your coach."
+    },
+    {
+      "text": "Wait by the benches. Board at the coach door when the train is ready."
+    }
+  ],
+  "notes": "On duty at the passenger shelter during service. Wears a russet cotton sash.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Meru Passenger Railway, Plateau Station"
+  ]
+}

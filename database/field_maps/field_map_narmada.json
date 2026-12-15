@@ -20,7 +20,8 @@
     "poi_walking_spring",
     "poi_herders_terraces",
     "poi_cloud_stair",
-    "poi_high_camp"
+    "poi_high_camp",
+    "poi_station_narmada_plateau"
   ],
   "neighbours": [
     "field_map_aravali",
@@ -62,7 +63,16 @@
       "keeper": {
         "npc": "npc_marn",
         "line": "North to the shingle. Tell the line-keeper the herders sent you. He'll pretend not to care."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_high_camp",
+          "organizers": [
+            "npc_marn"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_rail_head"
     },
     {
       "to": "field_map_lothal",
@@ -75,7 +85,16 @@
       "keeper": {
         "npc": "npc_marn",
         "line": "Down is quicker than up and harder on the knees. Mind the third turn."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_high_camp",
+          "organizers": [
+            "npc_marn"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_lothal_camp"
     }
   ]
 }
