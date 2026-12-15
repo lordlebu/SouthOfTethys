@@ -11,6 +11,12 @@
   "knows": [],
   "lines": [
     {
+      "text": "See the steps cut into the hillside? We call a terrace khet.",
+      "gives": [
+        "word_maru_khet"
+      ]
+    },
+    {
       "text": "We take water here. You have time to find your coach."
     },
     {

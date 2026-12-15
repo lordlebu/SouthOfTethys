@@ -11,6 +11,12 @@
   "knows": [],
   "lines": [
     {
+      "text": "Hear that struck note? Tan. The note of the road.",
+      "gives": [
+        "word_kia_tan"
+      ]
+    },
+    {
       "text": "The shore line runs south. For the islands, take the other track."
     },
     {

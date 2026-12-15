@@ -6,7 +6,8 @@
   "gloss": "a mist that opens",
   "literal": "the other side's weather",
   "learned_from": [
-    "npc_pell"
+    "npc_pell",
+    "npc_station_meru_foothills"
   ],
   "notes": "Distinguishes the mist that does something from the mist that does not, which is a distinction the University has no vocabulary for and no reason to want.",
   "epochs": [

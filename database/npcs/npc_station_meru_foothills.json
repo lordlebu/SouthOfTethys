@@ -11,6 +11,12 @@
   "knows": [],
   "lines": [
     {
+      "text": "Vaath. That is the mist that opens. Look up when it does.",
+      "gives": [
+        "word_kia_vaath"
+      ]
+    },
+    {
       "text": "Base Camp is up the short path. The train goes back down the mountain."
     },
     {
