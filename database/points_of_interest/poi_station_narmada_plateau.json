@@ -4,9 +4,11 @@
   "name": "Plateau Station",
   "field_map": "field_map_narmada",
   "kind": "travel_node",
-  "stands": "low",
+  "stands": "either",
   "terrain": [
-    "plains"
+    "plains",
+    "settlement",
+    "hills"
   ],
   "description": "The platform sits on the University approach, outside its nine-hall court. Passengers change here while the locomotive takes water.",
   "arrival": "We take water here. You have time to find your coach.",
