@@ -3,6 +3,7 @@
   "type": "point_of_interest",
   "name": "The Camp in the Kilns",
   "field_map": "field_map_lothal",
+  "stationed_vehicles": ["vehicle_ox_cart", "vehicle_elephantbird_cart", "vehicle_coastal_dhow"],
   "kind": "settlement",
   "ruin_of": "settlement_lothal",
   "terrain": [

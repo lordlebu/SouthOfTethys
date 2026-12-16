@@ -10,6 +10,7 @@
   ],
   "name": "The Southern Landing",
   "field_map": "field_map_twins",
+  "stationed_vehicles": ["vehicle_coastal_dhow"],
   "kind": "travel_node",
   "terrain": [
     "coast"

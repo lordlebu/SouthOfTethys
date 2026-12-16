@@ -3,6 +3,7 @@
   "field_map": "field_map_dwarka",
   "id": "poi_caravan_camp",
   "name": "The Caravan Ground",
+  "stationed_vehicles": ["vehicle_ox_cart", "vehicle_elephantbird_cart"],
   "kind": "travel_node",
   "terrain": [
     "desert",

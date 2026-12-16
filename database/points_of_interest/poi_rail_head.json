@@ -3,6 +3,7 @@
   "type": "point_of_interest",
   "name": "The Rail-Head",
   "field_map": "field_map_aravali",
+  "stationed_vehicles": ["vehicle_elephantbird_cart", "vehicle_coastal_dhow"],
   "kind": "settlement",
   "stands": "low",
   "terrain": [

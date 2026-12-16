@@ -3,6 +3,7 @@
   "type": "point_of_interest",
   "name": "The High Camp",
   "field_map": "field_map_narmada",
+  "stationed_vehicles": ["vehicle_elephantbird_cart"],
   "kind": "settlement",
   "stands": "high",
   "terrain": [

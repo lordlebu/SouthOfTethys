@@ -661,6 +661,10 @@ def main() -> int:
                 errors.append(f"{path.name}: keeper missing from departures to {to}")
             for site in offers:
                 point = site["poi"]
+                based = entities.get(point, (None, {}))[1].get("stationed_vehicles", [])
+                for vehicle in [road["by"], *road.get("private_expedition_vehicles", [])]:
+                    if vehicle not in based:
+                        errors.append(f"{path.name}: {vehicle} has no service at {point}")
                 if (point not in cart_points or point not in payload["points_of_interest"] or
                         any(point not in entities.get(npc, (None, {}))[1].get("found_at", [])
                             for npc in site["organizers"])):

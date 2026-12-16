@@ -10,6 +10,7 @@
   ],
   "name": "Harappa Tram Yard",
   "field_map": "field_map_twins",
+  "stationed_vehicles": ["vehicle_elephantbird_cart"],
   "kind": "travel_node",
   "terrain": [
     "settlement"
