@@ -22,13 +22,16 @@ committed.
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import shutil
 import subprocess
 import sys
+from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
+EMBEDDING_REQUIREMENTS = Path(__file__).with_name("embedding-requirements.txt")
 
 # Frontmatter is what makes it a Space rather than a plain repo. `app_port` must match the
 # port the Dockerfile's CMD binds, or the Space builds and then serves nothing.
@@ -90,6 +93,7 @@ COPY = [
     ("services/api/main.py", "services/api/main.py"),
     ("services/api/portal.html", "services/api/portal.html"),
     ("services/api/requirements.txt", "services/api/requirements.txt"),
+    ("services/api/embedding-requirements.txt", "services/api/embedding-requirements.txt"),
     ("services/api/Dockerfile", "Dockerfile"),
     ("vidur_portal/snippet_processor.py", "vidur_portal/snippet_processor.py"),
     ("database", "database"),
@@ -104,6 +108,17 @@ def main() -> int:
     ap.add_argument("--target", choices=("vercel", "space"), default="vercel")
     ap.add_argument("--out", type=Path, default=None)
     args = ap.parse_args()
+
+    for line in EMBEDDING_REQUIREMENTS.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        package, expected = line.split("==")
+        try:
+            installed = version(package)
+        except PackageNotFoundError:
+            installed = "missing"
+        if installed != expected:
+            ap.error(f"{package} is {installed}, expected {expected}. Install services/api/requirements.txt.")
 
     out = args.out or (REPO / f"dist-{args.target}")
     if out.exists():
@@ -126,7 +141,10 @@ def main() -> int:
     # A fresh directory also guarantees the index matches the canon in this bundle, rather
     # than whenever the developer last happened to reindex.
     print("indexing canon into the bundle ...", flush=True)
-    env = {**os.environ, "REPO_DIR": str(out), "CHROMA_PERSIST_DIR": str(out / "storage" / "chroma")}
+    env = {**os.environ, "REPO_DIR": str(out), "CHROMA_PERSIST_DIR": str(out / "storage" / "chroma"),
+           "EMBEDDING_BACKEND": "onnx"}
+    # A deploy bundle must always contain its own local index.
+    env.pop("CHROMA_CLOUD_API_KEY", None)
     result = subprocess.run(
         [sys.executable, str(REPO / "services" / "chroma" / "index_chroma_service.py")],
         env=env, capture_output=True, text=True,
@@ -161,6 +179,7 @@ def main() -> int:
         # project root, not a subdirectory. The Dockerfile is Spaces-only.
         (out / "app.py").write_text(VERCEL_ENTRYPOINT, encoding="utf-8", newline="\n")
         shutil.copy2(REPO / "services" / "api" / "requirements.txt", out / "requirements.txt")
+        shutil.copy2(EMBEDDING_REQUIREMENTS, out / EMBEDDING_REQUIREMENTS.name)
         (out / "vercel.json").write_text(VERCEL_JSON, encoding="utf-8", newline="\n")
         (out / "Dockerfile").unlink(missing_ok=True)
 
@@ -172,17 +191,21 @@ def main() -> int:
         print("ERROR: refusing to leave secrets in the build:", [str(p) for p in leaked])
         return 1
 
+    import chromadb
+
+    collection = chromadb.PersistentClient(path=str(out / "storage" / "chroma")).get_collection(
+        "southoftethys"
+    )
+    chunks = collection.count()
+    revision = (collection.metadata or {}).get("canon_revision")
+    if not chunks or not revision:
+        print("ERROR: the built index has no chunks or canon revision")
+        return 1
+    (out / "index-health.json").write_text(
+        json.dumps({"canon_revision": revision, "indexed_chunks": chunks}) + "\n", encoding="utf-8"
+    )
     files = [p for p in out.rglob("*") if p.is_file()]
     size = sum(p.stat().st_size for p in files) / 1048576
-    chunks = "unknown"
-    try:
-        import chromadb
-
-        chunks = chromadb.PersistentClient(path=str(out / "storage" / "chroma")).get_collection(
-            "southoftethys"
-        ).count()
-    except Exception:
-        pass
 
     print(f"assembled {out.relative_to(REPO) if out.is_relative_to(REPO) else out}")
     print(f"  {len(files)} files, {size:.1f} MB, {chunks} indexed chunks")

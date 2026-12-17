@@ -1,0 +1,4 @@
+# Verified together on Python 3.11. Chroma's ONNX embedder calls
+# Tokenizer.enable_truncation, which is unavailable in newer tokenizer releases.
+chromadb==1.5.9
+tokenizers==0.23.3

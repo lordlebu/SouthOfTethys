@@ -45,6 +45,18 @@ jobs:
       - name: Check playability (can the world be played through?)
         run: python utils/check_playability.py
 
+      - name: Install canon retrieval dependencies
+        run: python -m pip install -r services/api/requirements.txt
+
+      - name: Initialize the ONNX embedder
+        run: python services/api/smoke_retrieval.py
+
+      - name: Build and smoke-test the Vercel bundle
+        run: |
+          bundle="$RUNNER_TEMP/canon-vercel"
+          python services/api/build_deploy.py --target vercel --out "$bundle"
+          python services/api/smoke_retrieval.py --bundle "$bundle"
+
       - name: Regenerate timeline from database/events
         run: python utils/generate_timeline.py
 
