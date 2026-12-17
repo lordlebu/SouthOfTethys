@@ -58,7 +58,7 @@
       "art": "journey-aravali-narmada",
       "prose": [
         "North off the plateau by the herders' track, down through grass that gets shorter every hour.",
-        "Then shingle, a strait, and a line of trestles striding out over the water."
+        "At the foot of the track stands the Rail-Head. Beyond it the trestles stride out over the strait."
       ],
       "keeper": {
         "npc": "npc_marn",
@@ -79,8 +79,8 @@
       "by": "vehicle_elephantbird_cart",
       "art": "journey-lothal-narmada",
       "prose": [
-        "Past the last of the delta the ground starts to rise, and keeps rising.",
-        "The road up the scarp is the only part of the plateau anyone built, and it was built well."
+        "The cart takes the third turn of the scarp road at a walk. Far below, the delta shines through the haze.",
+        "On level ground again, the bird quickens its pace at the smell of the cooking fires in Lothal."
       ],
       "keeper": {
         "npc": "npc_marn",

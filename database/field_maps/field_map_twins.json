@@ -68,8 +68,8 @@
       "by": "vehicle_elephantbird_cart",
       "art": "journey-aravali-twins",
       "prose": [
-        "The Saraswati runs through green banks in a country of sand.",
-        "The two cities come into view on opposite banks, with a road and railway between them."
+        "The cart heads south from Harappa. The green banks of the Saraswati fall away behind you.",
+        "The road ends on the shingle beside the Rail-Head, where the iron line runs out over the strait."
       ],
       "keeper": {
         "npc": "npc_twin_stationkeeper",
@@ -90,8 +90,8 @@
       "by": "vehicle_coastal_dhow",
       "art": "journey-lothal-twins",
       "prose": [
-        "The Saraswati runs through green banks in a country of sand.",
-        "The two cities come into view on opposite banks, with a road and railway between them."
+        "The dhow slips away from the landing. The two cities shrink to a single smudge on the riverbank.",
+        "At Lothal the boatman ships his oar and lets the tide carry you the last few yards."
       ],
       "keeper": {
         "npc": "npc_twin_landingkeeper",

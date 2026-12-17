@@ -107,8 +107,8 @@
       "by": "vehicle_coastal_dhow",
       "art": "journey-aravali-lothal",
       "prose": [
-        "Out of the delta on a sewn-plank boat, the shore going grey behind you.",
-        "By afternoon two islands hang above the sea ahead, and nobody on board remarks on it."
+        "The dhow casts off below the Rail-Head. The two hanging islands slip astern.",
+        "By afternoon the shore has broken into a dozen muddy channels. The boatman knows which one leads to Lothal."
       ],
       "keeper": {
         "npc": "npc_hesh",
@@ -129,12 +129,12 @@
       "by": "vehicle_elephantbird_cart",
       "art": "journey-aravali-narmada",
       "prose": [
-        "North off the plateau by the herders' track, down through grass that gets shorter every hour.",
-        "Then shingle, a strait, and a line of trestles striding out over the water."
+        "The cart turns south from the landward Rail-Head. Behind you the trestles dwindle to a thread across the strait.",
+        "The herders' track climbs through taller grass until the tents of the High Camp come into view."
       ],
       "keeper": {
         "npc": "npc_hesh",
-        "line": "The cart for the plateau waits at the far end. It waits longer than the line does."
+        "line": "The cart for Narmada waits here at the Rail-Head, on the landward side. It waits longer than the line does."
       },
       "departures": [
         {
