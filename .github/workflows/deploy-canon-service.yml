@@ -76,11 +76,11 @@ jobs:
         run: |
           for i in 1 2 3 4 5 6; do
             if curl -fsS --max-time 30 https://south-of-tethys-canon.vercel.app/health |
-              python -c 'import json, sys; live = json.load(sys.stdin); expected = json.load(open("dist-vercel/index-health.json")); print("Live index:", live.get("canon_revision"), live.get("indexed_chunks"), "Expected:", expected); sys.exit(not (live.get("chroma") and all(live.get(key) == value for key, value in expected.items())))'
+              python -c 'import json, sys; live = json.load(sys.stdin); expected = json.load(open("dist-vercel/index-health.json")); print("Live index:", {key: live.get(key) for key in expected}, "Expected:", expected); sys.exit(not (live.get("chroma") and all(live.get(key) == value for key, value in expected.items())))'
             then
               exit 0
             fi
             sleep 20
           done
-          echo "The live index does not match the canon revision and chunk count in the deployed bundle."
+          echo "The live index does not match the source SHA, canon revision and chunk count in the deployed bundle."
           exit 1

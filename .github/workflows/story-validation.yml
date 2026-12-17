@@ -46,7 +46,9 @@ jobs:
         run: python utils/check_playability.py
 
       - name: Install canon retrieval dependencies
-        run: python -m pip install -r services/api/requirements.txt
+        run: |
+          python -m pip install -r services/api/requirements.txt
+          python -m pip check
 
       - name: Initialize the ONNX embedder
         run: python services/api/smoke_retrieval.py

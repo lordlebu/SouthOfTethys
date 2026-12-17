@@ -458,11 +458,12 @@ def portal() -> HTMLResponse:
 @app.get("/health")
 def health() -> dict:
     """Enough for the game to decide whether to offer the feature at all."""
-    count = revision = None
+    count = revision = source_sha = None
     try:
         collection = vidur._get_collection()
         if collection is not None:
             revision = (collection.metadata or {}).get("canon_revision")
+            source_sha = (collection.metadata or {}).get("source_sha")
             count = collection.count()
     except Exception:
         count = None
@@ -471,6 +472,7 @@ def health() -> dict:
         "chroma": count is not None,
         "indexed_chunks": count,
         "canon_revision": revision,
+        "source_sha": source_sha,
         "collection": vidur.COLLECTION_NAME,
         # The model actually used for /ask, which is not the portal's once CANON_LLM is set.
         # Reporting vidur.MODEL_HF here said GPT-2 while Llama was doing the writing.

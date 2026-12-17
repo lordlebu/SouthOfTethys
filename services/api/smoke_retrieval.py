@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import math
 import subprocess
 import sys
 from pathlib import Path
@@ -20,6 +21,8 @@ with TestClient(app) as client:
     health = response.json()
     assert health["chroma"] and expected["indexed_chunks"] > 0, health
     assert all(health.get(key) == value for key, value in expected.items()), health
+    entity_id = client.get("/entities").json()["entities"][0]["id"]
+    assert client.get(f"/entity/{entity_id}").json()["entity"]["id"] == entity_id
     response = client.get("/search", params={"q": "Harappa", "k": 1})
     response.raise_for_status()
     result = response.json()
@@ -38,8 +41,10 @@ def main():
 
     from chromadb.utils.embedding_functions import DefaultEmbeddingFunction
 
-    vectors = DefaultEmbeddingFunction()(["Harappa"])
-    assert len(vectors) == 1 and len(vectors[0]) == 384, "Unexpected ONNX embedding shape"
+    vectors = DefaultEmbeddingFunction()(["Harappa", "Harappa " * 512])
+    assert len(vectors) == 2
+    for vector in vectors:
+        assert len(vector) == 384 and all(map(math.isfinite, vector)), "Invalid ONNX embedding"
     print("ONNX embedder initialized with 384 dimensions")
 
 

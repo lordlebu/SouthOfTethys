@@ -198,11 +198,18 @@ def main() -> int:
     )
     chunks = collection.count()
     revision = (collection.metadata or {}).get("canon_revision")
-    if not chunks or not revision:
-        print("ERROR: the built index has no chunks or canon revision")
+    index = json.loads((out / "database/index.json").read_text(encoding="utf-8"))
+    if not chunks or chunks < sum(index["counts"].values()) or not revision:
+        print("ERROR: the built index has insufficient coverage or no canon revision")
         return 1
+    # Vercel receives a file upload, so identify the checkout in the index itself.
+    source_sha = subprocess.check_output(
+        ["git", "rev-parse", "HEAD"], cwd=REPO, text=True
+    ).strip()
+    collection.modify(metadata={**collection.metadata, "source_sha": source_sha})
+    expected = {"source_sha": source_sha, "canon_revision": revision, "indexed_chunks": chunks}
     (out / "index-health.json").write_text(
-        json.dumps({"canon_revision": revision, "indexed_chunks": chunks}) + "\n", encoding="utf-8"
+        json.dumps(expected) + "\n", encoding="utf-8"
     )
     files = [p for p in out.rglob("*") if p.is_file()]
     size = sum(p.stat().st_size for p in files) / 1048576
