@@ -1,0 +1,34 @@
+{
+  "id": "npc_station_aravali_rail_head",
+  "type": "npc",
+  "name": "Selu",
+  "role": "station master",
+  "found_at": [
+    "poi_station_aravali_rail_head"
+  ],
+  "language": "kia",
+  "would_settle": false,
+  "knows": [],
+  "lines": [
+    {
+      "text": "Hear that struck note? Tan. The note of the road.",
+      "gives": [
+        "word_kia_tan"
+      ]
+    },
+    {
+      "text": "The shore line runs south. For the islands, take the other track."
+    },
+    {
+      "text": "Wait by the benches. Board at the coach door when the train is ready."
+    }
+  ],
+  "notes": "On duty at the passenger shelter during service. Wears a salt-faded blue wrap.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Meru Passenger Railway, The Rail-Head"
+  ]
+}

@@ -101,10 +101,12 @@
             "items": {
               "type": "object",
               "additionalProperties": false,
-              "required": ["id", "name", "anchor", "description"],
+              "required": ["id", "name", "anchor", "platform", "master", "description"],
               "properties": {
                 "id": { "type": "string", "pattern": "^station_[a-z0-9_]+$" },
                 "name": { "type": "string", "minLength": 1 },
+                "platform": { "type": "string", "pattern": "^poi_[a-z0-9_]+$" },
+                "master": { "type": "string", "pattern": "^npc_[a-z0-9_]+$" },
                 "anchor": { "type": "string", "pattern": "^poi_[a-z0-9_]+$" },
                 "description": { "type": "string", "minLength": 1 }
               }
@@ -235,16 +237,27 @@
     },
     "roads": {
       "type": "array",
-      "description": "The roads off this map, one for each neighbour: what carries the traveller, the painting of the road, two or three lines of what the way is like, and the line the cart point's keeper says as you go. The owner's ruling of 1 October 2026 (Roads and Hands, phase 4): a public crossing is a short journey told in cards. Separately authorized private expeditions can be playable. The game owns the pacing and the time it takes; canon says only what the road is.\n\nA road is stated from both ends, and the two must agree on the vehicle and the painting -- it is one road.",
+      "description": "The roads off this map, one for each neighbour: what carries the traveller, the painting of the road, two or three lines of what the way is like, and the line the cart point's keeper says as you go. The owner's ruling of 1 October 2026 (Roads and Hands, phase 4): public and authorized private journeys share departure sites. Overland journeys use playable corridors and maritime crossings retain illustrated passages. The game owns the pacing and the time it takes; canon says only what the road is.\n\nA road is stated from both ends, and the two must agree on the vehicle and the painting -- it is one road.",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["to", "by", "art", "prose", "keeper"],
+        "required": ["to", "by", "art", "prose", "keeper", "departures", "arrival_poi"],
         "properties": {
           "to": {
             "type": "string",
             "pattern": "^field_map_[a-z0-9_]+$",
             "description": "The neighbour this road reaches. Must be one of `neighbours`."
+          },
+          "arrival_poi": { "type": "string", "pattern": "^poi_[a-z0-9_]+$" },
+          "departures": {
+            "type": "array", "minItems": 1, "uniqueItems": true,
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["poi", "organizers"],
+              "properties": {
+                "poi": { "type": "string", "pattern": "^poi_[a-z0-9_]+$" },
+                "organizers": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^npc_[a-z0-9_]+$" } }
+              }
+            }
           },
           "private_expedition_vehicles": {
             "description": "Game vehicle IDs authorized for independent expeditions on this road in both directions. Omission permits none. The by field names the public service.",

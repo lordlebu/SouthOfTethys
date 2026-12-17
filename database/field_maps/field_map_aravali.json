@@ -27,7 +27,8 @@
     "poi_second_line",
     "poi_vedda_ford",
     "poi_quiet_atelier",
-    "poi_nomad_ground"
+    "poi_nomad_ground",
+    "poi_station_aravali_rail_head"
   ],
   "neighbours": [
     "field_map_lothal",
@@ -59,7 +60,8 @@
   "proportion": "portrait",
   "departs_from": [
     "poi_first_pier",
-    "poi_far_landing"
+    "poi_far_landing",
+    "poi_rail_head"
   ],
   "arrives_at": "poi_rail_head",
   "rail_services": [
@@ -69,9 +71,30 @@
       "vehicle": "vehicle_meru_passenger_train",
       "description": "A post-Shattering passenger line on the Jambhudweepa shore, running south from the Rail-Head to the Narmada Plateau and the southern foothills of Meru. A small charcoal-fired steam locomotive draws two teak-framed coaches. Salvaged Age-of-Machinery iron supplies the boiler, wheelsets and paired fixed-gauge rails. Bronze fittings, teak sleepers and basalt ballast keep the grounded line in repair. The locomotive takes water at Narmada. The three station keepers jointly direct the service and can suspend it for repairs. Each station crew inspects and maintains its section of track. The railway workshop at Narmada repairs the train and makes replacement iron running parts and fastenings, bronze fittings and timber coach parts and sleepers.",
       "stations": [
-        { "id": "station_aravali_rail_head", "name": "The Rail-Head", "anchor": "poi_rail_head", "description": "The landward passenger platform stands at the Rail-Head beside the older crossing entrance. Its line leaves the shore to the south, separate from the Lodestone Line over the strait." },
-        { "id": "station_narmada_plateau", "name": "Plateau Station", "anchor": "poi_narmada_university", "description": "The platform sits on the University approach, outside its nine-hall court. Passengers change here while the locomotive takes water." },
-        { "id": "station_meru_foothills", "name": "Meru Foothills Station", "anchor": "poi_meru_base_camp", "description": "The line ends on the level shelf south of Base Camp. A short approach joins the station entrance to the camp." }
+        {
+          "id": "station_aravali_rail_head",
+          "name": "The Rail-Head",
+          "anchor": "poi_rail_head",
+          "description": "The landward passenger platform stands at the Rail-Head beside the older crossing entrance. Its line leaves the shore to the south, separate from the Lodestone Line over the strait.",
+          "platform": "poi_station_aravali_rail_head",
+          "master": "npc_station_aravali_rail_head"
+        },
+        {
+          "id": "station_narmada_plateau",
+          "name": "Plateau Station",
+          "anchor": "poi_narmada_university",
+          "description": "The platform sits on the University approach, outside its nine-hall court. Passengers change here while the locomotive takes water.",
+          "platform": "poi_station_narmada_plateau",
+          "master": "npc_station_narmada_plateau"
+        },
+        {
+          "id": "station_meru_foothills",
+          "name": "Meru Foothills Station",
+          "anchor": "poi_meru_base_camp",
+          "description": "The line ends on the level shelf south of Base Camp. A short approach joins the station entrance to the camp.",
+          "platform": "poi_station_meru_foothills",
+          "master": "npc_station_meru_foothills"
+        }
       ]
     }
   ],
@@ -84,26 +107,44 @@
       "by": "vehicle_coastal_dhow",
       "art": "journey-aravali-lothal",
       "prose": [
-        "Out of the delta on a sewn-plank boat, the shore going grey behind you.",
-        "By afternoon two islands hang above the sea ahead, and nobody on board remarks on it."
+        "The dhow casts off below the Rail-Head. The two hanging islands slip astern.",
+        "By afternoon the shore has broken into a dozen muddy channels. The boatman knows which one leads to Lothal."
       ],
       "keeper": {
         "npc": "npc_hesh",
         "line": "It runs when it runs. Sit down."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_rail_head",
+          "organizers": [
+            "npc_hesh"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_lothal_camp"
     },
     {
       "to": "field_map_narmada",
       "by": "vehicle_elephantbird_cart",
       "art": "journey-aravali-narmada",
       "prose": [
-        "North off the plateau by the herders' track, down through grass that gets shorter every hour.",
-        "Then shingle, a strait, and a line of trestles striding out over the water."
+        "The cart turns south from the landward Rail-Head. Behind you the trestles dwindle to a thread across the strait.",
+        "The herders' track climbs through taller grass until the tents of the High Camp come into view."
       ],
       "keeper": {
         "npc": "npc_hesh",
-        "line": "The cart for the plateau waits at the far end. It waits longer than the line does."
-      }
+        "line": "The cart for Narmada waits here at the Rail-Head, on the landward side. It waits longer than the line does."
+      },
+      "departures": [
+        {
+          "poi": "poi_rail_head",
+          "organizers": [
+            "npc_hesh"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_high_camp"
     },
     {
       "to": "field_map_twins",
@@ -116,7 +157,16 @@
       "keeper": {
         "npc": "npc_hesh",
         "line": "North to the twin cities. The river still runs there."
-      }
+      },
+      "departures": [
+        {
+          "poi": "poi_rail_head",
+          "organizers": [
+            "npc_hesh"
+          ]
+        }
+      ],
+      "arrival_poi": "poi_harappa_station"
     }
   ],
   "firsts": [

@@ -1,0 +1,25 @@
+{
+  "id": "poi_station_narmada_plateau",
+  "type": "point_of_interest",
+  "name": "Plateau Station",
+  "field_map": "field_map_narmada",
+  "kind": "travel_node",
+  "stands": "either",
+  "terrain": [
+    "plains",
+    "settlement",
+    "hills"
+  ],
+  "description": "The platform sits on the University approach, outside its nine-hall court. Passengers change here while the locomotive takes water.",
+  "arrival": "We take water here. You have time to find your coach.",
+  "npcs": [
+    "npc_station_narmada_plateau"
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Meru Passenger Railway, Plateau Station"
+  ]
+}

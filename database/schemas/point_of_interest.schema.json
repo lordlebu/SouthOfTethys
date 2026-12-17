@@ -11,6 +11,12 @@
     "kind"
   ],
   "properties": {
+    "stationed_vehicles": {
+      "description": "Transport based at this departure point. Route permissions, keeper presence and boarding checks still apply. Scheduled trains are supplied by their timetable.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^vehicle_[a-z0-9_]+$" }
+    },
     "id": {
       "type": "string",
       "pattern": "^poi_[a-z0-9_]+$"

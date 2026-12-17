@@ -7,7 +7,8 @@
   "literal": "hollow / hollow-path",
   "learned_from": [
     "npc_kunch",
-    "npc_jarro"
+    "npc_jarro",
+    "npc_station_aravali_rail_head"
   ],
   "notes": "The same root as the word for a cut reed. A length of cane gives one note and only one, so the delta counts intervals in cane rather than in numbers -- two hands of cane is a phrase, and everybody who has walked with Kunch knows roughly how long that is on the road.",
   "epochs": [

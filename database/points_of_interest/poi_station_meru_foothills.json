@@ -1,0 +1,23 @@
+{
+  "id": "poi_station_meru_foothills",
+  "type": "point_of_interest",
+  "name": "Foothills Station",
+  "field_map": "field_map_meru_foothills",
+  "kind": "travel_node",
+  "stands": "low",
+  "terrain": [
+    "plains"
+  ],
+  "description": "The line ends on the level shelf south of Base Camp. A short approach joins the station entrance to the camp.",
+  "arrival": "Base Camp is up the short path. The train goes back down the mountain.",
+  "npcs": [
+    "npc_station_meru_foothills"
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "Meru Passenger Railway, Meru Foothills Station"
+  ]
+}

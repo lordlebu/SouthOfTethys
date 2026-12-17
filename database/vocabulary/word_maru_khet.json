@@ -6,7 +6,8 @@
   "gloss": "terrace",
   "literal": "held water",
   "learned_from": [
-    "npc_marn"
+    "npc_marn",
+    "npc_station_narmada_plateau"
   ],
   "notes": "The word that turns two hundred courses of stone from ornament into engineering. The herders kept the meaning inside the noun for long enough that nobody had to remember it.",
   "epochs": [
