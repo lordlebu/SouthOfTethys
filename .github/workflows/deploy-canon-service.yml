@@ -1,4 +1,4 @@
-# Rebuild the retrieval service and ship it, whenever canon changes.
+# Manual publishing until deployment is verified and the owner approves automatic runs.
 #
 # The index is baked into the deployed bundle rather than built at runtime, which is the right
 # call — a serverless function cannot spend a cold start indexing five hundred files — but it
@@ -13,17 +13,9 @@
 name: Deploy canon service
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'database/**'
-      - 'services/**'
-      - '.github/workflows/deploy-canon-service.yml'
   workflow_dispatch:
 
 concurrency:
-  # A run per canon change, but only the newest matters — the bundle is rebuilt from scratch
-  # each time, so an older one landing after a newer one would be a downgrade.
   group: deploy-canon-service
   cancel-in-progress: true
 

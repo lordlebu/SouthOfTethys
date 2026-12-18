@@ -31,11 +31,23 @@ with TestClient(app) as client:
 """
 
 
+def check_vercel_requirements(bundle: Path) -> None:
+    """Check the deployment root consumed by Vercel, independent of the build environment."""
+    lines = (bundle / "requirements.txt").read_text(encoding="utf-8").splitlines()
+    entries = {line.strip() for line in lines}
+    includes = ("-r", "--requirement", "-c", "--constraint")
+    assert not any(line.startswith(includes) for line in entries), "Unresolved Vercel include"
+    for pin in ("chromadb==1.5.9", "tokenizers==0.23.3"):
+        assert pin in entries, f"Missing Vercel dependency: {pin}"
+    print("Verified self-contained Vercel requirements")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--bundle", type=Path)
     bundle = parser.parse_args().bundle
     if bundle is not None:
+        check_vercel_requirements(bundle)
         subprocess.run([sys.executable, "-c", CHECK_BUNDLE], cwd=bundle, check=True)
         return
 
