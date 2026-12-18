@@ -18,8 +18,8 @@
     "npc_sura",
     "npc_pell"
   ],
-  "description": "Trading twice a day, around a tide that decides when the floor is a floor.",
-  "arrival": "The market runs on the low water and stops on the high, so the day has two mornings and two evenings and everybody's sense of time is bent around it. Prices are quoted in what the tide will allow rather than in what a thing is worth.",
+  "description": "Trading twice a day, on the old tide.",
+  "arrival": "The market opens at low water and shuts at high. The sea has gone, but the day still has two mornings and two evenings. A trader sweeps dust out of the drain before laying out her cloth.",
   "notes": "Where the people are. Deliberately ordinary: the point of Dwarka is that the extraordinary thing is treated as weather.",
   "epochs": [
     "epoch_post_cataclysm"
