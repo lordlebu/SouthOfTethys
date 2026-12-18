@@ -141,10 +141,9 @@ Only `validate`, from `story-validation.yml`, is required. The jobs in `ci.yml` 
 a few others — requiring one would leave a documentation-only pull request pending forever
 rather than failing, which is the worse outcome of the two.
 
-**Merging redeploys.** A push to `main` touching `database/` or `services/` rebuilds the search
-index, deploys it, and then asks the live `/health` whether its index covers canon. That last
-check exists because the service silently served a stale index for two whole field maps while
-reporting itself healthy.
+**Vercel publishing is manual.** Story validation still builds and checks the bundle on pushes
+and pull requests. Run Deploy canon service only with owner authorization. Restore automatic
+publishing only after verified deployment and explicit owner approval.
 
 **That service is also the lore reader.** Its root is a page for people,
 <https://south-of-tethys-canon.vercel.app/>, which shows every entity whole, `notes` included: lore

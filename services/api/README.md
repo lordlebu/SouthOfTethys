@@ -44,9 +44,8 @@ browser specs.
 | `GET /entities` | every entity's id, name and folder, which is what the portal browses |
 | `GET /entity/{id}` | one entity as canon holds it; an unknown id is a 404 before any file is read |
 
-The portal is live at <https://south-of-tethys-canon.vercel.app/> and is redeployed with every canon
-change by `deploy-canon-service.yml`. It is where the lore the game does not ship is read: the game
-carries only what it plays with, under a weight budget, and this carries the rest at no cost to it.
+The portal is live at <https://south-of-tethys-canon.vercel.app/>.
+The game ships only the canon it needs for play. The portal carries the remaining lore.
 It shows every field of every entity, `notes` included, on the owner's ruling.
 
 `GET /search?q=` is the same search as the POST, for the portal, so that the edge can cache it.
@@ -197,12 +196,12 @@ The smoke test requires `place_harappa` as the top result for “Harappa”. Aft
 the workflow checks Chroma availability and compares `source_sha`, `canon_revision` and
 `indexed_chunks` from `/health` with the built `index-health.json`.
 
-For an approved manual deployment only, run
+The builder inlines the shared embedding pins into the root `requirements.txt`. The bundle
+smoke test checks that file for both pins and rejects unresolved includes.
 
-```bash
-cd dist-vercel
-npx vercel deploy --prod
-```
+Publishing is temporarily manual. With owner authorization, dispatch **Deploy canon service**
+on main so the workflow also verifies the live index. Automatic publishing requires a
+successful deployment check and separate owner approval.
 
 Set these on the Vercel project (Settings -> Environment Variables), never as `VITE_*`:
 

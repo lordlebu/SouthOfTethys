@@ -178,8 +178,13 @@ def main() -> int:
         # Vercel loads a top-level `app` from app.py and reads requirements.txt from the
         # project root, not a subdirectory. The Dockerfile is Spaces-only.
         (out / "app.py").write_text(VERCEL_ENTRYPOINT, encoding="utf-8", newline="\n")
-        shutil.copy2(REPO / "services" / "api" / "requirements.txt", out / "requirements.txt")
-        shutil.copy2(EMBEDDING_REQUIREMENTS, out / EMBEDDING_REQUIREMENTS.name)
+        # Vercel's requirements parser rejects pip includes. Inline the shared pins here only.
+        requirements = (out / "services/api/requirements.txt").read_text(encoding="utf-8")
+        pins = EMBEDDING_REQUIREMENTS.read_text(encoding="utf-8").rstrip()
+        (out / "requirements.txt").write_text(
+            requirements.replace(f"-r {EMBEDDING_REQUIREMENTS.name}", pins),
+            encoding="utf-8", newline="\n",
+        )
         (out / "vercel.json").write_text(VERCEL_JSON, encoding="utf-8", newline="\n")
         (out / "Dockerfile").unlink(missing_ok=True)
 
