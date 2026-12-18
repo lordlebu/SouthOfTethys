@@ -1,7 +1,5 @@
 streamlit
 transformers
 flake8
-# Must match the floor in services/chroma/requirements.txt: the portal queries the
-# collection that service builds, using the same PersistentClient API.
-chromadb>=0.5.0
+-r ../services/api/embedding-requirements.txt
 sentence-transformers>=2.2.0

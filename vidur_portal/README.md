@@ -12,7 +12,9 @@ Vidur is a wise seer from Indian mythology, renowned for his remote vision and i
 - Can be integrated with SouthOfTethys or used independently
 
 ## Getting Started
-1. Install requirements: `pip install -r requirements.txt`
+1. From `vidur_portal/` in a full checkout, run `pip install -r requirements.txt`.
+   This includes the same embedding pins as the indexer and API through
+   `../services/api/embedding-requirements.txt`.
 2. Run the app: `streamlit run app.py`
 
 ## Model Management & Integration Strategy

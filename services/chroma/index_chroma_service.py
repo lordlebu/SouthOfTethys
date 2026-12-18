@@ -7,6 +7,7 @@ Persists to CHROMA_PERSIST_DIR or Chroma Cloud when API key is set.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -348,9 +349,12 @@ def main():
 
     files = gather_files(repo_root)
     ids, docs, metadatas = [], [], []
+    sources = {}
 
     for f in files:
-        raw = f.read_text(encoding="utf-8")
+        source = f.read_bytes()
+        sources[f.relative_to(repo_root).as_posix()] = hashlib.sha256(source).hexdigest()
+        raw = source.decode("utf-8")
         payload = None
         if f.suffix == ".json":
             try:
@@ -392,6 +396,8 @@ def main():
 
     if docs:
         collection.add(ids=ids, documents=docs, metadatas=metadatas)
+        revision = hashlib.sha256(json.dumps(sources, sort_keys=True).encode()).hexdigest()
+        collection.modify(metadata={"canon_revision": revision})
         print(
             f"Indexed {len(docs)} chunks from {len(files)} files "
             f"into '{COLLECTION_NAME}'"

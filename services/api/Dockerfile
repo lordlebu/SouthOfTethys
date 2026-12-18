@@ -24,7 +24,7 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app
 
-COPY services/api/requirements.txt /app/services/api/requirements.txt
+COPY services/api/requirements.txt services/api/embedding-requirements.txt /app/services/api/
 RUN pip install --no-cache-dir -r /app/services/api/requirements.txt
 
 # Bake the embedding model in. Retrieval cannot answer a single query without it, so

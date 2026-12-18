@@ -18,8 +18,8 @@ services:
 
   chroma-service:
     build:
-      context: ./services/chroma
-      dockerfile: Dockerfile
+      context: .
+      dockerfile: services/chroma/Dockerfile
     volumes:
       - ./:/app/repo:cached
       - chroma_data:/data/chroma

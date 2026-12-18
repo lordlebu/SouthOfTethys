@@ -13,6 +13,10 @@ Legacy `characters/` and `timeline/` paths are **not** used.
 
 ## Run
 
+Run Compose from the repository root. Both images use that build context so pip can
+read the shared ChromaDB and Tokenizers pins in `services/api/embedding-requirements.txt`.
+To build only the indexer, run `docker build -f services/chroma/Dockerfile .`.
+
 ```bash
 docker compose -f docker-compose.chroma.yml up --build
 ```

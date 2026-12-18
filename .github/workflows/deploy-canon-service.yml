@@ -43,28 +43,23 @@ jobs:
           python-version: '3.11'
           cache: pip
 
-      # Only what the build needs. The repo's requirements.txt is for the notebooks and the
-      # cartography scripts; indexing needs chromadb, which it does not list because the
-      # indexer imports it lazily.
-      - name: Install
-        # Capped below the next major: 1.x is what the index, the bundle and `/health` are built
-        # against, and an unpinned 2.0 arriving overnight would break the deploy the same way.
-        # Keep in step with services/api/requirements.txt.
-        run: pip install "chromadb>=0.5.0,<2" jsonschema
+      - name: Install the deployed runtime dependencies
+        run: python -m pip install -r services/api/requirements.txt jsonschema
 
-      # `build_deploy.py` refuses to run without this, and deliberately: chromadb hardcodes its
-      # model cache to the home directory and downloads 86MB on first use, which fails on a
-      # serverless filesystem. Warming it here means the extracted model travels in the bundle.
       - name: Warm the ONNX embedder
-        run: python -c "from chromadb.utils.embedding_functions import DefaultEmbeddingFunction as D; D()(['warm'])"
+        run: python services/api/smoke_retrieval.py
 
       - name: Validate before shipping
         run: |
           python utils/lint_story.py
           python utils/check_playability.py
+          python utils/check_export_boundary.py
 
       - name: Build the bundle
         run: python services/api/build_deploy.py --target vercel
+
+      - name: Verify bundled retrieval
+        run: python services/api/smoke_retrieval.py --bundle dist-vercel
 
       # The bundle carries no `.vercel` link, so the CLI is told which project by environment
       # rather than by a file. These are identifiers, not credentials; only the token is secret.
@@ -79,16 +74,13 @@ jobs:
       # just built. A green deploy with a stale index is exactly the failure this exists for.
       - name: Check the live index matches canon
         run: |
-          built=$(python -c "import json;print(sum(json.load(open('database/index.json'))['counts'].values()))")
-          echo "canon entities: $built"
           for i in 1 2 3 4 5 6; do
-            live=$(curl -fsS --max-time 30 https://south-of-tethys-canon.vercel.app/health | python -c "import json,sys;print(json.load(sys.stdin)['indexed_chunks'])" || echo 0)
-            echo "attempt $i: live index reports $live chunks"
-            if [ "$live" -gt 0 ] && [ "$live" -ge "$built" ]; then
-              echo "live index covers canon"
+            if curl -fsS --max-time 30 https://south-of-tethys-canon.vercel.app/health |
+              python -c 'import json, sys; live = json.load(sys.stdin); expected = json.load(open("dist-vercel/index-health.json")); print("Live index:", {key: live.get(key) for key in expected}, "Expected:", expected); sys.exit(not (live.get("chroma") and all(live.get(key) == value for key, value in expected.items())))'
+            then
               exit 0
             fi
             sleep 20
           done
-          echo "the deployment is live but its index is smaller than canon — it did not take"
+          echo "The live index does not match the source SHA, canon revision and chunk count in the deployed bundle."
           exit 1
