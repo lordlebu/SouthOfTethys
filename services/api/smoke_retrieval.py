@@ -26,7 +26,7 @@ with TestClient(app) as client:
     response = client.get("/search", params={"q": "Harappa", "k": 1})
     response.raise_for_status()
     result = response.json()
-    assert result["sources"] and result["sources"][0]["entity_id"], result
+    assert result["sources"] and result["sources"][0]["entity_id"] == "place_harappa", result
     print("Bundled canon retrieval passed", expected)
 """
 

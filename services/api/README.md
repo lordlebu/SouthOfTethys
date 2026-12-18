@@ -36,7 +36,7 @@ browser specs.
 
 | | |
 |---|---|
-| `GET /health` | whether Chroma is reachable and how many chunks are indexed |
+| `GET /health` | Chroma availability, indexed chunk count, canon digest and source SHA |
 | `POST /lore` | retrieval only. ~100ms warm. The reliable half. |
 | `POST /ask` | retrieval plus a generated passage. Seconds, and see the warning below. |
 | `POST /search` | retrieval over the whole corpus for a question in words rather than a tile |
@@ -187,7 +187,19 @@ memory, 1 vCPU and a **500 MB** Python bundle -- this bundle is 4.1 MB of code a
 about 91 MB of dependencies, and an 86 MB model, so there is room to spare.
 
 ```bash
-python services/api/build_deploy.py --target vercel   # -> dist-vercel/
+python -m pip install -r services/api/requirements.txt
+python services/api/smoke_retrieval.py
+python services/api/build_deploy.py --target vercel
+python services/api/smoke_retrieval.py --bundle dist-vercel
+```
+
+The smoke test requires `place_harappa` as the top result for “Harappa”. After deployment,
+the workflow checks Chroma availability and compares `source_sha`, `canon_revision` and
+`indexed_chunks` from `/health` with the built `index-health.json`.
+
+For an approved manual deployment only, run
+
+```bash
 cd dist-vercel
 npx vercel deploy --prod
 ```
