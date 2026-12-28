@@ -10,7 +10,9 @@
   "predecessors": [
     "event_urva_eastern_bhrgu_teaching"
   ],
-  "successors": [],
+  "successors": [
+    "event_bhrgu_teaching_enters_vedda_guilds"
+  ],
   "summary": "Aurva develops the eastern teaching tradition of obtaining and preserving Garudasaur blood. Later inheritors transmit it to Vedda guilds; no personal visit to Chandraketugarh or exact kinship is established.",
   "canon": "draft",
   "sources": [

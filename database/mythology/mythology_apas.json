@@ -1,0 +1,15 @@
+{
+  "id": "mythology_apas",
+  "type": "mythology",
+  "name": "Āpas",
+  "domain": [
+    "shared water"
+  ],
+  "aspect": "Collective custody of springs and river water",
+  "notes": "When a source sickened those who drank, the keepers first had to settle who would guard it. The river settlements remembered the care of the water more clearly than the cause of the sickness. A later Naga claim of custody cannot identify a sole founder.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/waters-apas.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

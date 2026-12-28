@@ -22,7 +22,7 @@ Daedrasura's emergence through a rift ended in sealing at the cost of Khadi's li
 The struggle between Daedrasura's cultists and the apothecaries of Chandraketugarh over extinct Garudasaur blood shows how an ancient threat can persist as competition for materials and rites.
 
 ## VI. The Older Seedbearer Testimony
-An older secondary account names the Asura guru Shukradeva alongside Daedrasura among the powers that directed an unwilling celestial intermediary against the Seedbearer and his work of restoring ancestral memory. That record is assigned to Prehistory, while the later register assigns the Devourer's first appearance to Civilization Dawn. Whether this reflects a much earlier manifestation, a name adopted in later times, or a mistaken date is undecided. The University refuses to turn that discrepancy into proof of continuous bodily existence across the ages.
+The account of the Seedbearer calls Shukradeva a guru of the Asuras. What he learnt among them has sometimes been mistaken for an account of his birth. He was a mortal man. With Daedrasura he compelled Kunti to undo Jambanson’s work of restoring ancestral memory. The earlier date of this testimony still conflicts with the Devourer’s first appearance in the register of Civilization Dawn. Neither date warrants extending the life of the practitioner.
 
 ## Closing Judgment
 The inheritance of Daedrasura is best measured in corrupt disciplines, ruined places and recurring attempts at return. No surviving record permits the University to call him a direct descendant of an Elder Asura.

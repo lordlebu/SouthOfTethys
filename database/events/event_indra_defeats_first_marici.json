@@ -1,0 +1,19 @@
+{
+  "id": "event_indra_defeats_first_marici",
+  "type": "event",
+  "title": "Indra Defeats the First Mariçi",
+  "epoch": null,
+  "participants": [
+    "character_indra",
+    "character_first_marici"
+  ],
+  "location": "place_mount_meru",
+  "predecessors": [],
+  "successors": [],
+  "summary": "The defeat of the first Yaksha guardian by Indra opens the tradition of an office entrusted with the protection of Soma. The date and terms of the judgment remain unknown.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

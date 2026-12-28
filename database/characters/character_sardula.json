@@ -1,0 +1,17 @@
+{
+  "id": "character_sardula",
+  "type": "character",
+  "name": "Śārdūla",
+  "species": "tendua",
+  "culture": "tendua",
+  "status": "deceased",
+  "roles": [
+    "primal cultivator"
+  ],
+  "notes": "Śārdūla kept the Tendua discipline of attending to the forest. The account places this mortal cultivator among the descendants of the community carried aloft. Śārdūla heard the visitors describe the altered country below and freely transmitted primal cultivation to Aparājitā. The keeper died peacefully afterwards. The envoy retained her own identity.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

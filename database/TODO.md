@@ -137,3 +137,21 @@ Primordial Union, and the Dragon's Spine (which is a retained test fixture and c
   [The September ruling](../docs/decisions.md#the-asura-tainted-princess-wakes--settled-2026-09-26)
   records both parents. The [November protection](../docs/asura_approved_character_dossiers.md#asura-tainted-princess--protected-existing-canon)
   freezes her record. Preserve Manjalaya’s mythic status and provisional chronology.
+
+## Narmada continuity — open evidence
+
+See [the rulings](../docs/decisions.md#narmada-university--mortality-offices-and-transmission).
+Keep these questions open without filling missing fields from a schema default.
+
+- [ ] Await a separate ruling on `character_jaher_era`’s species, biological parents and
+      cultivation. The old human classification is withdrawn. Neither teacher is a parent or
+      former incarnation. Keep the workers’ petition distinct from an appearance at the archives.
+- [ ] Establish the epoch of the first Mariçi and the identity of any later holder. The
+      Gandharva community, high valley and surviving Soma population remain proposals. The
+      institution and place schemas lack draft status. Keep the proposals in the draft inquiry.
+- [ ] Resolve the date of Takshak’s reign, Daedrasura’s conflicting first appearance and
+      Owlman’s early attribution only from further evidence. No placement for the old court.
+- [ ] The two island positions, the interval between charter and voyage, and the Garudasaur’s
+      fate remain open. Do not infer a species from Mṛṇālinī’s epithet or collapse Vyom-Yakshini
+      into a known species without evidence. Neither Vanga nor Naga has a dedicated culture ID.
+      The proposed Plateau Station memorial and Grove Covenant League remain in the books.

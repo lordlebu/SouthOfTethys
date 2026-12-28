@@ -4,7 +4,7 @@
 *Narmada University, Collegium of Historical Inquiry*
 
 ## I. The Name and Its Witnesses
-**Working classification:** office of settlement founder or succession claimant. The University's use of this name is not proof of a single historical person. Where an office, collective or celestial entity is possible, those possibilities remain distinct.
+**Classification:** a religious institution whose charge could pass from one holder to the next. The title occurs in disputes over settlement and succession. At Four Marbles a sanctuary bore it above a travellers’ lodging. Its registrar could read an alms tablet without thereby becoming the founder whose authority a distant settlement invoked.
 
 ## II. Historical Appearance and Disposition
 Illustrative bearer: heavyset elder with a straight-backed posture and worn ceremonial cord; commanding and politically vulnerable. This is an illustrative historical portrait, not an excavated likeness. Distinct communities may have pictured the bearer differently.
@@ -22,4 +22,4 @@ Ilā's inclusion by care conflicts with ancestry-based claims. The dispute matte
 A custodian's account treats the practice as a genuine inheritance; a neighbouring account may describe borrowing, appropriation or independent discovery. The University records both without manufacturing blood descent. Connections with the Jharwa, Vedda, Naga and Harappan histories require corroboration in this setting rather than analogy to outside mythology.
 
 ## VII. Closing Judgment and Evidence Register
-**Existing canon:** Broad migration sequence, distinct later populations and already-established celestial identities where applicable. **Proposed:** Portraits of mortal bearers, later custodians, practice-specialization and specific disputes. **Unresolved:** original homeland, chronology, ancestry, actual ritual efficacy and the identity of historical officeholders. No character JSON, event, map, place, game or other structured canon is changed.
+**Existing canon:** Broad migration sequence, distinct later populations and already-established celestial identities where applicable. **Proposed:** Portraits of mortal bearers, later custodians, practice-specialization and specific disputes. **Unresolved:** original homeland, chronology, ancestry, actual ritual efficacy and the identity of historical officeholders. [Office in the register](../../../../database/factions/faction_prajapati.json).

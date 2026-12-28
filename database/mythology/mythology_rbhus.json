@@ -1,0 +1,15 @@
+{
+  "id": "mythology_rbhus",
+  "type": "mythology",
+  "name": "Ṛbhus",
+  "domain": [
+    "craft"
+  ],
+  "aspect": "Brotherhoods of repair and reconstruction",
+  "notes": "An implement returned to use carried two histories. Its owners remembered a marvel, while those who repaired it remembered the long apprenticeship required to reproduce a part. The makers called Ṛbhus may have belonged to successive workshops. Brotherhood in the accounts supplies no evidence of shared parents.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/waters-rbus.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

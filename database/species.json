@@ -5,8 +5,8 @@
   "species": [
     {
       "id": "human",
-      "count": 45,
-      "note": "The default, and 38 of 52 characters."
+      "count": 75,
+      "note": "The schema default. An omitted species on a disputed record is not evidence of human ancestry."
     },
     {
       "id": "asura",
@@ -20,7 +20,7 @@
     },
     {
       "id": "yaksha",
-      "count": 2,
+      "count": 3,
       "note": "Nature spirit given a body."
     },
     {
@@ -55,7 +55,7 @@
     },
     {
       "id": "vanara",
-      "count": 1,
+      "count": 2,
       "note": "The simian people of the Prehistoric era."
     },
     {
@@ -67,6 +67,11 @@
       "id": "denisovan",
       "count": 2,
       "note": "Archaic-human Denisovan lineage, distinct from cultural affiliation. The first named cave household contains Mirlepa and Yamantaka; three heads are specific to Yamantaka."
+    },
+    {
+      "id": "tendua",
+      "count": 1,
+      "note": "Articulate simian-felid people described in cultures.json. Śārdūla is the mortal Tendua teacher in The Mountain That Flew, not a manticore."
     }
   ]
 }

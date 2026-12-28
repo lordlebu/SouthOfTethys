@@ -212,3 +212,7 @@ The following JSON block is a machine-readable editorial handoff, not a live dat
 ## VI. University finding
 
 The archive should preserve historical sequence without turning every institutional inheritance into a personal encounter. The proposed new entries remain draft, and the existing event records retain their original authority. The War of the Three Estuaries, Lothal Canal Compact and Lothal Guild Settlement are outside this commission's scope.
+
+## VII. Entry in the archive
+
+The schedule above survives as an editorial witness. The live draft sequence runs from Urva through Aurva to the unnamed bearers of the guild teaching. The transfer was known by the time of the blood feud. The southern passage likewise precedes Agasthya’s exchange. These edges carry no teacher or traveller into a later generation. The old court’s loss of ritual knowledge is recorded separately in `event_court_rites_fragment`.

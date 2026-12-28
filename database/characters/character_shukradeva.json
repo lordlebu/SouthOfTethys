@@ -1,0 +1,18 @@
+{
+  "id": "character_shukradeva",
+  "type": "character",
+  "name": "Shukradeva",
+  "species": "human",
+  "epoch": "epoch_prehistoric",
+  "status": "unknown",
+  "roles": [
+    "practitioner of Asura knowledge"
+  ],
+  "notes": "The Seedbearer account calls Shukradeva a guru of the Asuras. He was a mortal human trained in their knowledge. With Daedrasura he directed Kunti against the work by which Jambanson sought to restore ancestral memory. The Land of Myst remembers her as the tricked goddess. Responsibility for the act lies with the two who compelled her. The date attributed to their association remains disputed.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/03-daedrasura-inheritance.md",
+    "database/events/event_kunti_against_jambanson.json",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

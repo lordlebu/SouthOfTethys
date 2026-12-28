@@ -1,0 +1,17 @@
+{
+  "id": "character_aruka",
+  "type": "character",
+  "name": "Aruka",
+  "culture": "jharwa",
+  "status": "unknown",
+  "roles": [
+    "Jharwa guild organiser"
+  ],
+  "notes": "Aruka travelled with the delegation on behalf of Jharwa guild interests. Where the others reckoned the value of a landing or the probable return on a concession, the organiser considered the materials and arts of the country. The account of instruction beneath the tree names two other recipients. It gives the guilds no claim upon that teaching.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

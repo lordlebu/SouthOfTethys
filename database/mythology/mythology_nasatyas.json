@@ -1,0 +1,15 @@
+{
+  "id": "mythology_nasatyas",
+  "type": "mythology",
+  "name": "Nāsatyas",
+  "domain": [
+    "rescue"
+  ],
+  "aspect": "The paired duty of recovering the injured",
+  "notes": "The testimonies agree that the stranded were sought in company. Some narrators remember two companions, others a duty discharged in pairs by those who came after them. The practice could endure through many changes of personnel. No witness supplies two personal names or identifies the companions as twins.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/waters-nasatyas.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

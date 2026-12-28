@@ -1,0 +1,17 @@
+{
+  "id": "character_tissa",
+  "type": "character",
+  "name": "Tissā",
+  "culture": "vedda",
+  "status": "unknown",
+  "roles": [
+    "Vedda shipping magnate"
+  ],
+  "notes": "Tissā proposed that negotiations interrupted at the lodging house should continue aboard a commercial flight. For a Vedda shipowner the woodland beyond the familiar landings promised a new route. The account distinguishes the proposal from the skill of the unnamed pilot who read the currents and brought the passengers safely down.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "place_four_marbles",
+  "type": "place",
+  "name": "The island of Four Marbles",
+  "kind": "island",
+  "description": "Site of the marble sanctuary, lodging house and later Prāṇa workings. The landing served pilgrims before mineral traffic predominated. Its position relative to the forest sanctuary is unknown.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

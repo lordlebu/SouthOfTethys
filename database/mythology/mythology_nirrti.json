@@ -1,0 +1,15 @@
+{
+  "id": "mythology_nirrti",
+  "type": "mythology",
+  "name": "Nirṛti",
+  "domain": [
+    "closure"
+  ],
+  "aspect": "Warning against return to unsafe ground",
+  "notes": "Nirṛti was invoked where families were counselled to leave a dwelling closed. In the dispute with the defenders of the frontier, withdrawal allowed the living to survive. An elder may have pronounced the warning. Whether the name belonged to the speaker, the charge or the danger itself remains disputed.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/boundaries-nirrti.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

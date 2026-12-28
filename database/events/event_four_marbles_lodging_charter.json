@@ -1,0 +1,22 @@
+{
+  "id": "event_four_marbles_lodging_charter",
+  "type": "event",
+  "title": "The Public Lodging Charter of Four Marbles",
+  "epoch": null,
+  "participants": [
+    "character_mrenalini",
+    "character_aryadeva"
+  ],
+  "location": "place_four_marbles",
+  "predecessors": [],
+  "successors": [
+    "event_four_marbles_mining_takeover"
+  ],
+  "summary": "When shelter was contested at the aerial landing, Mṛṇālinī recorded the offers before witnesses and Āryadeva read the terms in public. The charge of lodging travellers survived the wealth of the patrons.",
+  "canon": "draft",
+  "sources": [
+    "docs/story-drafts/the-temple-that-kept-the-sky.md",
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

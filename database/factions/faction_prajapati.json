@@ -1,0 +1,16 @@
+{
+  "id": "faction_prajapati",
+  "type": "faction",
+  "name": "Prajāpati",
+  "culture": "unknown",
+  "notes": "A religious charge conveyed between mortal officeholders. Founding a settlement and legitimising succession are among the duties attributed to the title. The dedication at Four Marbles does not identify a single founder of all the settlements that preserve the name.",
+  "aliases": [
+    "Prajapati"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/boundaries-prajapati.md",
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

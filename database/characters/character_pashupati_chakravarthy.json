@@ -1,0 +1,24 @@
+{
+  "id": "character_pashupati_chakravarthy",
+  "type": "character",
+  "name": "Pashupati Chakravarthy",
+  "relations": {
+    "children": [
+      "character_varunesh"
+    ]
+  },
+  "species": "human",
+  "culture": "ancient_court",
+  "epoch": "epoch_deep_antiquity",
+  "status": "unknown",
+  "roles": [
+    "ruler of the Ancient Courts"
+  ],
+  "notes": "Pashupati ruled among the human communities of Jambhudweepa before the great Jharwa migration. The court remembered instruction received from surviving Vanaras in rites concerning the natural world. His son Varunesh used a Dwarka Gate. Its whereabouts tell us little of the royal seat. The court endured for generations after the first arrivals, though fewer custodians understood the forms they recited.",
+  "canon": "primary",
+  "sources": [
+    "docs/pashupati_jharwa_eight_decision_audit.md",
+    "database/places/place_ancient_courts.json",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

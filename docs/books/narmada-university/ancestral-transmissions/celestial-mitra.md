@@ -24,4 +24,4 @@ Keep celestial Mitra separate from mortal Mithra and mortal-shell namesakes. Sim
 The University's claims remain subject to disagreement between custodians, archaeological witnesses and oral accounts. Pashupati's older court predates the major Jharwa migration; no new direct ancestry or founding role is asserted.
 
 ## VII. Closing Judgment
-**Existing canon:** established celestial identities where noted, South of Tethys populations and broad migration chronology. **Proposed:** specific custodians, rituals and disputes. **Unresolved:** earliest witnesses, sites, chronology and efficacy. No structured canon or game content is altered.
+**Existing canon:** established celestial identities where noted, South of Tethys populations and broad migration chronology. **Proposed:** specific custodians, rituals and disputes. **Unresolved:** earliest witnesses, sites, chronology and efficacy. [Bearer in the register](../../../../database/characters/character_mitra_of_the_oath.json).

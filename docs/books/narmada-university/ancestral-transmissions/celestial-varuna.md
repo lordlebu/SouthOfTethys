@@ -24,4 +24,4 @@ Varuṇa is celestial and Keeper of Ṛta. His title Asura Mahat does not make h
 The University's claims remain subject to disagreement between custodians, archaeological witnesses and oral accounts. Pashupati's older court predates the major Jharwa migration; no new direct ancestry or founding role is asserted.
 
 ## VII. Closing Judgment
-**Existing canon:** established celestial identities where noted, South of Tethys populations and broad migration chronology. **Proposed:** specific custodians, rituals and disputes. **Unresolved:** earliest witnesses, sites, chronology and efficacy. No structured canon or game content is altered.
+**Existing canon:** established celestial identities where noted, South of Tethys populations and broad migration chronology. **Proposed:** specific custodians, rituals and disputes. **Unresolved:** earliest witnesses, sites, chronology and efficacy. [Bearer in the register](../../../../database/characters/character_varuna_of_the_deep.json).

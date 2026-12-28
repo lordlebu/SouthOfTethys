@@ -1,0 +1,15 @@
+{
+  "id": "mythology_kuhu",
+  "type": "mythology",
+  "name": "Kuhū",
+  "domain": [
+    "shelter"
+  ],
+  "aspect": "Custody and concealment at the new moon",
+  "notes": "Those charged with protection sometimes withheld a name at the dark of the moon. The reciters of the Vāc tradition asked when silence ceased to shelter a vulnerable witness and began to suppress testimony. The disagreement preserves a duty whose successive keepers could exercise it differently.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/boundaries-kuhu.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

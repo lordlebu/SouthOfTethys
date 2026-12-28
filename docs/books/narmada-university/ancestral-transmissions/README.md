@@ -49,4 +49,4 @@ Distinct migrant traditions became interwoven after arrival on Jambhudweepa. Cul
 - Vaiśvānara's fire observances do not overwrite Indr's canonical association with Agun.
 - The extant Alms Step temple remains the later Jharwa memorial, not a building credited to Wiznu and Aryaman.
 - Pashupati's pre-Jharwa court predates major Jharwa migration. Ritual fragments may survive, without invented direct descent.
-- No changes outside `docs/books/`; no character JSON, events, maps or game changes.
+- Consult the [transmission register](00-ancestral-transmission-atlas.md#register-of-transmission) for the distinction between draft biographies, secondary traditions and offices.

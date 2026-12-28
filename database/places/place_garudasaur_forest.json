@@ -1,0 +1,12 @@
+{
+  "id": "place_garudasaur_forest",
+  "type": "place",
+  "name": "The forest carried aloft",
+  "kind": "forest",
+  "description": "Woodland carried aloft on the waking Garudasaur in Deep Antiquity. On a remote floating island successive Vanara and Tendua households kept the account of the ascent. Neither its coordinates nor the condition of the creature beneath it are known.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

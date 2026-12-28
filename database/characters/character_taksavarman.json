@@ -1,0 +1,16 @@
+{
+  "id": "character_taksavarman",
+  "type": "character",
+  "name": "Takṣavarman",
+  "status": "unknown",
+  "roles": [
+    "Naga aristocrat"
+  ],
+  "notes": "In the company gathered at the sanctuary, Takṣavarman spoke for the interests of a Naga aristocrat. The discovery of an earlier attachment between the registrar and Aparājitā made him question the impartiality of the proceedings. He subsequently examined the island with a concession in view. The people who kept the forest had offered him no such right.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

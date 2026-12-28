@@ -1,0 +1,16 @@
+{
+  "id": "character_aparajita",
+  "type": "character",
+  "name": "Aparājitā",
+  "status": "unknown",
+  "roles": [
+    "Vyom-Yakshini envoy"
+  ],
+  "notes": "Aparājitā recognised unfamiliar vegetation as the commercial party approached the forest. The Vyom-Yakshini envoy entered with Āryadeva and acknowledged the inhabitants’ authority over the ground the merchants wished to survey. Śārdūla entrusted her with primal cultivation. The private account of her association with the registrar supplies no reliable genealogy for the later reformer.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

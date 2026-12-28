@@ -18,12 +18,12 @@ The epoch identifiers below follow database/timeline/epochs.json. An assigned ep
 |---|---|---|
 | Indra (Indr), Dyauṣ Pitar | Prehistoric | Celestial; assignment does not delimit later activity |
 | Kashyapa | Migrations | Vedda oral ancestral figure |
-| Rakshak Takshak | Unverified individual epoch | Naga Clan ancestral tradition; do not infer a dated biography |
+| [Rakshak Takshak](../../../../database/characters/character_rakshak_takshak.json) | Reign undated | Mortal Naga ruler. Serpent descent belongs to clan tradition. Distinct from Naga-Raja of Black Lotus Camp and the later Takṣavarman. |
 | Divodāsa | Migrations | Draft frontier ruler; culture unassigned |
 | Sudās | Migrations | Draft ruler associated with Bharata–Tṛtsu; culture unassigned |
 | Viśvāmitra | Migrations | Draft rājā and ṛṣi |
 | Vasiṣṭha | Migrations | Draft royal singer |
-| Nārada | Late Era of Human Migrations (epoch_migrations) | Adopted manuscript placement; exact generation open; structured record not amended here |
+| Nārada | Late Era of Human Migrations (epoch_migrations) | Adopted manuscript placement; exact generation open |
 | Urva | Civilization Dawn (epoch_civilization_dawn) | Earlier eastern Bhṛgu teaching generation; adopted manuscript placement |
 | Aurva | Civilization Dawn (epoch_civilization_dawn) | Subsequent Bhṛgu teaching generation; Garudasaur blood tradition; adopted manuscript placement |
 | Kavik | Civilization Dawn | Harappan Mask Family |
@@ -63,4 +63,4 @@ Paṇi, Parni, Dasyu and Ahi are not assigned tribal epochs or homelands by defa
 
 ## Editorial boundary
 
-This register documents the current archive and adopted narrative. Future structured changes may add early settlement states and supported chronological relationships, and synchronize the adopted Nārada, Urva and Aurva epoch assignments. Exact dates and the timing of the guild transmission event remain open. No database changes or canon promotions are made by this manuscript.
+Nārada, Urva and Aurva have the adopted first appearances in their draft files. Later guild teaching remains undated. Draft foundations do not authorise backdating surveyed coordinates.

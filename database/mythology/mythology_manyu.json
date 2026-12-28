@@ -1,0 +1,15 @@
+{
+  "id": "mythology_manyu",
+  "type": "mythology",
+  "name": "Manyu",
+  "domain": [
+    "frontier defence"
+  ],
+  "aspect": "The discipline of the defensive band",
+  "notes": "The defenders remembered anger as a force requiring restraint. When passage was contested, the demand for immediate retaliation left little time for the hospitality negotiations associated with Aryaman. Later bands could commend that discipline under a common title without having served under a single commander.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/boundaries-manyu.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}
