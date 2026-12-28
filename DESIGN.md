@@ -1,51 +1,16 @@
-# SouthOfTethys Design & Roadmap
+# SouthOfTethys Design Rulings
 
 ## Core Principle
 
 **`database/` is the single source of truth** for structured canon.
 All tools (Vidur Portal, Chroma, publishing pipeline, future generators) should read from it.
 
-## Architecture (Hybrid Continuity)
+## Architecture
 
-```
-AI_CONTEXT.md / narrative sources
-        ↓ extraction
-database/   ← canonical JSON entities + event graph
-        ↓
-Chroma index / Vidur Portal / CI publishing / maps
-```
-
-Legacy placeholder directories (`characters/`, `flora_fauna/`, top-level placeholder `timeline/` files) have been removed.
-Event data lives under `database/events/`.
-
-**Generated timeline artifacts are written straight into `docs/`.** They went to a `timeline/`
-build directory that CI copied across, and the copy is exactly what went stale: `docs/` served
-"Act 1, Scene 1: The Grove Fire" from an unrelated project for months while the generator was
-producing real canon. One tracked location cannot drift from itself, so there is no longer an
-intermediate. `timeline/` is gone.
-
-The cartography pipeline is also gone -- `generate_map.py`, `cartography/` and the published
-GeoJSON. It drew another project's regions, and `folium` needs real lat/lon that canon does not
-have. Geography returns as canon entities first; see `docs/canon-integrity-plan.md`.
-
-## Original Plan → Current Mapping
-
-| Original Phase              | Status                          |
-|----------------------------|---------------------------------|
-| Core schemas               | Partial (character/event/fauna) |
-| Entity extraction          | Strong (v0.7.0 coverage)        |
-| Stable IDs + dedup         | Done                            |
-| Relationship / event graph | Living, core Lothal chain linked|
-| Taxonomies                 | Light (enough for use)          |
-| Search index               | Chroma exists; needs rewiring   |
-| World graph / queries      | Future                          |
-
-## Near-term Priorities
-
-1. **Validation** – `utils/lint_story.py` against `database/`
-2. **Chroma wiring** – index `database/**/*.json`
-3. **Selective expansion** – Mask of Tethys, Narmada University, etc.
-4. **Keep event graph living** – add edges when stories require them
+Narrative sources and owner rulings ground the structured records. The database feeds the book,
+atlas, timeline, memory map, retrieval index and the game’s selected bundle. See the
+[database guide](database/README.md) for the layers and [publishing](docs/PUBLISHING.md)
+for how their outputs are delivered.
 
 ## The game is a viewer for the canon
 
@@ -141,30 +106,11 @@ drowned gate after the Shattering. Most of several hundred places never change a
 eight-line files. One entity per place per epoch was rejected: it multiplies hundreds by six and
 makes "is this the same place?" unanswerable.
 
-**Only the post-cataclysm era has a map, until the Cataclysm is written.** Settled
-2026-08-27. **Amended 2026-09-30 by the owner:** the Age of Machinery now has a map of its own, the
-owner's pre-Shattering chart (`docs/lore/world_pre_shattering_2026-09-30.json`), and
-`Partial_map.png` belongs to the earlier eras. Its positions are each place's `states` entry for
-`epoch_current`, and the atlas draws that era from the chart alone. The Shattering's cause is still
-not written; the chart places the world *before* it without saying why it broke. Lore only -- the
-game is set in the last era and none of this reaches it. See `docs/decisions.md`. The three field-map coordinates are the only positions canon holds, and
-`field_map.schema.json` records that their layout is cataclysm-shaped rather than geographic.
-An earlier era therefore has nothing to plot.
-
-The reason not to simply author pre-cataclysm coordinates is not the grid. **The Great
-Shattering has not been written.** Its epoch entry is a paragraph marked `status: authoring`,
-and the events folder holds nothing in it. Deriving a *before* from an *after* that has not
-been described would mean inventing the shape of a catastrophe in order to place cities
-relative to it, and every one of those positions would be a claim the fiction had not made
-yet.
-
-So the atlas draws one era and states on the page why it draws only one. Early eras get a
-timeline, an event graph and a census, which is everything canon actually knows about them.
-The `states.coordinates` field on `place` stays in the schema unused, and it is what the
-Cataclysm will be written into when somebody writes it.
-
-Reversing this is cheap in a way the y-axis ruling was not: nothing has been entered against
-it. That is the whole argument for waiting.
+**Read geography in its own era.** The initial August 2026 ruling limited mapping to the
+post-cataclysm world. The owner’s September 30 amendment added the
+[Age of Machinery chart](docs/lore/world_pre_shattering_2026-09-30.json). Its locations are
+recorded as states for `epoch_current`. Earlier era views use their own dated geography.
+The atlas may still omit a map for an era without enough evidence.
 
 **The Great Shattering has no event, and is not going to get one.** Settled 2026-08-27.
 **Still holds, narrowed 2026-09-30:** canon now records what the Age of Machinery's own papers
@@ -185,34 +131,12 @@ event is not an edge. **If a document offers to author it, the answer is no.** T
 load-bearing: the game's whole mechanic is arriving at an understanding, and an era whose
 central catastrophe is stated up front has nothing left to arrive at.
 
-Two things follow. Earlier eras have no map not because somebody has yet to write the
-Shattering, but because the shape of the world before it is part of what is being withheld —
-and the atlas says so rather than promising a map later. And the drip belongs in
-`discoveries/`, which *is* exported, because the player is meant to find it. That is the one
-place this lore is supposed to reach the game.
+The discovery ladder carries clues the player can encounter. Maps show the geography recorded
+for each era and give no account of the cause. The schematic grid and era-specific chart
+positions describe different slices of the archive. Preserve their separate frames, including
+the post-Shattering game anchors. Keep sky routes outside ground extents.
 
-**The world has a shape, and it is the shape before the Shattering.** Settled 2026-08-27.
+## Contribution rule
 
-`dump/Partial_map.png` is the only picture canon has of its own geography, so it is traced:
-Jambhudweep as an island with coast north and south, Mainland Asia across the Tethys, and six of
-the seven regions as rings of points on the 0-100 grid. Approximate to about three units, which
-is what a schematic is for.
-
-It does not agree with the three field-map coordinates, and it is not supposed to. The render
-puts Dwarka and the Narmada country at nearly one latitude; the grid spreads them from y=64 to
-y=20. `field_map.schema.json` already said why — that layout is cataclysm-shaped and encodes how
-much of the world was lost. **The traced coast is the world before; the three anchors are what
-was left after.**
-
-So the atlas draws five eras of a world and one era of three surviving points, and the change
-between them is the only picture of the Shattering canon will ever have. Drawing both at once
-put two field maps in open sea, which is how the conflict was noticed.
-
-`region_tethys_sky_routes` has no extent, deliberately: it is not ground.
-
-## Contribution Rule
-
-New lore → JSON entity under `database/` with stable ID + update `index.json`.
-Narrative prose stays in source docs; structured facts live here.
-Species reach the game only through `utils/export_canon_bundle.py` — never by editing the
-game's `data/canon/*.json` directly.
+Use the [authoring workflow](database/AUTHORING.md) for stable IDs, the manifest and reviewed
+exports. Follow [owner decisions](docs/decisions.md) when a source or design question arises.

@@ -1,45 +1,43 @@
-# SouthOfTethys Canonical Database
+# Canon database
 
-**Single source of truth** for structured lore.
+This directory holds the structured record of South of Tethys. Each entity has a stable ID
+and its own JSON file. The [manifest](index.json) gives the complete indexed inventory.
+The linter checks alignment in both directions between those files and the manifest.
 
-## Structure
+| Collection | Records |
+| --- | --- |
+| People and history | Characters, events, factions, artifacts and mythological traditions |
+| Geography | Regions, places and settlements, with era-specific presence and states where recorded |
+| Ecology | Fauna and flora, with clades, growth forms, biomes and links to base species where supported |
+| Field diary | Field maps, points of interest, NPCs, happenings, sayings, storylines, discoveries, field questions and vocabulary |
+| Foodways | The cultural context of food and remedies |
 
-```
-database/
-├── characters/
-├── events/
-├── fauna/
-├── flora/
-├── settlements/
-├── regions/
-├── artifacts/
-├── factions/
-├── mythology/
-├── discoveries/
-├── field_maps/
-├── field_questions/
-├── npcs/
-├── points_of_interest/
-├── vocabulary/
-├── timeline/            # the epoch table, not generated output
-├── schemas/
-├── biomes.json          # the biome vocabulary, and which of them the game can draw
-├── clades.json
-├── export.lock.json     # what canon's exported surface hashes to
-└── index.json
-```
+The [epoch table](timeline/epochs.json) sets the historical order. Shared vocabularies include
+[cultures](cultures.json), [species](species.json), [clades](clades.json),
+[growth forms](growth_forms.json) and [biomes](biomes.json). [Schemas](schemas/) define
+the fields and allowed values for each record type.
 
-**Adding a story point? `AUTHORING.md` in this folder has the templates and the four steps.**
+## Authority and continuity
 
-Every folder here is named in `BUNDLE` or `NOT_EXPORTED` in `utils/export_canon_bundle.py`, and
-`utils/check_export_boundary.py` fails if one is in neither. A new entity type that says nothing
-about which side of the boundary it sits on is how lore reaches the game by accident.
+Primary records capture established canon. Secondary records preserve testimony and attributed
+traditions, including accounts that can disagree. Draft records capture proposals for review.
+Allowed statuses vary by schema. Some collections use `inferred` for an adopted reading. Cite the source and preserve its authority when editing a
+record. The [decisions](../docs/decisions.md) document approved rulings, and [TODO](TODO.md)
+keeps unresolved questions available for later review. Generated pages and retrieval are views
+of the archive.
 
-## Conventions
+### Family relationships
 
-- Stable IDs: `character_*`, `event_*`, `fauna_*`, etc.
-- Cross-references by ID only
-- `canon`: `primary` | `secondary` | `draft`
+Story lint and the memory map share normalization for declared kinship, including legacy
+singular parent and child fields. Reciprocal links describe both sides of the same relationship.
+The lint flags missing inverses and structural ancestry cycles in untyped parentage for review.
+Drafts and sample fixtures cannot establish the inverse for a canon record.
+
+Biological descent requires evidence. Reincarnation belongs in its dedicated field.
+Cultivation can pass through teaching, and an inherited title can pass to a new holder. Neither
+supplies evidence of parentage. First appearance supplies no birth date. See the
+[family checks](VALIDATION.md#family-review-warnings) and the
+[Narmada rulings](../docs/decisions.md#narmada-university--mortality-offices-and-transmission).
 
 ## Species placement, and what empty `biomes` means
 
@@ -60,48 +58,33 @@ present, the emptiness is a decision and the note explains it.
 
 The remaining `lore` species are held for two settled reasons, not as a backlog:
 
-- **Sky species** (`region_tethys_sky_routes`, 41) — reserved. The floating islands are a
+- **Sky species** (`region_tethys_sky_routes`) — reserved. The floating islands are a
   planned future mode with their own biomes, and these are its content, waiting. They are
   not untagged; do not tag them into ground biomes to "use them up".
   `fauna_asura_tainted_gargoyle` is filed here rather than with the Asura set, because it
   lives on the islands' undersides.
-- **Individually held** (2) — `fauna_megalosaurus` is a specific Naraka portal event
+- **Individually held** — `fauna_megalosaurus` is a specific Naraka portal event
   creature rather than ambient fauna, and `fauna_tendua_manticore` is bound to the
   desecration of Kavik's tower. Both carry a `placement_note`.
 
-**The Asura-tainted species are placed, on purpose.** They are met occasionally and are
-meant to unsettle — the taint follows civilisation, so the odds are highest near
-settlements (~11%) and low in open country (under 3%). This works only because `rarity`
-is weighted: see `weightByRarity` in the game's `src/content/species.ts`, and the tests
-that lock those rates. Before the weighting existed, uniform picking put a horror in every
-second village.
+**Asura-tainted encounter species are placed deliberately.** Settlement and open-country
+encounters use the rarity weighting in the game. Preserve authored habitat and rarity when
+editing their records.
 
 **`sentient` is taxonomy, not a placement rule.** It marks the avian-dinosaurid and other
 sapient lineages — Cognitavi, Nagaraptor, Vajraptor, Silvanus, Sylvians, Kuktush. In-world
 the Harappans regard them as animals, so a sentient species in the encounter table is
 correct and should not be "fixed".
 
-## Status (v1.6.0 — 504 entities)
+## Export and verification
 
-| Category    | Count |
-|-------------|-------|
-| Characters  | 41    |
-| Events      | 12    |
-| Fauna       | 256   |
-| Flora       | 90    |
-| Settlements | 2     |
-| Regions     | 7     |
-| Artifacts   | 3     |
-| Factions    | 3     |
-| Mythology   | 3     |
+The [exporter](../utils/export_canon_bundle.py) lists exported and withheld collections in
+`BUNDLE` and `NOT_EXPORTED`. The game consumes three generated payloads, `species.json`,
+`places.json` and `knowledge.json`, plus `canon.lock.json` in its `data/canon/` directory.
+Character histories and the event graph stay in the archive. The game owns runtime adapters,
+mechanics and making data.
 
-Counts are generated — `index.json` is authoritative and `utils/lint_story.py` checks it
-against the files. Note that check runs one way only, index → files, so an orphaned entity
-file is invisible to it.
-
-Do not recreate parallel entity stores outside this tree. The game's
-The game's `data/canon/` bundle — `species.json`, `places.json`, `knowledge.json` and a lock
-file — is a generated projection of this database, not a second store. See
-`utils/export_canon_bundle.py`. It exports *canon's* shape; the game owns adapters under
-`src/content/` that turn it into engine structures, so a change to the engine's types never
-reaches back into a schema here.
+The [validation guide](VALIDATION.md) covers schema and reference checks, genealogy warnings,
+playability and the pinned export boundary. Editorial review establishes source authority,
+identity, chronology and the meaning of testimony. Use the [authoring guide](AUTHORING.md)
+for record creation, regeneration and any approved bundle sync.

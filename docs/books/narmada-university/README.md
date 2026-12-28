@@ -30,7 +30,7 @@ Volumes IX–XII are proposed historical reconstructions, extending the prehisto
 - The [ancestral register](ancestral-transmissions/00-ancestral-transmission-atlas.md#register-of-transmission) distinguishes mortal bearers from titles, communities and celestial identities.
 
 ## Status
-Read the status of each record separately. The [Harappan witness register](harappan-convergence/24-historical-event-and-witness-register.md) distinguishes attested participants from the later transmission of teaching. Unreviewed reconstructions remain drafts.
+Read each record’s status according to the [canon database guide](../../../database/README.md#authority-and-continuity). The [Harappan witness register](harappan-convergence/24-historical-event-and-witness-register.md) distinguishes attested participants from the later transmission of teaching. Unreviewed reconstructions remain drafts.
 
 ## New political-history series (draft)
 [From Civilization Dawn to the Nations of Machinery](nine-traditions/README.md) reconstructs the missing state-building centuries: dynasties and confederacies, commercial leagues, ethnic movements, constitutional struggles and the transitions into eight existing Age of Machinery polities. The nine traditions' local testimony dossiers are **supporting source narratives**, not a substitute for political history. All new treaties, revolutions and intermediate polities are editorial proposals; no structured canon is changed.
