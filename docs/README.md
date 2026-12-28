@@ -28,5 +28,4 @@ as source leads, [story drafts](story-drafts/) as drafts and
 ## Contributing
 
 Follow the [authoring workflow](../database/AUTHORING.md) and [validation guide](../database/VALIDATION.md).
-Check the [exporter](../utils/export_canon_bundle.py) for the current boundary. Characters and
-events stay in canon. The game owns making, including items and recipes.
+For site updates and service publishing, see [Publishing and validation](PUBLISHING.md).

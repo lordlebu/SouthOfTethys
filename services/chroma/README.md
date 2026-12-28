@@ -4,12 +4,12 @@ Builds and persists a Chroma vector index over **canonical** SouthOfTethys lore.
 
 ## Source of truth
 
-Indexes:
+The indexer reads the `DB_FOLDERS` allowlist in
+[index_chroma_service.py](index_chroma_service.py), including historical records, ecology,
+places and field-diary records. Optional source snippets live under `snippets/inbox/`.
 
-- `database/characters|events|fauna|flora|settlements|regions|artifacts|factions|mythology/*.json`
-- optional `snippets/inbox/*`
-
-Legacy `characters/` and `timeline/` paths are **not** used.
+The [metadata schema guide](schemas/README.md) covers metadata validation. Use the
+[Canon API guide](../api/README.md) for the retrieval demo and hosted service.
 
 ## Run
 

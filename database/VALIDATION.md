@@ -1,15 +1,11 @@
 # What is checked, and what is not
 
-`python utils/lint_story.py` — run by the `validate` job on every push, and the only required check
-on `main`.
+The required `validate` job runs story lint and the kinship suite on pushes and pull requests,
+alongside playability, the export boundary and retrieval checks.
+[Story-validation workflow](../.github/workflows/story-validation.yml).
 
-This file used to be a report from one branch in August 2026, and its last line of substance said
-the JSON-Schema validator was "not yet implemented". It had been implemented for some time. What it
-had never done was **run**: the check was wrapped in `except ImportError`, `requirements.txt` did
-not list `jsonschema`, and the job installed that file and nothing else. So a document describing
-checks that did not run helped a missing check survive.
-
-It is now a list of what is enforced, which is a thing that can be checked against reality.
+These checks cover record structure and consistency. Source authority, conflicting testimony and
+the resolution of continuity questions require editorial review.
 
 ## Enforced — lint fails
 

@@ -430,7 +430,8 @@ python utils/check_playability.py      # can a player actually reach it
 python utils/check_export_boundary.py  # can it reach the game by accident
 ```
 
-All three run in CI and all three must pass. Then regenerate the affected views from this list:
+Story validation runs all three gates and the kinship tests. Regenerate only the views affected
+by the authored changes:
 
 ```bash
 python utils/generate_timeline.py
