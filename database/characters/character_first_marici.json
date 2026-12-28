@@ -1,0 +1,17 @@
+{
+  "id": "character_first_marici",
+  "type": "character",
+  "name": "First guardian called Mariçi",
+  "species": "yaksha",
+  "culture": "yaksha",
+  "status": "unknown",
+  "roles": [
+    "Yaksha guardian of Soma"
+  ],
+  "notes": "The elder account gives the name Mariçi to the Yaksha defeated by Indra in the country of Soma. The charge of guarding the plants survived its first bearer. A later keeper speaking under that title could answer for the sanctuary without having witnessed the defeat. Nothing in the succession requires descent from the first guardian.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

@@ -123,3 +123,35 @@ Primordial Union, and the Dragon's Spine (which is a retained test fixture and c
 - [ ] Indian vehicles: a Harappan cart and the Sinauli chariot, both well attested and both
       fitting `epoch_civilization_dawn`.
 
+
+## Family review — #208
+
+- [x] Mirror `character_orek` and `character_vara_ma` → `character_iknaya` from
+  `characters/character_{orek,vara_ma}.json`, `relations.children`. Leave the other parent(s)
+  of `character_kavik`’s children unknown. Preserve the singular links in the secondary
+  `character_kavi` and `character_kael` records as written.
+- [x] Mirror `characters/character_manjalaya.json` → `relations.spouse` on `character_varunesh`.
+  Keep his alias and deceased status. The [historical rulings](../docs/pashupati_jharwa_eight_decision_audit.md)
+  leave his death undated and the court unplaced. Keep the Shadow Pact location under review.
+- [ ] Leave the missing inverse on `character_asura_tainted_princess` for separate owner review.
+  [The September ruling](../docs/decisions.md#the-asura-tainted-princess-wakes--settled-2026-09-26)
+  records both parents. The [November protection](../docs/asura_approved_character_dossiers.md#asura-tainted-princess--protected-existing-canon)
+  freezes her record. Preserve Manjalaya’s mythic status and provisional chronology.
+
+## Narmada continuity — open evidence
+
+See [the rulings](../docs/decisions.md#narmada-university--mortality-offices-and-transmission).
+Keep these questions open without filling missing fields from a schema default.
+
+- [ ] Await a separate ruling on `character_jaher_era`’s species, biological parents and
+      cultivation. The old human classification is withdrawn. Neither teacher is a parent or
+      former incarnation. Keep the workers’ petition distinct from an appearance at the archives.
+- [ ] Establish the epoch of the first Mariçi and the identity of any later holder. The
+      Gandharva community, high valley and surviving Soma population remain proposals. The
+      institution and place schemas lack draft status. Keep the proposals in the draft inquiry.
+- [ ] Resolve the date of Takshak’s reign, Daedrasura’s conflicting first appearance and
+      Owlman’s early attribution only from further evidence. No placement for the old court.
+- [ ] The two island positions, the interval between charter and voyage, and the Garudasaur’s
+      fate remain open. Do not infer a species from Mṛṇālinī’s epithet or collapse Vyom-Yakshini
+      into a known species without evidence. Neither Vanga nor Naga has a dedicated culture ID.
+      The proposed Plateau Station memorial and Grove Covenant League remain in the books.

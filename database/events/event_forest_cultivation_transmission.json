@@ -1,0 +1,23 @@
+{
+  "id": "event_forest_cultivation_transmission",
+  "type": "event",
+  "title": "Two Teachings Beneath the Ancient Tree",
+  "epoch": null,
+  "participants": [
+    "character_valisena",
+    "character_aryadeva",
+    "character_sardula",
+    "character_aparajita"
+  ],
+  "location": "place_garudasaur_forest",
+  "predecessors": [
+    "event_four_marbles_survey"
+  ],
+  "successors": [],
+  "summary": "Vālisena entrusted spiritual cultivation to Āryadeva and Śārdūla entrusted primal cultivation to Aparājitā. The mortal teachers died peacefully afterwards. The testimony identifies no further recipient.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

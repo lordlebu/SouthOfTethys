@@ -1,0 +1,21 @@
+{
+  "id": "character_aryadeva",
+  "type": "character",
+  "name": "Āryadeva",
+  "relations": {
+    "spouse": "character_mrenalini"
+  },
+  "species": "human",
+  "status": "unknown",
+  "roles": [
+    "purohit and registrar"
+  ],
+  "notes": "Āryadeva, a human purohit, read the lodging charter before the petitioners at Four Marbles. His earlier attachment to the envoy raised doubts about his conduct as registrar. In the island forest he examined the account of the ascent and received spiritual cultivation from Vālisena. He and Mṛṇālinī later yielded administration of the house to the mining concern.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/story-drafts/the-temple-that-kept-the-sky.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

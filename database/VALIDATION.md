@@ -15,8 +15,8 @@ It is now a list of what is enforced, which is a thing that can be checked again
 
 | Check | Covers |
 |---|---|
-| **schema** | All 552 entities against 16 schemas. Every entity folder has one. |
-| **strict fields** | `additionalProperties: false` on all 16, so a misspelled `scientifc` fails by name instead of reading as absent. |
+| **schema** | Entity records against their folder schemas. |
+| **strict fields** | `additionalProperties: false` on entity roots, so a misspelled `scientifc` fails by name instead of reading as absent. |
 | **index, both ways** | Every id in `index.json` has a file, every file is in `index.json`, and the per-category counts match. |
 | **epochs** | Any field whose *name* mentions an epoch resolves to `timeline/epochs.json` — not just `epoch` and `epochs`, because `epoch_founded` once sat unvalidated one field over. |
 | **references** | Any string matching a known id prefix resolves to an entity that exists, wherever it appears in the tree. |
@@ -33,6 +33,7 @@ It is now a list of what is enforced, which is a thing that can be checked again
 | **bestiary slug** | A species' `region` is one a region actually declares as its `bestiary_region`. Two non-geographic buckets are named in the linter as known exceptions rather than silently allowed. |
 | **culture declared** | A `culture` is one of those in `database/cultures.json`. It was 25 free-text values across 51 characters with nothing checking any of them, which is how `asura` came to mean a culture, a species and a creature prefix at the same time. |
 | **species declared** | A `species` is one of those in `database/species.json`. The same gap `culture` had, one field over: 12 free-text values across 52 characters, near-duplicate pairs among them, and nothing checking any of it. Characters only -- fauna and flora answer "what is this" through `clade` and `base_species`. |
+| **kinship** | Declared parents, children, spouses and siblings must target characters. Self-links and duplicates within a relation fail. Reciprocal declarations are expected. |
 | **a rebirth points backwards** | `reincarnation_of` resolves, is not itself, and names a character in an *earlier* epoch. A second life beginning before the first is the same error as an event edge running backwards through time. |
 | **a myth does not attend things** | No event names a `mythology_` id among its participants, witnesses or actors. A mythology entity can be *about* an event -- that is what `relations` is for -- but cannot be present at one. Owlman and the Ammonite Man were both characters filed as mythology, and both were caught by a reader rather than by the gate. |
 | **the prose names the cast** | Nobody named in an event's `title` or `summary` is missing from its `participants`, `witnesses` or `actors`, aliases included. `event_shadow_pact` said Varunesh summons "the Asura princess Manjalaya" and then listed two participants, neither of them her -- she was the only character in canon present at nothing, so the memory map drew her isolated from data that was wrong. `causes` and `outcomes` are deliberately not scanned: a cause names what led here, which is routinely somebody dead. |
@@ -43,11 +44,22 @@ It is now a list of what is enforced, which is a thing that can be checked again
 | **unique event title** | No two events share a title, compared loosely — case, and a leading `the`/`a`/`an`, are not what makes two events different. The uniqueness check above reads `name` and an event carries `title`, so events had never been covered: a generated chapter proposed "The Shadow Pact of Saraswati" while canon held "Shadow Pact of Saraswati", same two participants, and nothing would have caught it. |
 | **guide templates** | Every complete JSON template in `database/AUTHORING.md` validates against its schema. The guide's first version told authors to write `"status": "living"` on a character, which is not one of the four values allowed — the exact mistake it exists to prevent. A document that can drift from the schemas will. |
 | **sample isolation** | An entity marked `sample: true` may be referenced by another sample and by nothing else. The Dragon's Spine episode — an event, the king, the dragon and the range — is kept as a test fixture, and this is what keeps it deletable with a four-file `git rm` instead of quietly becoming load-bearing. |
-| **a material is gatherable where its source lives** | A material's `found_in` names no biome that none of its `won_from` species can reach. `material_ammonite_shell` was gathered in `coast` and `sea` while both its ammonites live in `lava_field` and `mountains` — **no biome in common**, so the shell was takeable in every biome the animal cannot survive in and none of the ones it can. Twenty-five materials disagreed with their own sources; nothing saw it, because each file is internally consistent and the contradiction lives only *between* them. A **subset** check, not equality: fewer biomes than the species reach is under-supply and harmless, more is the bug. Three materials that genuinely travel without their source — leviathan bone, oyster shell, salt crust — are exempt by id in the linter and say why in their own `notes`. |
-| **a map's vehicles can float on it** | Every id in a field map's `vehicles` is a vehicle (the schema's `^vehicle_` pattern catches the prefix; the lint catches an id that has the prefix and lives in the wrong folder), and at least one of that vehicle's `crosses` biomes is in the map's `seed_biomes`. The failure it prevents is silent: a boat listed on a map with no water it can travel on is valid in both files and would simply never be offered by the game. Only Lothal carries the field, for the dugout. |
 | **a map is arrived at on itself** | A field map's `arrives_at`, where given, is one of its own `points_of_interest` -- the rule `departs_from` already had. Absent means the first of `departs_from`. Added for the Aravali, which is left from its piers and arrived at the Rail-Head; a traveller set down on another map's point, or on one that does not exist, passes the reference walk because a poi id is a poi id. |
-| **renewal vocabulary is pinned** | `renewal_rates.json` and the `renews` enum in `material.schema.json` declare the same four values, checked both ways like the material-class pin above. `renews` is an ordering and never a duration: canon says salt-crust returns faster than sandalwood, and how many days that is belongs to the game. |
 | **event edges, both ends** | An edge stated as a `successor` is stated as a `predecessor` too, and vice versa. Only `successors` is read when the timeline is drawn, so an edge declared on the predecessor side alone exists in canon and never appears in the picture. |
+
+## Family review warnings
+
+Run `python utils/test_kinship.py` for small in-memory examples. Story lint and the memory map
+share normalization, including legacy singular parent/child fields. The graph covers the current
+canon dataset. Drafts and sample fixtures cannot supply inverse links. Reference and sample
+checks still run independently. A draft target, missing inverse or cycle in untyped parentage
+calls for review. A cycle is a structural finding, not proof of biological descent. Spouses,
+siblings, ceremonial roles and reincarnations supply no ancestry edges.
+
+Defer typed annotations until a source requires them. Any future biological, adoptive,
+ceremonial or unspecified labels must cite evidence and refine an existing link, allowing
+multiple meanings. Review chronology only against explicit comparable dates. Age estimates,
+mythic status and first appearances cannot establish life spans.
 
 ## The export boundary — `utils/check_export_boundary.py`
 
@@ -83,15 +95,12 @@ it was describing. Exactly the failure mode this document exists to avoid.
 
 | Gap | Status |
 |---|---|
-| **`taxonomy` shape** | Still `{"type": "object"}` with no required keys, on 9 of 256 fauna. Left free on purpose: Phase 03 answered the part that mattered with a real `clade` field, and what remains here is genuinely editorial notes. |
-| **Place coordinates** | No `place` carries any, and the atlas draws a map for one era out of six. Not a gap and not pending: the only grid canon holds describes the world after the Great Shattering, and the Shattering is **withheld on purpose** — canon keeps its consequences and not its account, because arriving at it is what the player is there to do. Ruling in `DESIGN.md`. Nothing checks that a place is eventually placed, because most never will be. |
+| **`taxonomy` shape** | Still `{"type": "object"}` with no required keys, where present. Left free on purpose: Phase 03 answered the part that mattered with a real `clade` field, and what remains here is genuinely editorial notes. |
 | **Large media placement** | Nothing checks that a big binary sits in the git-ignored `dump/` rather than tracked. A 6.4 MB lore map reached a commit through `git add -A`. The rule is in `CLAUDE.md`; a size check in lint would enforce it and has not earned its place — one accident is not a pattern, and a linter that failed on a file somebody deliberately tracked would be worse than the accident. |
 | **Corals filed as flora** | Canon's two *Tethysolithus* reef-builders are cnidarians — animals — and sit in `database/flora/`. They carry `growth_form: coral` so the database stops implying they are plants, but moving them to `fauna` with a `clade` is a canon decision nobody has made. |
 | **`region` on 46 species is not a place** | 40 carry `asura-conjurations` — a real grouping, by what made them rather than where they live, and arguably a faction or a tag rather than a region. 6 carry `prototype-starters`: a cloud antelope, a hill macaque, a monsoon crane, a painted deer and two others, still labelled from development. Those look like leftovers. Both are allowlisted so a *typo* still fails, and neither is changed here, because `region` is exported — moving them edits the game's bundle and is a canon decision, not a lint's. |
 | **`habitats` mixes ids with descriptors** | 99 habitat entries across fauna and flora; 19 of them, in 5 distinct values, are not entities. Two name places (`tethys`, `hyrkanian_steppe`) and three are descriptors that never will be — `coastal` (8), `canopy` (4), `corrupted_zones` (2). Not added to the whereabouts check, because fixing 2 of 19 would be arbitrary and `habitats` is exported: the game falls through to it when a species states no `region`, so changing it edits the bundle. Splitting geography from description is the fix, and it is a canon call. |
 | **`origin` on a faction means two things** | Sometimes a place (`mohenjo_daro`, now `place_mohenjodaro`), sometimes an ancestry (`vedda_naga_hybrid`). Left out of the whereabouts check for that reason. Splitting it into two fields would be the fix. |
-| **Making, map by map** | `check_playability.py` prints what each field map can make with **only its own** ground, teachers and benches: recipes taught there that cannot be made there, with the reason (a missing material, tool affordance or kind of place, or a source the game places nowhere), homestead stages its own map cannot supply, and materials no placed species, ground or performable recipe yields anywhere. It reads ground the way the game's `yieldsAt` does -- a material with `won_from` comes only from where one of those species is *placed* (fauna `encounter`, flora `flavour` or `encounter`, never `lore`) -- and recipes the way `knowsRecipe` does. **Failed since canon 2.41.0** (`MAKING_PER_MAP_GATES = True`): it was reported only until Phase 1 of Roads and Hands had filled the gaps it found (no salt on Lothal for Thrali's dried fish; no pottery on Narmada for Okhi's ink). A gap kept on purpose is named, with its reason, in `MAKING_PER_MAP_KEPT` -- one today, the salt the princess's price needs on the plateau -- and an entry there that no longer fails is itself a problem, so the list only shrinks deliberately. It cannot see rarity: whether a map's ground gives a thing *reliably* is the game's `test/criticalPath.test.ts`. The world-wide `making` check in the same script is unchanged and still gates. |
-| **Spouse field** | Sometimes an array, sometimes a string. The schema stays permissive; long-standing and non-blocking. |
 
 ## The rule this file exists to enforce on itself
 

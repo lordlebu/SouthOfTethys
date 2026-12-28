@@ -1,0 +1,18 @@
+{
+  "id": "event_four_marbles_terrain_loss",
+  "type": "event",
+  "title": "The Contraction of the Aerial Workings",
+  "epoch": null,
+  "participants": [],
+  "location": "place_four_marbles",
+  "predecessors": [
+    "event_four_marbles_mining_takeover"
+  ],
+  "successors": [],
+  "summary": "After generations of Prāṇa extraction, sections of terrain broke away. Cultivable land diminished and the remaining deposits grew costly to reach. The decline outlasted the first investors.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

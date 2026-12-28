@@ -28,6 +28,9 @@ graph LR
     character_commander_vaishura("Commander Vaishura")
     character_daedrasura("Daedrasura")
   end
+  subgraph grp_no_culture_recorded["no culture recorded (culture)"]
+    character_shukradeva("Shukradeva")
+  end
   subgraph grp_primordial["primordial (culture)"]
     character_ammonite_man("Ammonite Man")
     character_narmada_man("Narmada Man")
@@ -60,10 +63,11 @@ graph LR
   character_narmada_man --> event_jambanson_moonseed_planting
   character_owlman --> event_asura_gondwana_intervention
   character_owlman --> event_fang_vs_scale_wars
+  character_shukradeva --> event_kunti_against_jambanson
   character_varuna_of_the_deep --> event_the_first_cosmic_move
 ```
 
-12 character(s), 8 event(s) they appear in, 4 group(s).
+13 character(s), 8 event(s) they appear in, 5 group(s).
 
 **Present in no event of this era:** Lionman, Mitra of the Oath.
 
@@ -72,6 +76,7 @@ graph LR
 ```mermaid
 graph LR
   subgraph grp_ancient_court["ancient_court (culture)"]
+    character_pashupati_chakravarthy("Pashupati Chakravarthy")
     character_varunesh("Varunesh")
   end
   subgraph grp_asura_hybrid["asura_hybrid (culture)"]
@@ -143,9 +148,9 @@ graph LR
   character_varunesh --> event_shadow_pact
 ```
 
-10 character(s), 14 event(s) they appear in, 8 group(s).
+11 character(s), 14 event(s) they appear in, 8 group(s).
 
-**Present in no event of this era:** Sarishne.
+**Present in no event of this era:** Pashupati Chakravarthy, Sarishne.
 
 ## Era of Human Migrations
 
@@ -452,6 +457,7 @@ graph LR
   event_antarctic_ice_wall_expedition["The Antarctic Ice Wall Expedition"]
   event_delta_custodians_embankment_repair["Delta Embankment Repair and Relief Settlement (draft)"]
   event_eastern_hill_seed_exchange["Eastern Seed Reserve Negotiations (draft)"]
+  event_four_marbles_workers_movement["The Workers of Four Marbles Claim Their Commons (draft)"]
   event_furnace_houses_forge_compact["Compact of the Furnace Houses (draft)"]
   event_gondwana_teleportation["The Gondwana Spacetime Teleportation"]
   event_ground_breaks_at_great_junction["The Day the Ground Broke at the Great Junction"]
@@ -472,6 +478,7 @@ graph LR
   character_digha_jani --> event_gondwana_teleportation
   character_digha_jani --> event_narmada_upriver_expedition
   character_donyi --> event_village_keeps_two_seasonal_reckonings
+  character_jaher_era --> event_four_marbles_workers_movement
   character_jaher_era --> event_grove_obligations_enter_legal_roll
   character_jangubai --> event_furnace_houses_forge_compact
   character_kael --> event_ground_breaks_at_great_junction
@@ -495,7 +502,7 @@ graph LR
   character_varuna --> event_antarctic_ice_wall_expedition
 ```
 
-31 character(s), 15 event(s) they appear in, 8 group(s).
+31 character(s), 16 event(s) they appear in, 8 group(s).
 
 **Present in no event of this era:** Aurum Theophanes, Kavi, Shakariman.
 
@@ -553,22 +560,129 @@ graph LR
 
 ```mermaid
 graph LR
+  subgraph grp_celestial["celestial (culture)"]
+    character_indra("Indra")
+  end
+  subgraph grp_harappan["harappan (culture)"]
+    character_manibhadra("Maṇibhadra (draft)")
+  end
+  subgraph grp_jharwa["jharwa (culture)"]
+    character_aruka("Aruka (draft)")
+  end
   subgraph grp_maya_born["maya_born (culture)"]
     character_manjalaya("Manjalaya")
   end
   subgraph grp_no_culture_recorded["no culture recorded (culture)"]
+    character_aparajita("Aparājitā (draft)")
     character_gagdji("Gagdji (draft)")
     character_kalyani("Kalyani (draft)")
+    character_mrenalini("Mṛṇālinī (draft)")
     character_sarishne("Sarishne (draft)")
+    character_taksavarman("Takṣavarman (draft)")
     character_vairochana("Vairochana (draft)")
     character_vusajc_karthakur("Vusajc Karthakur (draft)")
+    character_aryadeva("Āryadeva (draft)")
   end
+  subgraph grp_tendua["tendua (culture)"]
+    character_sardula("Śārdūla")
+  end
+  subgraph grp_vanara["vanara (culture)"]
+    character_valisena("Vālisena")
+  end
+  subgraph grp_vedda["vedda (culture)"]
+    character_tissa("Tissā (draft)")
+  end
+  subgraph grp_guardianship_of_mariçi["Guardianship of Mariçi"]
+    character_first_marici("First guardian called Mariçi")
+  end
+  subgraph grp_the_naga_clan["The Naga Clan"]
+    character_rakshak_takshak("Rakshak Takshak")
+  end
+  event_forest_cultivation_transmission["Two Teachings Beneath the Ancient Tree (draft)"]
+  event_four_marbles_lodging_charter["The Public Lodging Charter of Four Marbles (draft)"]
+  event_four_marbles_mining_takeover["The Sanctuary Passes to the Mining Concern"]
+  event_four_marbles_survey["The Seven Survey the Forest Above the Trade Routes (draft)"]
+  event_indra_defeats_first_marici["Indra Defeats the First Mariçi"]
   event_last_attendance_of_manjalaya["The Last Attendance of Manjalaya (draft)"]
+  character_aparajita --> event_forest_cultivation_transmission
+  character_aparajita --> event_four_marbles_survey
+  character_aruka --> event_four_marbles_survey
+  character_aryadeva --> event_forest_cultivation_transmission
+  character_aryadeva --> event_four_marbles_lodging_charter
+  character_aryadeva --> event_four_marbles_mining_takeover
+  character_aryadeva --> event_four_marbles_survey
+  character_first_marici --> event_indra_defeats_first_marici
   character_gagdji --> event_last_attendance_of_manjalaya
+  character_indra --> event_indra_defeats_first_marici
+  character_manibhadra --> event_four_marbles_survey
   character_manjalaya --> event_last_attendance_of_manjalaya
+  character_mrenalini --> event_four_marbles_lodging_charter
+  character_mrenalini --> event_four_marbles_mining_takeover
+  character_mrenalini --> event_four_marbles_survey
+  character_sardula --> event_forest_cultivation_transmission
   character_sarishne --> event_last_attendance_of_manjalaya
+  character_taksavarman --> event_four_marbles_survey
+  character_tissa --> event_four_marbles_survey
+  character_valisena --> event_forest_cultivation_transmission
 ```
 
-6 character(s), 1 event(s) they appear in, 2 group(s).
+18 character(s), 6 event(s) they appear in, 10 group(s).
 
-**Present in no event of this era:** Kalyani, Vairochana, Vusajc Karthakur.
+**Present in no event of this era:** Kalyani, Rakshak Takshak, Vairochana, Vusajc Karthakur.
+
+## Recorded family links
+
+Across eras, including secondary accounts. Parentage is untyped. Drafts and rebirths are excluded.
+
+### Parent → child
+
+- Kavi → Kael
+- Kavik → Aasha
+- Kavik → Mehme
+- Kavik → Shaashak
+- Khadi → Arin
+- Khadi → Mira
+- Khadi → Sarita
+- Lira → Jarek
+- Lira → Varna
+- Manjalaya → Asura-Tainted Princess
+- Orek → iKnaya
+- Orek → Kavik
+- Orek → Sira
+- Orek → Thren
+- Pashupati Chakravarthy → Varunesh
+- Shaashak → Sarita
+- Torin → Jarek
+- Torin → Varna
+- Vara-Ma → iKnaya
+- Vara-Ma → Kavik
+- Vara-Ma → Sira
+- Vara-Ma → Thren
+
+### Siblings
+
+- Arin and Mira
+- Aasha and Mehme
+- Aasha and Shaashak
+- Bela and Ranu
+- iKnaya and Kavik
+- iKnaya and Sira
+- iKnaya and Thren
+- Jarek and Varna
+- Kavik and Sira
+- Kavik and Thren
+- Mehme and Shaashak
+- Sira and Thren
+
+### Spouses
+
+- Arin and Mehme
+- Bela and Meera
+- Khadi and Nila
+- Khadi and Shaashak
+- Lira and Torin
+- Manjalaya and Varunesh
+- Meera and Ranu
+- Mehme and Mira
+- Mehme and Varna
+- Orek and Vara-Ma

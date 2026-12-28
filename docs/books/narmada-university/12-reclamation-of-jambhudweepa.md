@@ -75,7 +75,7 @@ The reclamation was not complete when the first enemy withdrew. It required a se
 
 ## Editorial extraction register (out of universe)
 
-Follows [AUTHORING.md](../../../database/AUTHORING.md). Only this volume contains ingestible fenced JSON, one new event per block. All fourteen are proposed, with provisional Deep Antiquity placement and unknown locations/dates left null. Empty participants means no named participant established, not an empty historical gathering. Vaishura's final presence and Daedrasura's involvement are unresolved and are not formal participants. Existing events are references only, not duplicate payloads.
+Follows [AUTHORING.md](../../../database/AUTHORING.md). These fenced blocks record the original submission, one event per block. All fourteen are proposed, with provisional Deep Antiquity placement and unknown locations/dates left null. Empty participants means no named participant established, not an empty historical gathering. Vaishura's final presence and Daedrasura's involvement are unresolved and are not formal participants. Existing events are references only, not duplicate payloads.
 
 ```json
 {
@@ -514,7 +514,7 @@ Follows [AUTHORING.md](../../../database/AUTHORING.md). Only this volume contain
 }
 ```
 
-### Existing event edge updates (future, manual)
+### Existing event edges recorded
 
 | Existing event | Field | Proposed addition |
 | --- | --- | --- |
@@ -524,7 +524,7 @@ Follows [AUTHORING.md](../../../database/AUTHORING.md). Only this volume contain
 
 Preserve existing edges; the new chain supplements rather than deletes them. No link from the first covenant to the Shell Pact is asserted. All new internal edges are reciprocal. Existing Owlman participation in prehistoric Gondwana Intervention predates his registered first appearance; retain this discrepancy for separate review.
 
-### Existing character updates (future, manual)
+### Existing character updates recorded
 
 `ingest_draft.py` rejects existing IDs; do not include replacement character payloads in JSON fences. Apply approved additions to existing records, preserving all other fields and existing sources. Do not downgrade primary records to draft or add a non-schema event-list field; participation is stored in events.
 
@@ -536,6 +536,6 @@ Preserve existing edges; the new chain supplements rather than deletes them. No 
 
 Append the corresponding manuscript path to sources only upon approval. No Vaishura or Daedrasura identity, status or epoch changes proposed.
 
-### Future validation and ingestion
+### Archive status
 
-From a repository checkout, run `python utils/ingest_draft.py docs/books/narmada-university/12-reclamation-of-jambhudweepa.md` without `--apply`. Review all proposed entities and unresolved chronology before any write. After separate authorization, ingest new events, apply reciprocal existing-edge and character updates, run `python utils/update_index.py --bump minor`, then `python utils/lint_story.py`, `python utils/check_playability.py`, and `python utils/check_export_boundary.py`. Review bundle version effects and regenerate timeline, Mermaid and atlas as AUTHORING.md directs. No ingestion, manifest update, regeneration or database write is authorized by this manuscript.
+The fourteen draft IDs, the three reciprocal edge changes and the roles of Lionman, Owlman and the Ammonite Man are already present. Preserve the extraction blocks as the historical proposal. Edit the corresponding records for corrections rather than ingesting these blocks again.

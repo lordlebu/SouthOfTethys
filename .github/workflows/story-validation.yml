@@ -31,6 +31,9 @@ jobs:
       - name: Run linting (database/ consistency)
         run: python utils/lint_story.py
 
+      - name: Test kinship validation
+        run: python utils/test_kinship.py
+
       # The lore layer is about to grow a great deal and almost none of it is meant to ship.
       # This proves it cannot reach the game by accident: every folder in database/ is
       # explicitly exported or explicitly withheld, and the bundle the exporter would write

@@ -1,6 +1,6 @@
 # Narmada University — Studies in Ancient Testimony
 
-Twelve in-universe historical manuscripts (including four proposed reclamation volumes). These books are fictional scholarship, not a replacement for structured game canon.
+The University preserves historical testimony, proposed reconstructions and a prospective field expedition. Read the [canon decisions](../../decisions.md#narmada-university--mortality-offices-and-transmission) alongside the manuscripts.
 
 1. [The Elder Asuras](01-elder-asuras.md)
 2. [The Forgotten Houses](02-forgotten-houses.md)
@@ -16,7 +16,7 @@ Twelve in-universe historical manuscripts (including four proposed reclamation v
 11. [Ammonite Man: The Memory of Tethys](11-ammonite-man-memory-of-tethys.md)
 12. [The Reclamation of Jambhudweepa: The Two Wars of the Elders](12-reclamation-of-jambhudweepa.md)
 
-Volumes IX–XII are proposed historical reconstructions, extending the prehistoric and Deep Antiquity narrative without altering the established Asura dossiers or structured canon. The Asura defeat precedes the defeat of avian political supremacy; Daedrasura’s early manifestation and precise chronology remain unresolved.
+Volumes IX–XII are proposed historical reconstructions, extending the prehistoric and Deep Antiquity narrative through draft events alongside the established Asura dossiers. The Asura defeat precedes the defeat of avian political supremacy; Daedrasura’s early manifestation and precise chronology remain unresolved.
 
 **Continuity reference:** [Asura Character–Event Concordance](character-event-concordance.md) links the characters to recorded events, identifies conflicting first-appearance epochs and unresolved locations, and distinguishes hidden witnesses from event participants.
 
@@ -27,10 +27,10 @@ Volumes IX–XII are proposed historical reconstructions, extending the prehisto
 - Asura Loka is not a verified geographical homeland.
 - Rahu and Ketu are **mathematical eclipse nodes**; consciousness is unproven. They are not identified with living Asura planets.
 - Manjalaya's death chronology remains provisional; Vaishura remains one deceased individual.
-- No character JSON, game schema, event participant, location or gameplay modifications are made by these manuscripts.
+- The [ancestral register](ancestral-transmissions/00-ancestral-transmission-atlas.md#register-of-transmission) distinguishes mortal bearers from titles, communities and celestial identities.
 
 ## Status
-Draft university manuscripts for editorial review. The original approved character dossiers remain intact pending a separate dependency and taxonomy migration.
+Read the status of each record separately. The [Harappan witness register](harappan-convergence/24-historical-event-and-witness-register.md) distinguishes attested participants from the later transmission of teaching. Unreviewed reconstructions remain drafts.
 
 ## New political-history series (draft)
 [From Civilization Dawn to the Nations of Machinery](nine-traditions/README.md) reconstructs the missing state-building centuries: dynasties and confederacies, commercial leagues, ethnic movements, constitutional struggles and the transitions into eight existing Age of Machinery polities. The nine traditions' local testimony dossiers are **supporting source narratives**, not a substitute for political history. All new treaties, revolutions and intermediate polities are editorial proposals; no structured canon is changed.
@@ -44,7 +44,7 @@ Draft university manuscripts for editorial review. The original approved charact
 All nineteen individuals in the Nine Houses register are mortal political actors of the **Early Age of Machinery**, active around or after the proposed Year 2,200 threshold. They personally participate in industrial nation-building, constitutional settlements and ethnic or labour movements. Earlier institutions and customs belong to unnamed predecessors, not these individuals. Any named movement or settlement involving them belongs to Early Machinery; earlier phases describe its institutional antecedents only. See [the character register](nine-traditions/00-chronicle-of-nine-houses.md). Exact lifetimes remain unassigned; the proposed elapsed chronology and existing Dawn characters are unchanged.
 
 ## Reclamation authoring register
-Volumes IX–XII explicitly identify their principal epoch as proposed Deep Antiquity. [Volume XII's editorial extraction register](12-reclamation-of-jambhudweepa.md#editorial-extraction-register-out-of-universe) holds fourteen draft event JSON blocks, reciprocal-edge instructions for existing events and manual character update proposals following [AUTHORING.md](../../../database/AUTHORING.md). Run the ingestion utility in read-only mode before any future approved database changes. No database files are modified by these manuscripts.
+Volumes IX–XII reconstruct Deep Antiquity. [Volume XII’s register](12-reclamation-of-jambhudweepa.md#editorial-extraction-register-out-of-universe) preserves the original draft handoff. The events and reciprocal edges are already indexed.
 
 ## Proposed field expedition (Volume XIII)
-[The Hidden Valley of Meru and the Guardians of Soma](13-hidden-valley-of-meru.md) follows the established Meru foothills inquiry into a possible later mountain expedition, exploring the Gandharva custodians, Mariçi's undated judgment by Indra, the survival of Soma and the responsibility of returning safely. The hidden sanctuary and its inhabitants are proposed, not verified discoveries. The existing foothill journey, glass-herbalist custom and structured canon remain unchanged; the Pinaka & Gandiv handoff is narrative only.
+[The Hidden Valley of Meru and the Guardians of Soma](13-hidden-valley-of-meru.md) distinguishes the established foothill journey and the succession of Mariçi from the proposed expedition and Gandharva sanctuary. See also [the two islands](nine-traditions/14-character-event-register.md#vi-the-two-islands) for the House of Four Marbles and the separate forest testimony.

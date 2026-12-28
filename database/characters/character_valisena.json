@@ -1,0 +1,17 @@
+{
+  "id": "character_valisena",
+  "type": "character",
+  "name": "Vālisena",
+  "species": "vanara",
+  "culture": "vanara",
+  "status": "deceased",
+  "roles": [
+    "spiritual cultivator"
+  ],
+  "notes": "Vālisena belonged to a later generation of Vanaras in the wood carried away by the living mountain. The carvings beneath the tree preserved what his people remembered of its ascent. On hearing of the mainland workshops and settlements, he entrusted the spiritual discipline of his community to Āryadeva. He died peacefully after the transmission.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

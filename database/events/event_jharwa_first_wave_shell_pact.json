@@ -12,7 +12,8 @@
     "event_great_devolvement_vanaras"
   ],
   "successors": [
-    "event_retreat_of_owlman"
+    "event_retreat_of_owlman",
+    "event_court_rites_fragment"
   ],
   "causes": [
     "The freezing of the northern steppes during the Pleistocene Glaciation",
@@ -26,6 +27,7 @@
   "canon": "primary",
   "sources": [
     "Jharwa Cave-Paintings of Muria",
-    "iKnaya Subayai Palm-Leaf logs"
+    "iKnaya Subayai Palm-Leaf logs",
+    "docs/pashupati_jharwa_eight_decision_audit.md"
   ]
 }

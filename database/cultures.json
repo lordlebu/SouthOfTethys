@@ -5,7 +5,7 @@
   "cultures": [
     {
       "id": "harappan",
-      "count": 15,
+      "count": 16,
       "given_names": [
         "Tharek",
         "Mehrun",
@@ -42,7 +42,7 @@
     },
     {
       "id": "kia",
-      "count": 4,
+      "count": 5,
       "given_names": [
         "Dakh",
         "Uvi",
@@ -98,7 +98,7 @@
     },
     {
       "id": "jharwa",
-      "count": 2,
+      "count": 3,
       "homelands": [
         {
           "epoch": "epoch_current",
@@ -114,11 +114,11 @@
     },
     {
       "id": "vanara",
-      "count": 2
+      "count": 3
     },
     {
       "id": "vedda",
-      "count": 3,
+      "count": 4,
       "homelands": [
         {
           "epoch": "epoch_current",
@@ -144,7 +144,7 @@
     },
     {
       "id": "yaksha",
-      "count": 2,
+      "count": 3,
       "homelands": [
         {
           "epoch": "epoch_current",
@@ -160,7 +160,7 @@
     },
     {
       "id": "ancient_court",
-      "count": 2
+      "count": 3
     },
     {
       "id": "asura_hybrid",
@@ -705,7 +705,7 @@
     },
     {
       "id": "tendua",
-      "count": 0,
+      "count": 1,
       "note": "The Tenduas as a people: articulate, sphinx-like simian-felids of a Permian line, with speech, deep feeling and an old love of riddles, geography and philosophy. Some were corrupted into manticores; the uncorrupted are reclusive and noble. Lore only: no given names, so the game deals no strangers of them.",
       "homelands": [
         {

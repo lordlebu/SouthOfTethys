@@ -1,0 +1,19 @@
+{
+  "id": "event_court_rites_fragment",
+  "type": "event",
+  "title": "The Court Rites Survive in Fragments",
+  "epoch": "epoch_migrations",
+  "participants": [],
+  "location": "place_ancient_courts",
+  "predecessors": [
+    "event_jharwa_first_wave_shell_pact"
+  ],
+  "successors": [],
+  "summary": "The old court endured for generations after the first Jharwa arrivals. Restricted teaching left some custodians able to repeat gestures whose uses they no longer understood. Fragments entered later communities. Neither inherited incapacity nor a date of dissolution follows.",
+  "canon": "secondary",
+  "sources": [
+    "docs/pashupati_jharwa_eight_decision_audit.md",
+    "docs/books/narmada-university/ancestral-transmissions/00-ancestral-transmission-atlas.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mythology_maruts",
+  "type": "mythology",
+  "name": "Maruts",
+  "domain": [
+    "storms"
+  ],
+  "aspect": "Collective storm watch and response",
+  "notes": "A warning carried little value unless several parties acted upon it. The frontier tradition remembers the Maruts in the concerted work that followed a reading of the winds. The observers associated with Vāta distinguished ordinary weather from an omen. Neither reading identifies a company of named immortals.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/celestial-maruts.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

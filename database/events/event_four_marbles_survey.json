@@ -1,0 +1,29 @@
+{
+  "id": "event_four_marbles_survey",
+  "type": "event",
+  "title": "The Seven Survey the Forest Above the Trade Routes",
+  "epoch": null,
+  "participants": [
+    "character_manibhadra",
+    "character_taksavarman",
+    "character_tissa",
+    "character_aruka",
+    "character_mrenalini",
+    "character_aryadeva",
+    "character_aparajita"
+  ],
+  "location": "place_garudasaur_forest",
+  "predecessors": [
+    "event_garudasaur_forest_ascent",
+    "event_sky_island_survey_expansion"
+  ],
+  "successors": [
+    "event_forest_cultivation_transmission"
+  ],
+  "summary": "Tissā proposed an aerial negotiation and survey. An unnamed pilot carried seven delegates by whale-blimp to the inhabited forest. Their landing conferred no mineral rights. The route drew on a tradition of flight already established in Civilization Dawn.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

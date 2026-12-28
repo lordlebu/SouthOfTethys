@@ -1,0 +1,14 @@
+{
+  "id": "faction_house_of_four_marbles",
+  "type": "faction",
+  "name": "House of Four Marbles",
+  "culture": "trader",
+  "notes": "Temple lodging and mercantile establishment dedicated to Prajāpati. Its public obligation to shelter travellers survived the withdrawal of patrons. Administrators of the mining concern inherited the premises. No succession to religious authority follows from that transfer.",
+  "canon": "secondary",
+  "sources": [
+    "docs/story-drafts/the-temple-that-kept-the-sky.md",
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

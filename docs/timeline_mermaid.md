@@ -12,15 +12,15 @@ timeline
     section Prehistoric Foundations & Age of Vanaras
         500 MYA – 5 MYA : The Curse of the Hollow Trees : The Turning of Kunti Against the Seedbearer : The Planting of the Moon-Seed : The Establishment of the Womb Rites : The First Move of the Chess of Fate : The Fang vs. Scale Wars : The Domestication of the Fang Vanguard : The Asura Gondwana Intervention
     section Deep Antiquity
-        before the migrations : The Battle of Mohenjodaro : Forging of the Dragon’s Spine (sample) : First Warning from the Deep (draft) : Broken Forest Paths (draft) : Gathering under the Sun (draft) : Covenant of Three Domains (draft) : Fall of the Fang Vanguard (draft) : Shadow Pact of Saraswati : The Primordial Union under the Asura Planet : War against the Asuran Courts (draft) : Closing of the Wounded Lands (draft) : Dispute of the Reclaimed Forests (draft) : Broken Accord (draft) : War of the Feathered Crowns (draft) : Withdrawal of the Feathered Kingdoms (draft) : Vanaran Ascendancy (draft) : Keepers of the Living Memory (draft) : The Great Devolvement : First Covenant of Beast and Human (draft)
+        before the migrations : The Battle of Mohenjodaro : Forging of the Dragon’s Spine (sample) : First Warning from the Deep (draft) : Broken Forest Paths (draft) : The Ascent of the Inhabited Forest : Gathering under the Sun (draft) : Covenant of Three Domains (draft) : Fall of the Fang Vanguard (draft) : Shadow Pact of Saraswati : The Primordial Union under the Asura Planet : War against the Asuran Courts (draft) : Closing of the Wounded Lands (draft) : Dispute of the Reclaimed Forests (draft) : Broken Accord (draft) : War of the Feathered Crowns (draft) : Withdrawal of the Feathered Kingdoms (draft) : Vanaran Ascendancy (draft) : Keepers of the Living Memory (draft) : The Great Devolvement : First Covenant of Beast and Human (draft)
     section Era of Human Migrations
-        50K – 5K years ago : Aravali Massacre & Sanctuary : Battle of Ten Kings (draft) : The Botai Cattle Raid : Dispute over Inherited Household Obligations (draft) : Divodāsa and the Frontier Court (draft) : The Jharwa First-Wave & The Shell Pact : Jharwa Passage into the Yaksha South (draft) : Nārada and the Travelling Witnesses (draft) : Opening of the Naraka Lok Portal : The Narmada Apothecary Herb Quest : The Retreat of Owlman : Sarishne Encounters Manjalaya at a Gate Disturbance (draft) : River Passage of the Bharata Force (draft) : Victory Recitals at the Bharata Court (draft) : Viśvāmitra Lays Down His Seat (draft) : Wiznu and Aryaman Appeal to the Thunder-Bearer (draft)
+        50K – 5K years ago : Aravali Massacre & Sanctuary : Battle of Ten Kings (draft) : The Botai Cattle Raid : Dispute over Inherited Household Obligations (draft) : Divodāsa and the Frontier Court (draft) : The Jharwa First-Wave & The Shell Pact : The Court Rites Survive in Fragments : Jharwa Passage into the Yaksha South (draft) : Nārada and the Travelling Witnesses (draft) : Opening of the Naraka Lok Portal : The Narmada Apothecary Herb Quest : The Retreat of Owlman : Sarishne Encounters Manjalaya at a Gate Disturbance (draft) : River Passage of the Bharata Force (draft) : Victory Recitals at the Bharata Court (draft) : Viśvāmitra Lays Down His Seat (draft) : Wiznu and Aryaman Appeal to the Thunder-Bearer (draft)
     section Civilization Dawn (Lothal Era)
         c. 3000 – 500 BCE : Bharata Settlement at Hastinapura (draft) : The Final Voyage of the Kelpfang : The Storm-Bone Khan's Warning at Lothal : The Wandering of the Narmada Seed-Mind : Silvershore War : Founding of Lothal : Black Lotus Siege : The Stone Pact : Tendua Crisis and Assassination of Kavik : Retrieval of the Mask of Harappa : Exile of Shaashak and Khadi : The Awakening of the Mask of Vaṛkesh : Birth of Sarita Silversong : Urva and the Eastern Bhṛgu Teaching Succession (draft) : Aurva and the Garudasaur Blood Tradition (draft) : Yadu Foundation of North Dwarka (draft)
     section The Age of Machinery
-        ~1920s equivalent : Agasthya’s Southern Exchange with the Yakshas (draft) : The Antarctic Ice Wall Expedition : Lothal’s Factory Drainage Dispute (draft) : The Cartographic & Mercantile Accord : Chandraketugarh Garudasaur Blood Feud : Delta Embankment Repair and Relief Settlement (draft) : The Delta Outrigger Skirmishes : Drilling Halted at the Dwarka Gate : Eastern Seed Reserve Negotiations (draft) : The Frontier Marrow Wars : Compact of the Furnace Houses (draft) : The Great Coal & Dolmen War : The Great Marrow & Coal War : The Day the Ground Broke at the Great Junction : Grove and Hill Obligations Enter a Legal Roll (draft) : Hill Assembly Affirms Common Spring Access (draft) : The Mappa Mundi Colonial Insurgencies : The Mappa Mundi Telegraph Sabotage : The Moriah Spore-Blight : Narmada Archives Rival Grove Concession Copies (draft) : Narmada Compares Shadow Tables with Telegraph Time (draft) : The Narmada Upriver Expedition : The Gondwana Spacetime Teleportation : The Battered Ekranoplan's Ice Wall Voyage : Nilgiri Freight Route Hearing (draft) : The Paratethyan Lock Blockades : Polar Voyagers Arrive at Tamralinga : Dispute over Patent Claims on Charcoal Measures (draft) : Rail Succession Wars (draft) : Highland Hearing at the Landslip (draft) : The Saraswati Canal Drains : Highland Winter Passage Agreement (draft) : Tide-Lock Three Opens : Nilgiri Shared Pasture Agreement (draft) : The Undersea Lava River and the Red Fog : Upland Watershed Quarry Pact (draft) : Debate over a Shared Seasonal Reckoning (draft)
+        ~1920s equivalent : Agasthya’s Southern Exchange with the Yakshas (draft) : The Antarctic Ice Wall Expedition : Lothal’s Factory Drainage Dispute (draft) : The Cartographic & Mercantile Accord : Delta Embankment Repair and Relief Settlement (draft) : The Delta Outrigger Skirmishes : Drilling Halted at the Dwarka Gate : Eastern Seed Reserve Negotiations (draft) : The Frontier Marrow Wars : Compact of the Furnace Houses (draft) : The Great Coal & Dolmen War : The Great Marrow & Coal War : The Day the Ground Broke at the Great Junction : Grove and Hill Obligations Enter a Legal Roll (draft) : Hill Assembly Affirms Common Spring Access (draft) : The Mappa Mundi Colonial Insurgencies : The Mappa Mundi Telegraph Sabotage : The Moriah Spore-Blight : Narmada Archives Rival Grove Concession Copies (draft) : Narmada Compares Shadow Tables with Telegraph Time (draft) : The Narmada Upriver Expedition : The Gondwana Spacetime Teleportation : The Battered Ekranoplan's Ice Wall Voyage : Nilgiri Freight Route Hearing (draft) : The Paratethyan Lock Blockades : Polar Voyagers Arrive at Tamralinga : Dispute over Patent Claims on Charcoal Measures (draft) : Rail Succession Wars (draft) : Highland Hearing at the Landslip (draft) : The Saraswati Canal Drains : Highland Winter Passage Agreement (draft) : Tide-Lock Three Opens : Nilgiri Shared Pasture Agreement (draft) : The Undersea Lava River and the Red Fog : Upland Watershed Quarry Pact (draft) : Debate over a Shared Seasonal Reckoning (draft) : Chandraketugarh Garudasaur Blood Feud : The Workers of Four Marbles Claim Their Commons (draft)
     section Post-Cataclysmic Era (The Great Shattering)
-        after the Collapse : The Golden Season on the Wetlands : The Night of Red Teeth : The Ark Meets Ananya : The Solarpunk Odyssey of the Ark : The Last Puja
+        after the Collapse : The Golden Season on the Wetlands : Ila Records the Two Foothill Habitats : The Proposed Inquiry Beyond Meru Base Camp (draft) : The Night of Red Teeth : The Ark Meets Ananya : The Solarpunk Odyssey of the Ark : The Last Puja
 ```
 
 ## The events, by cause
@@ -44,121 +44,132 @@ graph TD
         E9["Forging of the Dragon’s Spine (sample)"]
         E10["First Warning from the Deep (draft)"]
         E11["Broken Forest Paths (draft)"]
-        E12["Gathering under the Sun (draft)"]
-        E13["Covenant of Three Domains (draft)"]
-        E14["Fall of the Fang Vanguard (draft)"]
-        E15["Shadow Pact of Saraswati"]
-        E16["The Primordial Union under the Asura Planet"]
-        E17["War against the Asuran Courts (draft)"]
-        E18["Closing of the Wounded Lands (draft)"]
-        E19["Dispute of the Reclaimed Forests (draft)"]
-        E20["Broken Accord (draft)"]
-        E21["War of the Feathered Crowns (draft)"]
-        E22["Withdrawal of the Feathered Kingdoms (draft)"]
-        E23["Vanaran Ascendancy (draft)"]
-        E24["Keepers of the Living Memory (draft)"]
-        E25["The Great Devolvement"]
-        E26["First Covenant of Beast and Human (draft)"]
+        E12["The Ascent of the Inhabited Forest"]
+        E13["Gathering under the Sun (draft)"]
+        E14["Covenant of Three Domains (draft)"]
+        E15["Fall of the Fang Vanguard (draft)"]
+        E16["Shadow Pact of Saraswati"]
+        E17["The Primordial Union under the Asura Planet"]
+        E18["War against the Asuran Courts (draft)"]
+        E19["Closing of the Wounded Lands (draft)"]
+        E20["Dispute of the Reclaimed Forests (draft)"]
+        E21["Broken Accord (draft)"]
+        E22["War of the Feathered Crowns (draft)"]
+        E23["Withdrawal of the Feathered Kingdoms (draft)"]
+        E24["Vanaran Ascendancy (draft)"]
+        E25["Keepers of the Living Memory (draft)"]
+        E26["The Great Devolvement"]
+        E27["First Covenant of Beast and Human (draft)"]
     end
     subgraph epoch_migrations["Era of Human Migrations"]
-        E27["Aravali Massacre & Sanctuary"]
-        E28["Battle of Ten Kings (draft)"]
-        E29["The Botai Cattle Raid"]
-        E30["Dispute over Inherited Household Obligations (draft)"]
-        E31["Divodāsa and the Frontier Court (draft)"]
-        E32["The Jharwa First-Wave & The Shell Pact"]
-        E33["Jharwa Passage into the Yaksha South (draft)"]
-        E34["Nārada and the Travelling Witnesses (draft)"]
-        E35["Opening of the Naraka Lok Portal"]
-        E36["The Narmada Apothecary Herb Quest"]
-        E37["The Retreat of Owlman"]
-        E38["Sarishne Encounters Manjalaya at a Gate Disturbance (draft)"]
-        E39["River Passage of the Bharata Force (draft)"]
-        E40["Victory Recitals at the Bharata Court (draft)"]
-        E41["Viśvāmitra Lays Down His Seat (draft)"]
-        E42["Wiznu and Aryaman Appeal to the Thunder-Bearer (draft)"]
+        E28["Aravali Massacre & Sanctuary"]
+        E29["Battle of Ten Kings (draft)"]
+        E30["The Botai Cattle Raid"]
+        E31["Dispute over Inherited Household Obligations (draft)"]
+        E32["Divodāsa and the Frontier Court (draft)"]
+        E33["The Jharwa First-Wave & The Shell Pact"]
+        E34["The Court Rites Survive in Fragments"]
+        E35["Jharwa Passage into the Yaksha South (draft)"]
+        E36["Nārada and the Travelling Witnesses (draft)"]
+        E37["Opening of the Naraka Lok Portal"]
+        E38["The Narmada Apothecary Herb Quest"]
+        E39["The Retreat of Owlman"]
+        E40["Sarishne Encounters Manjalaya at a Gate Disturbance (draft)"]
+        E41["River Passage of the Bharata Force (draft)"]
+        E42["Victory Recitals at the Bharata Court (draft)"]
+        E43["Viśvāmitra Lays Down His Seat (draft)"]
+        E44["Wiznu and Aryaman Appeal to the Thunder-Bearer (draft)"]
     end
     subgraph epoch_civilization_dawn["Civilization Dawn (Lothal Era)"]
-        E43["Bharata Settlement at Hastinapura (draft)"]
-        E44["The Final Voyage of the Kelpfang"]
-        E45["The Storm-Bone Khan's Warning at Lothal"]
-        E46["The Wandering of the Narmada Seed-Mind"]
-        E47["Silvershore War"]
-        E48["Founding of Lothal"]
-        E49["Black Lotus Siege"]
-        E50["The Stone Pact"]
-        E51["Tendua Crisis and Assassination of Kavik"]
-        E52["Retrieval of the Mask of Harappa"]
-        E53["Exile of Shaashak and Khadi"]
-        E54["The Awakening of the Mask of Vaṛkesh"]
-        E55["Birth of Sarita Silversong"]
-        E56["Urva and the Eastern Bhṛgu Teaching Succession (draft)"]
-        E57["Aurva and the Garudasaur Blood Tradition (draft)"]
-        E58["Yadu Foundation of North Dwarka (draft)"]
+        E45["Bharata Settlement at Hastinapura (draft)"]
+        E46["The Final Voyage of the Kelpfang"]
+        E47["The Storm-Bone Khan's Warning at Lothal"]
+        E48["The Wandering of the Narmada Seed-Mind"]
+        E49["Silvershore War"]
+        E50["Founding of Lothal"]
+        E51["Black Lotus Siege"]
+        E52["The Stone Pact"]
+        E53["Tendua Crisis and Assassination of Kavik"]
+        E54["Retrieval of the Mask of Harappa"]
+        E55["Exile of Shaashak and Khadi"]
+        E56["The Awakening of the Mask of Vaṛkesh"]
+        E57["Birth of Sarita Silversong"]
+        E58["Urva and the Eastern Bhṛgu Teaching Succession (draft)"]
+        E59["Aurva and the Garudasaur Blood Tradition (draft)"]
+        E60["Yadu Foundation of North Dwarka (draft)"]
     end
     subgraph epoch_current["The Age of Machinery"]
-        E59["Agasthya’s Southern Exchange with the Yakshas (draft)"]
-        E60["The Antarctic Ice Wall Expedition"]
-        E61["Lothal’s Factory Drainage Dispute (draft)"]
-        E62["The Cartographic & Mercantile Accord"]
-        E63["Chandraketugarh Garudasaur Blood Feud"]
-        E64["Delta Embankment Repair and Relief Settlement (draft)"]
-        E65["The Delta Outrigger Skirmishes"]
-        E66["Drilling Halted at the Dwarka Gate"]
-        E67["Eastern Seed Reserve Negotiations (draft)"]
-        E68["The Frontier Marrow Wars"]
-        E69["Compact of the Furnace Houses (draft)"]
-        E70["The Great Coal & Dolmen War"]
-        E71["The Great Marrow & Coal War"]
-        E72["The Day the Ground Broke at the Great Junction"]
-        E73["Grove and Hill Obligations Enter a Legal Roll (draft)"]
-        E74["Hill Assembly Affirms Common Spring Access (draft)"]
-        E75["The Mappa Mundi Colonial Insurgencies"]
-        E76["The Mappa Mundi Telegraph Sabotage"]
-        E77["The Moriah Spore-Blight"]
-        E78["Narmada Archives Rival Grove Concession Copies (draft)"]
-        E79["Narmada Compares Shadow Tables with Telegraph Time (draft)"]
-        E80["The Narmada Upriver Expedition"]
-        E81["The Gondwana Spacetime Teleportation"]
-        E82["The Battered Ekranoplan's Ice Wall Voyage"]
-        E83["Nilgiri Freight Route Hearing (draft)"]
-        E84["The Paratethyan Lock Blockades"]
-        E85["Polar Voyagers Arrive at Tamralinga"]
-        E86["Dispute over Patent Claims on Charcoal Measures (draft)"]
-        E87["Rail Succession Wars (draft)"]
-        E88["Highland Hearing at the Landslip (draft)"]
-        E89["The Saraswati Canal Drains"]
-        E90["Highland Winter Passage Agreement (draft)"]
-        E91["Tide-Lock Three Opens"]
-        E92["Nilgiri Shared Pasture Agreement (draft)"]
-        E93["The Undersea Lava River and the Red Fog"]
-        E94["Upland Watershed Quarry Pact (draft)"]
-        E95["Debate over a Shared Seasonal Reckoning (draft)"]
+        E61["Agasthya’s Southern Exchange with the Yakshas (draft)"]
+        E62["The Antarctic Ice Wall Expedition"]
+        E63["Lothal’s Factory Drainage Dispute (draft)"]
+        E64["The Cartographic & Mercantile Accord"]
+        E65["Delta Embankment Repair and Relief Settlement (draft)"]
+        E66["The Delta Outrigger Skirmishes"]
+        E67["Drilling Halted at the Dwarka Gate"]
+        E68["Eastern Seed Reserve Negotiations (draft)"]
+        E69["The Frontier Marrow Wars"]
+        E70["Compact of the Furnace Houses (draft)"]
+        E71["The Great Coal & Dolmen War"]
+        E72["The Great Marrow & Coal War"]
+        E73["The Day the Ground Broke at the Great Junction"]
+        E74["Grove and Hill Obligations Enter a Legal Roll (draft)"]
+        E75["Hill Assembly Affirms Common Spring Access (draft)"]
+        E76["The Mappa Mundi Colonial Insurgencies"]
+        E77["The Mappa Mundi Telegraph Sabotage"]
+        E78["The Moriah Spore-Blight"]
+        E79["Narmada Archives Rival Grove Concession Copies (draft)"]
+        E80["Narmada Compares Shadow Tables with Telegraph Time (draft)"]
+        E81["The Narmada Upriver Expedition"]
+        E82["The Gondwana Spacetime Teleportation"]
+        E83["The Battered Ekranoplan's Ice Wall Voyage"]
+        E84["Nilgiri Freight Route Hearing (draft)"]
+        E85["The Paratethyan Lock Blockades"]
+        E86["Polar Voyagers Arrive at Tamralinga"]
+        E87["Dispute over Patent Claims on Charcoal Measures (draft)"]
+        E88["Rail Succession Wars (draft)"]
+        E89["Highland Hearing at the Landslip (draft)"]
+        E90["The Saraswati Canal Drains"]
+        E91["Highland Winter Passage Agreement (draft)"]
+        E92["Tide-Lock Three Opens"]
+        E93["Nilgiri Shared Pasture Agreement (draft)"]
+        E94["The Undersea Lava River and the Red Fog"]
+        E95["Upland Watershed Quarry Pact (draft)"]
+        E96["Debate over a Shared Seasonal Reckoning (draft)"]
+        E106["Chandraketugarh Garudasaur Blood Feud"]
+        E112["The Workers of Four Marbles Claim Their Commons (draft)"]
     end
     subgraph epoch_post_cataclysm["Post-Cataclysmic Era (The Great Shattering)"]
-        E96["The Golden Season on the Wetlands"]
-        E97["The Night of Red Teeth"]
-        E98["The Ark Meets Ananya"]
-        E99["The Solarpunk Odyssey of the Ark"]
-        E100["The Last Puja"]
+        E97["The Golden Season on the Wetlands"]
+        E98["Ila Records the Two Foothill Habitats"]
+        E99["The Proposed Inquiry Beyond Meru Base Camp (draft)"]
+        E100["The Night of Red Teeth"]
+        E101["The Ark Meets Ananya"]
+        E102["The Solarpunk Odyssey of the Ark"]
+        E103["The Last Puja"]
     end
-    E101["Argenthal Settlement (draft)"]
-    E102["Eastern Bhṛgu Teaching Reaches the Vedda Guilds (draft)"]
-    E103["Dual Coral Crown Treaties (draft)"]
-    E104["Federal Harbour Charter (draft)"]
-    E105["Formation of the Furnace Confederacy (draft)"]
-    E106["The Last Attendance of Manjalaya (draft)"]
-    E107["Lothal Canal Compact (draft)"]
-    E108["Nine-Pass Peace (draft)"]
-    E109["Plateau Charter Crisis (draft)"]
-    E110["Pragjyotisha Hill Autonomy Charter (draft)"]
-    E111["Pragjyotisha Adopts the Twin Reckoning (draft)"]
-    E112["Expansion of Sky-Island Survey and Mineral Transport (draft)"]
-    E113["Vanga Seed Fleet (draft)"]
-    E114["Vijayan High Pasture Treaty (draft)"]
-    E115["Vijayan Watershed Compact (draft)"]
-    E116["War of the Three Estuaries (draft)"]
-    E117["Lothal Guild Settlement (draft)"]
+    E104["Argenthal Settlement (draft)"]
+    E105["Eastern Bhṛgu Teaching Reaches the Vedda Guilds (draft)"]
+    E107["Dual Coral Crown Treaties (draft)"]
+    E108["Federal Harbour Charter (draft)"]
+    E109["Formation of the Furnace Confederacy (draft)"]
+    E110["The Public Lodging Charter of Four Marbles (draft)"]
+    E111["The Sanctuary Passes to the Mining Concern"]
+    E113["The Contraction of the Aerial Workings"]
+    E114["Indra Defeats the First Mariçi"]
+    E115["The Last Attendance of Manjalaya (draft)"]
+    E116["Lothal Canal Compact (draft)"]
+    E117["Nine-Pass Peace (draft)"]
+    E118["Plateau Charter Crisis (draft)"]
+    E119["Pragjyotisha Hill Autonomy Charter (draft)"]
+    E120["Pragjyotisha Adopts the Twin Reckoning (draft)"]
+    E121["Expansion of Sky-Island Survey and Mineral Transport (draft)"]
+    E122["The Seven Survey the Forest Above the Trade Routes (draft)"]
+    E123["Two Teachings Beneath the Ancient Tree (draft)"]
+    E124["Vanga Seed Fleet (draft)"]
+    E125["Vijayan High Pasture Treaty (draft)"]
+    E126["Vijayan Watershed Compact (draft)"]
+    E127["War of the Three Estuaries (draft)"]
+    E128["Lothal Guild Settlement (draft)"]
     E0 --> E2
     E1 --> E2
     E2 --> E3
@@ -166,15 +177,15 @@ graph TD
     E5 --> E7
     E5 --> E6
     E6 --> E7
-    E7 --> E25
+    E7 --> E26
     E7 --> E10
-    E8 --> E15
+    E8 --> E16
     E10 --> E11
-    E11 --> E12
-    E12 --> E13
+    E11 --> E13
+    E12 --> E122
     E13 --> E14
-    E14 --> E17
-    E17 --> E18
+    E14 --> E15
+    E15 --> E18
     E18 --> E19
     E19 --> E20
     E20 --> E21
@@ -182,37 +193,48 @@ graph TD
     E22 --> E23
     E23 --> E24
     E24 --> E25
-    E25 --> E32
     E25 --> E26
-    E27 --> E100
-    E28 --> E40
-    E29 --> E35
-    E32 --> E37
-    E35 --> E45
-    E35 --> E36
-    E36 --> E45
-    E45 --> E51
-    E45 --> E46
-    E47 --> E49
+    E26 --> E33
+    E26 --> E27
+    E28 --> E103
+    E29 --> E42
+    E30 --> E37
+    E33 --> E39
+    E33 --> E34
+    E35 --> E61
+    E37 --> E47
+    E37 --> E38
+    E38 --> E47
+    E47 --> E53
     E47 --> E48
-    E48 --> E50
-    E48 --> E49
+    E49 --> E51
     E49 --> E50
+    E50 --> E52
     E50 --> E51
     E51 --> E52
-    E51 --> E53
     E52 --> E53
     E53 --> E54
     E53 --> E55
-    E56 --> E57
-    E60 --> E99
-    E70 --> E71
-    E72 --> E96
-    E74 --> E88
-    E80 --> E81
+    E54 --> E55
+    E55 --> E56
+    E55 --> E57
+    E58 --> E59
+    E59 --> E105
+    E62 --> E102
+    E71 --> E72
+    E73 --> E97
+    E75 --> E89
     E81 --> E82
-    E82 --> E99
-    E96 --> E97
-    E97 --> E98
-    E116 --> E117
+    E82 --> E83
+    E83 --> E102
+    E97 --> E100
+    E98 --> E99
+    E100 --> E101
+    E105 --> E106
+    E110 --> E111
+    E111 --> E112
+    E111 --> E113
+    E121 --> E122
+    E122 --> E123
+    E127 --> E128
 ```

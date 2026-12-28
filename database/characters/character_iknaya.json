@@ -16,6 +16,10 @@
     "co-ruler"
   ],
   "relations": {
+    "parents": [
+      "character_orek",
+      "character_vara_ma"
+    ],
     "siblings": [
       "character_kavik",
       "character_sira",

@@ -35,7 +35,8 @@
     "participants": [
       "character_kunti",
       "character_jambanson",
-      "character_daedrasura"
+      "character_daedrasura",
+      "character_shukradeva"
     ],
     "predecessors": [],
     "successors": [
@@ -49,12 +50,13 @@
       "Kunti is set against the Seedbearer of the South and made to unpick his restorative work",
       "The conflict is remembered as the tricked goddess's, though none of it was her doing"
     ],
-    "summary": "Weaponised by the Asura guru Shukradeva and by Daedrasura, the celestial nymph Kunti is turned against Jambanson and made to disrupt his ecological and ancestral memory-seed magic. She is the instrument and not the author of it, which is the whole of her tragedy: the Land of Myst remembers her as the tricked goddess. The University concordance treats this prehistoric attribution as disputed because the Devourer\u2019s established dossier opens in Civilization Dawn.",
+    "summary": "Weaponised by Shukradeva, a mortal human practitioner of Asura knowledge, and by Daedrasura, the celestial nymph Kunti is turned against Jambanson and made to disrupt his ecological and ancestral memory-seed magic. She is the instrument and not the author of it, which is the whole of her tragedy: the Land of Myst remembers her as the tricked goddess. The University concordance treats this prehistoric attribution as disputed because the Devourer\u2019s established dossier opens in Civilization Dawn.",
     "canon": "secondary",
     "sources": [
       "dump/daedrasura-and-kunti-lore.md",
       "docs/books/narmada-university/03-daedrasura-inheritance.md",
-      "docs/books/narmada-university/character-event-concordance.md"
+      "docs/books/narmada-university/character-event-concordance.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
     ]
   },
   {
@@ -347,6 +349,24 @@
     "canon": "draft",
     "sources": [
       "docs/books/narmada-university/12-reclamation-of-jambhudweepa.md"
+    ]
+  },
+  {
+    "id": "event_garudasaur_forest_ascent",
+    "type": "event",
+    "title": "The Ascent of the Inhabited Forest",
+    "epoch": "epoch_deep_antiquity",
+    "participants": [],
+    "location": "place_garudasaur_forest",
+    "predecessors": [],
+    "successors": [
+      "event_four_marbles_survey"
+    ],
+    "summary": "A Garudasaur awakened beneath the woodland and bore its Vanara and Tendua inhabitants to a floating island. Later generations preserved the account in carvings. The fate of the creature remains uncertain.",
+    "canon": "secondary",
+    "sources": [
+      "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
     ]
   },
   {
@@ -916,7 +936,8 @@
       "event_great_devolvement_vanaras"
     ],
     "successors": [
-      "event_retreat_of_owlman"
+      "event_retreat_of_owlman",
+      "event_court_rites_fragment"
     ],
     "causes": [
       "The freezing of the northern steppes during the Pleistocene Glaciation",
@@ -930,7 +951,27 @@
     "canon": "primary",
     "sources": [
       "Jharwa Cave-Paintings of Muria",
-      "iKnaya Subayai Palm-Leaf logs"
+      "iKnaya Subayai Palm-Leaf logs",
+      "docs/pashupati_jharwa_eight_decision_audit.md"
+    ]
+  },
+  {
+    "id": "event_court_rites_fragment",
+    "type": "event",
+    "title": "The Court Rites Survive in Fragments",
+    "epoch": "epoch_migrations",
+    "participants": [],
+    "location": "place_ancient_courts",
+    "predecessors": [
+      "event_jharwa_first_wave_shell_pact"
+    ],
+    "successors": [],
+    "summary": "The old court endured for generations after the first Jharwa arrivals. Restricted teaching left some custodians able to repeat gestures whose uses they no longer understood. Fragments entered later communities. Neither inherited incapacity nor a date of dissolution follows.",
+    "canon": "secondary",
+    "sources": [
+      "docs/pashupati_jharwa_eight_decision_audit.md",
+      "docs/books/narmada-university/ancestral-transmissions/00-ancestral-transmission-atlas.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
     ]
   },
   {
@@ -941,7 +982,9 @@
     "location": null,
     "participants": [],
     "predecessors": [],
-    "successors": [],
+    "successors": [
+      "event_agasthya_yaksha_southern_exchange"
+    ],
     "summary": "Jharwa travellers reached the southern lands under Yaksha sovereignty before the later Kia journey. The itinerary and generation are unrecorded. The migration-era placement is a working reconstruction.",
     "canon": "draft",
     "sources": [
@@ -1602,7 +1645,9 @@
     "predecessors": [
       "event_urva_eastern_bhrgu_teaching"
     ],
-    "successors": [],
+    "successors": [
+      "event_bhrgu_teaching_enters_vedda_guilds"
+    ],
     "summary": "Aurva develops the eastern teaching tradition of obtaining and preserving Garudasaur blood. Later inheritors transmit it to Vedda guilds; no personal visit to Chandraketugarh or exact kinship is established.",
     "canon": "draft",
     "sources": [
@@ -1635,13 +1680,16 @@
     "participants": [
       "character_agasthya"
     ],
-    "predecessors": [],
+    "predecessors": [
+      "event_jharwa_passage_into_yaksha_south"
+    ],
     "successors": [],
     "summary": "A Kia teacher travelled south and exchanged practices of water management, teaching, civic mediation and recordkeeping. Yaksha custodians chose which practices to adapt and retained their sovereignty.",
     "canon": "draft",
     "sources": [
       "docs/books/narmada-university/harappan-convergence/20-agasthya-the-kia-southward-road.md",
-      "docs/books/narmada-university/harappan-convergence/22-lore-linked-tribal-concordance.md"
+      "docs/books/narmada-university/harappan-convergence/22-lore-linked-tribal-concordance.md",
+      "docs/books/narmada-university/harappan-convergence/24-historical-event-and-witness-register.md"
     ]
   },
   {
@@ -1706,23 +1754,6 @@
       "SouthOfTethys.txt"
     ],
     "location": "settlement_lothal"
-  },
-  {
-    "id": "event_chandraketugarh_garudasaur_blood_feud",
-    "type": "event",
-    "title": "Chandraketugarh Garudasaur Blood Feud",
-    "epoch": "epoch_current",
-    "location": "place_chandraketugarh",
-    "participants": [],
-    "predecessors": [],
-    "successors": [],
-    "summary": "The Vedda apothecary guilds and cultists associated with the Devourer disputed control of the Garudasaur blood supply.",
-    "canon": "secondary",
-    "sources": [
-      "docs/books/narmada-university/harappan-convergence/19-aurva-urva-and-the-eastern-fire-houses.md",
-      "docs/books/narmada-university/03-daedrasura-inheritance.md",
-      "database/places/place_chandraketugarh.json"
-    ]
   },
   {
     "id": "event_delta_custodians_embankment_repair",
@@ -2363,6 +2394,47 @@
     ]
   },
   {
+    "id": "event_ila_meru_foothills",
+    "type": "event",
+    "title": "Ila Records the Two Foothill Habitats",
+    "epoch": "epoch_post_cataclysm",
+    "participants": [
+      "npc_ila"
+    ],
+    "location": "field_map_meru_foothills",
+    "predecessors": [],
+    "successors": [
+      "event_meru_hidden_valley_inquiry"
+    ],
+    "summary": "Ila\u2019s party walks south from the Rail-Head. The western shelf and the shaded eastern slope supply the two observations. Only with permission may a single stalk be carried sealed to the Atelier. The foothill record ends below the proposed high refuge.",
+    "canon": "primary",
+    "sources": [
+      "docs/decisions.md#the-soma-party-walks-south-to-meru--settled-2026-12-05",
+      "database/npcs/npc_ila.json",
+      "database/field_maps/field_map_meru_foothills.json",
+      "docs/books/narmada-university/13-hidden-valley-of-meru.md"
+    ]
+  },
+  {
+    "id": "event_meru_hidden_valley_inquiry",
+    "type": "event",
+    "title": "The Proposed Inquiry Beyond Meru Base Camp",
+    "epoch": "epoch_post_cataclysm",
+    "participants": [],
+    "location": "place_mount_meru",
+    "predecessors": [
+      "event_ila_meru_foothills"
+    ],
+    "successors": [],
+    "summary": "The University proposes a search for surviving Soma above the established foothill route. The account imagines Gandharva water keepers, cultivators and watchkeepers sharing authority with a later Mari\u00e7i. Neither entry nor a grant of plants is attested.",
+    "canon": "draft",
+    "sources": [
+      "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+      "database/npcs/npc_ila.json",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+    ]
+  },
+  {
     "id": "event_night_of_red_teeth",
     "type": "event",
     "title": "The Night of Red Teeth",
@@ -2486,12 +2558,37 @@
     "epoch": null,
     "location": "place_chandraketugarh",
     "participants": [],
-    "predecessors": [],
-    "successors": [],
+    "predecessors": [
+      "event_aurva_garudasaur_blood_teaching"
+    ],
+    "successors": [
+      "event_chandraketugarh_garudasaur_blood_feud"
+    ],
     "summary": "Later inheritors of the eastern Bh\u1e5bgu line brought techniques for handling and conserving Garudasaur blood to existing Vedda healing guilds. The University manuscript reports \u201cGarudasura moss\u201d as a Chandraketugarh guild term for that material. The intermediate places and dates remain open.",
     "canon": "draft",
     "sources": [
-      "docs/books/narmada-university/harappan-convergence/19-aurva-urva-and-the-eastern-fire-houses.md"
+      "docs/books/narmada-university/harappan-convergence/19-aurva-urva-and-the-eastern-fire-houses.md",
+      "docs/books/narmada-university/harappan-convergence/24-historical-event-and-witness-register.md"
+    ]
+  },
+  {
+    "id": "event_chandraketugarh_garudasaur_blood_feud",
+    "type": "event",
+    "title": "Chandraketugarh Garudasaur Blood Feud",
+    "epoch": "epoch_current",
+    "location": "place_chandraketugarh",
+    "participants": [],
+    "predecessors": [
+      "event_bhrgu_teaching_enters_vedda_guilds"
+    ],
+    "successors": [],
+    "summary": "The Vedda apothecary guilds and cultists associated with the Devourer disputed control of the Garudasaur blood supply.",
+    "canon": "secondary",
+    "sources": [
+      "docs/books/narmada-university/harappan-convergence/19-aurva-urva-and-the-eastern-fire-houses.md",
+      "docs/books/narmada-university/03-daedrasura-inheritance.md",
+      "database/places/place_chandraketugarh.json",
+      "docs/books/narmada-university/harappan-convergence/24-historical-event-and-witness-register.md"
     ]
   },
   {
@@ -2540,6 +2637,109 @@
       "docs/books/narmada-university/nine-traditions/states/02-narmada.md",
       "Author\u2019s revised Early Age of Machinery placement and political roles, 2026-11-24.",
       "docs/books/narmada-university/nine-traditions/14-character-event-register.md"
+    ]
+  },
+  {
+    "id": "event_four_marbles_lodging_charter",
+    "type": "event",
+    "title": "The Public Lodging Charter of Four Marbles",
+    "epoch": null,
+    "participants": [
+      "character_mrenalini",
+      "character_aryadeva"
+    ],
+    "location": "place_four_marbles",
+    "predecessors": [],
+    "successors": [
+      "event_four_marbles_mining_takeover"
+    ],
+    "summary": "When shelter was contested at the aerial landing, M\u1e5b\u1e47\u0101lin\u012b recorded the offers before witnesses and \u0100ryadeva read the terms in public. The charge of lodging travellers survived the wealth of the patrons.",
+    "canon": "draft",
+    "sources": [
+      "docs/story-drafts/the-temple-that-kept-the-sky.md",
+      "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+    ]
+  },
+  {
+    "id": "event_four_marbles_mining_takeover",
+    "type": "event",
+    "title": "The Sanctuary Passes to the Mining Concern",
+    "epoch": null,
+    "participants": [
+      "character_mrenalini",
+      "character_aryadeva"
+    ],
+    "location": "place_four_marbles",
+    "predecessors": [
+      "event_four_marbles_lodging_charter"
+    ],
+    "successors": [
+      "event_four_marbles_workers_movement",
+      "event_four_marbles_terrain_loss"
+    ],
+    "summary": "Scandals and withdrawals of credit left the lodging house unable to maintain its landing. M\u1e5b\u1e47\u0101lin\u012b and \u0100ryadeva relinquished control. The new managers converted chambers to quarters and worked the Pr\u0101\u1e47a deposits beneath the sanctuary.",
+    "canon": "secondary",
+    "sources": [
+      "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+    ]
+  },
+  {
+    "id": "event_four_marbles_workers_movement",
+    "type": "event",
+    "title": "The Workers of Four Marbles Claim Their Commons",
+    "epoch": "epoch_current",
+    "participants": [
+      "character_jaher_era"
+    ],
+    "location": "place_four_marbles",
+    "predecessors": [
+      "event_four_marbles_mining_takeover"
+    ],
+    "successors": [],
+    "summary": "Jaher Era organised workers, many from displaced households of the old elite. They demanded fair pay, safe conditions and protection of common water and vegetation against the claims of concession holders.",
+    "canon": "draft",
+    "sources": [
+      "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+    ]
+  },
+  {
+    "id": "event_four_marbles_terrain_loss",
+    "type": "event",
+    "title": "The Contraction of the Aerial Workings",
+    "epoch": null,
+    "participants": [],
+    "location": "place_four_marbles",
+    "predecessors": [
+      "event_four_marbles_mining_takeover"
+    ],
+    "successors": [],
+    "summary": "After generations of Pr\u0101\u1e47a extraction, sections of terrain broke away. Cultivable land diminished and the remaining deposits grew costly to reach. The decline outlasted the first investors.",
+    "canon": "secondary",
+    "sources": [
+      "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+    ]
+  },
+  {
+    "id": "event_indra_defeats_first_marici",
+    "type": "event",
+    "title": "Indra Defeats the First Mari\u00e7i",
+    "epoch": null,
+    "participants": [
+      "character_indra",
+      "character_first_marici"
+    ],
+    "location": "place_mount_meru",
+    "predecessors": [],
+    "successors": [],
+    "summary": "The defeat of the first Yaksha guardian by Indra opens the tradition of an office entrusted with the protection of Soma. The date and terms of the judgment remain unknown.",
+    "canon": "secondary",
+    "sources": [
+      "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
     ]
   },
   {
@@ -2652,11 +2852,66 @@
     "location": null,
     "participants": [],
     "predecessors": [],
-    "successors": [],
+    "successors": [
+      "event_four_marbles_survey"
+    ],
     "summary": "The University proposes a long expansion from existing whale-blimp routes toward systematic surveys, extraction and industrial transport. The dates and individual firsts remain open.",
     "canon": "draft",
     "sources": [
-      "docs/books/narmada-university/nine-traditions/13-two-thousand-two-hundred-years.md"
+      "docs/books/narmada-university/nine-traditions/13-two-thousand-two-hundred-years.md",
+      "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md"
+    ]
+  },
+  {
+    "id": "event_four_marbles_survey",
+    "type": "event",
+    "title": "The Seven Survey the Forest Above the Trade Routes",
+    "epoch": null,
+    "participants": [
+      "character_manibhadra",
+      "character_taksavarman",
+      "character_tissa",
+      "character_aruka",
+      "character_mrenalini",
+      "character_aryadeva",
+      "character_aparajita"
+    ],
+    "location": "place_garudasaur_forest",
+    "predecessors": [
+      "event_garudasaur_forest_ascent",
+      "event_sky_island_survey_expansion"
+    ],
+    "successors": [
+      "event_forest_cultivation_transmission"
+    ],
+    "summary": "Tiss\u0101 proposed an aerial negotiation and survey. An unnamed pilot carried seven delegates by whale-blimp to the inhabited forest. Their landing conferred no mineral rights. The route drew on a tradition of flight already established in Civilization Dawn.",
+    "canon": "draft",
+    "sources": [
+      "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+    ]
+  },
+  {
+    "id": "event_forest_cultivation_transmission",
+    "type": "event",
+    "title": "Two Teachings Beneath the Ancient Tree",
+    "epoch": null,
+    "participants": [
+      "character_valisena",
+      "character_aryadeva",
+      "character_sardula",
+      "character_aparajita"
+    ],
+    "location": "place_garudasaur_forest",
+    "predecessors": [
+      "event_four_marbles_survey"
+    ],
+    "successors": [],
+    "summary": "V\u0101lisena entrusted spiritual cultivation to \u0100ryadeva and \u015a\u0101rd\u016bla entrusted primal cultivation to Apar\u0101jit\u0101. The mortal teachers died peacefully afterwards. The testimony identifies no further recipient.",
+    "canon": "draft",
+    "sources": [
+      "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+      "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
     ]
   },
   {

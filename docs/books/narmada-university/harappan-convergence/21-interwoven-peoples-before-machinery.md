@@ -51,3 +51,7 @@ The Harappan-Lothal Industrial Union remains rooted in Harappan stone-engineers,
 **Unproven transfers:** specific marriages, ancient founding dates, exact routes, continuous biological genealogies, named intermediate guild charters, and claims of descent for other coalition peoples.
 
 The final layers of contact are now represented in the University's chronicles. Their unresolved documentary seams remain visible so later scholarship can strengthen them without overturning the established world.
+
+## On the king called Takshak
+
+The Naga lists give Rakshak Takshak a reign, while the serpent accounts give him wings. The former preserve the memory of a human ruler. A house that kept his rites or supplied guards to a court could invoke his name long after his death. Neither the rites nor the name establishes a single descent for the Vedda and Indus families of the clan.

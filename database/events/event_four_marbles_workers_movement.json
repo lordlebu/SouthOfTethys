@@ -1,0 +1,20 @@
+{
+  "id": "event_four_marbles_workers_movement",
+  "type": "event",
+  "title": "The Workers of Four Marbles Claim Their Commons",
+  "epoch": "epoch_current",
+  "participants": [
+    "character_jaher_era"
+  ],
+  "location": "place_four_marbles",
+  "predecessors": [
+    "event_four_marbles_mining_takeover"
+  ],
+  "successors": [],
+  "summary": "Jaher Era organised workers, many from displaced households of the old elite. They demanded fair pay, safe conditions and protection of common water and vegetation against the claims of concession holders.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

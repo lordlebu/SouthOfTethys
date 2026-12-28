@@ -11,8 +11,8 @@ _Generated from `database/events/`.
 
 ## The Turning of Kunti Against the Seedbearer
 **Epoch:** Prehistoric Foundations & Age of Vanaras
-**Summary:** Weaponised by the Asura guru Shukradeva and by Daedrasura, the celestial nymph Kunti is turned against Jambanson and made to disrupt his ecological and ancestral memory-seed magic. She is the instrument and not the author of it, which is the whole of her tragedy: the Land of Myst remembers her as the tricked goddess. The University concordance treats this prehistoric attribution as disputed because the Devourer’s established dossier opens in Civilization Dawn.
-**Participants:** character_kunti, character_jambanson, character_daedrasura
+**Summary:** Weaponised by Shukradeva, a mortal human practitioner of Asura knowledge, and by Daedrasura, the celestial nymph Kunti is turned against Jambanson and made to disrupt his ecological and ancestral memory-seed magic. She is the instrument and not the author of it, which is the whole of her tragedy: the Land of Myst remembers her as the tricked goddess. The University concordance treats this prehistoric attribution as disputed because the Devourer’s established dossier opens in Civilization Dawn.
+**Participants:** character_kunti, character_jambanson, character_daedrasura, character_shukradeva
 
 ## The Planting of the Moon-Seed
 **Epoch:** Prehistoric Foundations & Age of Vanaras
@@ -66,6 +66,10 @@ _Draft history for editorial review._
 **Epoch:** Deep Antiquity
 **Summary:** Anomalies disrupt safe canopy passages. Safe crossings are identified and shared.
 **Participants:** character_owlman, character_ammonite_man
+
+## The Ascent of the Inhabited Forest
+**Epoch:** Deep Antiquity
+**Summary:** A Garudasaur awakened beneath the woodland and bore its Vanara and Tendua inhabitants to a floating island. Later generations preserved the account in carvings. The fate of the creature remains uncertain.
 
 ## Gathering under the Sun
 _Draft history for editorial review._
@@ -182,6 +186,10 @@ _Draft history for editorial review._
 **Epoch:** Era of Human Migrations
 **Summary:** During the Pleistocene Glaciation, the Jharwa cave-painters cross the Tethys Sea to Jambhudweepa. Landing in the Saraswati Delta, Elder Repa establishes the Shell Pact with the Ammonite Man, trading spiral conches for safe passage through the deep channels.
 **Participants:** character_jharwa_elder_repa, character_ammonite_man
+
+## The Court Rites Survive in Fragments
+**Epoch:** Era of Human Migrations
+**Summary:** The old court endured for generations after the first Jharwa arrivals. Restricted teaching left some custodians able to repeat gestures whose uses they no longer understood. Fragments entered later communities. Neither inherited incapacity nor a date of dissolution follows.
 
 ## Jharwa Passage into the Yaksha South
 _Draft history for editorial review._
@@ -341,10 +349,6 @@ _Draft history for editorial review._
 **Epoch:** The Age of Machinery
 **Summary:** Ratified in Lothal: joint administration of the Trans-Himalayan railway corridor, and exclusive rights for Narmada scholars to catalogue finds along the Saraswati Basin. The Narmada Chronicle dates it 1884 in the reckoning of its day.
 **Participants:** faction_narmada_academic_republic, faction_hyrkanian_tushara_rail_khanates
-
-## Chandraketugarh Garudasaur Blood Feud
-**Epoch:** The Age of Machinery
-**Summary:** The Vedda apothecary guilds and cultists associated with the Devourer disputed control of the Garudasaur blood supply.
 
 ## Delta Embankment Repair and Relief Settlement
 _Draft history for editorial review._
@@ -518,6 +522,16 @@ _Draft history for editorial review._
 **Summary:** Two years mired in the new Aravali wetlands: Devraj's lens cookers, Ananya's maps of springs and edible plants, Kael's tools and copper pipes from scrap -- and the love that grew among the three. Kael bore twins, a boy with Devraj's calm eyes and a girl with Kael's fierce spirit.
 **Participants:** character_kael, character_ananya, character_devraj
 
+## Ila Records the Two Foothill Habitats
+**Epoch:** Post-Cataclysmic Era (The Great Shattering)
+**Summary:** Ila’s party walks south from the Rail-Head. The western shelf and the shaded eastern slope supply the two observations. Only with permission may a single stalk be carried sealed to the Atelier. The foothill record ends below the proposed high refuge.
+**Participants:** npc_ila
+
+## The Proposed Inquiry Beyond Meru Base Camp
+_Draft history for editorial review._
+**Epoch:** Post-Cataclysmic Era (The Great Shattering)
+**Summary:** The University proposes a search for surviving Soma above the established foothill route. The account imagines Gandharva water keepers, cultivators and watchkeepers sharing authority with a later Mariçi. Neither entry nor a grant of plants is attested.
+
 ## The Night of Red Teeth
 **Epoch:** Post-Cataclysmic Era (The Great Shattering)
 **Summary:** In the monsoon of the third year a pack of hunger-driven, red-furred Dhol broke the fence at midnight. Kael killed four and fell defending the cradle; Devraj was dragged into the dark; a falling beam took Ananya's memory. She burned Kael on a cedar pyre and built a shrine for Devraj.
@@ -547,6 +561,10 @@ _Draft history for editorial review._
 **Epoch:** unknown
 **Summary:** Later inheritors of the eastern Bhṛgu line brought techniques for handling and conserving Garudasaur blood to existing Vedda healing guilds. The University manuscript reports “Garudasura moss” as a Chandraketugarh guild term for that material. The intermediate places and dates remain open.
 
+## Chandraketugarh Garudasaur Blood Feud
+**Epoch:** The Age of Machinery
+**Summary:** The Vedda apothecary guilds and cultists associated with the Devourer disputed control of the Garudasaur blood supply.
+
 ## Dual Coral Crown Treaties
 _Draft history for editorial review._
 **Epoch:** unknown
@@ -561,6 +579,32 @@ _Draft history for editorial review._
 _Draft history for editorial review._
 **Epoch:** unknown
 **Summary:** The proposed confederacy coordinated ore weights and security for routes between furnaces. The formation belongs to the early industrial transformation of the plateau. The political reconstruction associates its contemporary founding with the plateau confederation founder and proposes contributions from the cultural reformer and labour organizers. The founding roster remains open.
+
+## The Public Lodging Charter of Four Marbles
+_Draft history for editorial review._
+**Epoch:** unknown
+**Summary:** When shelter was contested at the aerial landing, Mṛṇālinī recorded the offers before witnesses and Āryadeva read the terms in public. The charge of lodging travellers survived the wealth of the patrons.
+**Participants:** character_mrenalini, character_aryadeva
+
+## The Sanctuary Passes to the Mining Concern
+**Epoch:** unknown
+**Summary:** Scandals and withdrawals of credit left the lodging house unable to maintain its landing. Mṛṇālinī and Āryadeva relinquished control. The new managers converted chambers to quarters and worked the Prāṇa deposits beneath the sanctuary.
+**Participants:** character_mrenalini, character_aryadeva
+
+## The Workers of Four Marbles Claim Their Commons
+_Draft history for editorial review._
+**Epoch:** The Age of Machinery
+**Summary:** Jaher Era organised workers, many from displaced households of the old elite. They demanded fair pay, safe conditions and protection of common water and vegetation against the claims of concession holders.
+**Participants:** character_jaher_era
+
+## The Contraction of the Aerial Workings
+**Epoch:** unknown
+**Summary:** After generations of Prāṇa extraction, sections of terrain broke away. Cultivable land diminished and the remaining deposits grew costly to reach. The decline outlasted the first investors.
+
+## Indra Defeats the First Mariçi
+**Epoch:** unknown
+**Summary:** The defeat of the first Yaksha guardian by Indra opens the tradition of an office entrusted with the protection of Soma. The date and terms of the judgment remain unknown.
+**Participants:** character_indra, character_first_marici
 
 ## The Last Attendance of Manjalaya
 _Draft history for editorial review._
@@ -597,6 +641,18 @@ _Draft history for editorial review._
 _Draft history for editorial review._
 **Epoch:** unknown
 **Summary:** The University proposes a long expansion from existing whale-blimp routes toward systematic surveys, extraction and industrial transport. The dates and individual firsts remain open.
+
+## The Seven Survey the Forest Above the Trade Routes
+_Draft history for editorial review._
+**Epoch:** unknown
+**Summary:** Tissā proposed an aerial negotiation and survey. An unnamed pilot carried seven delegates by whale-blimp to the inhabited forest. Their landing conferred no mineral rights. The route drew on a tradition of flight already established in Civilization Dawn.
+**Participants:** character_manibhadra, character_taksavarman, character_tissa, character_aruka, character_mrenalini, character_aryadeva, character_aparajita
+
+## Two Teachings Beneath the Ancient Tree
+_Draft history for editorial review._
+**Epoch:** unknown
+**Summary:** Vālisena entrusted spiritual cultivation to Āryadeva and Śārdūla entrusted primal cultivation to Aparājitā. The mortal teachers died peacefully afterwards. The testimony identifies no further recipient.
+**Participants:** character_valisena, character_aryadeva, character_sardula, character_aparajita
 
 ## Vanga Seed Fleet
 _Draft history for editorial review._

@@ -1,0 +1,15 @@
+{
+  "id": "mythology_skambha",
+  "type": "mythology",
+  "name": "Skambha",
+  "domain": [
+    "foundations"
+  ],
+  "aspect": "The support beneath a sacred structure",
+  "notes": "A builder examining an unfamiliar foundation could ask which portions had been fashioned and which inherited. The schools associated with Tvaṣṭṛ admitted the further question of an anomaly. Naga builders and later antiquarians need not have meant the same thing by Skambha. No single architect can be recovered from their accounts.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/boundaries-skambha.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

@@ -2,7 +2,7 @@
 *An inquiry of Narmada University into the nineteen living political actors of Early Machinery*
 
 ## Editorial method
-Main-branch database snapshot: `7ab19eb4d27d0b755c1c2542951f858a71c3936e`. All nineteen character records are human, alive, draft, `epoch_current`, with notes placing them around or shortly after proposed Year 2,200; culture is null. No exact birth years or ethnic assignments follow. The register distinguishes recorded draft participation from recommended associations. An empty participants array is not proof of absence or attendance. Null epoch is not an assigned date. Database records are not amended by this book.
+The nineteen political actors in the original register belong to Early Machinery. Their draft records use `epoch_current`. The proposed Year 2,200 threshold supplies no birth dates. Jaher Era’s species remains open. The register distinguishes recorded participation from recommended associations. An empty participant list establishes neither attendance nor absence.
 
 ## I. Recorded public acts
 Each identifier below resolves to `database/events/<identifier>.json`. All ten records are draft, `epoch_current`, with approximate Early Machinery dating.
@@ -63,3 +63,18 @@ Only if existing events cannot accommodate them, propose distinct records for th
 Primary source: [character directory](https://github.com/lordlebu/SouthOfTethys/tree/7ab19eb4d27d0b755c1c2542951f858a71c3936e/database/characters) and [event directory](https://github.com/lordlebu/SouthOfTethys/tree/7ab19eb4d27d0b755c1c2542951f858a71c3936e/database/events). The nineteen character files use the identifiers character_shenrab, character_sanamahi, character_pakhangba, character_leimarel_sidabi, character_donyi, character_polo, character_singbonga, character_marang_buru, character_jaher_era, character_bada_deo, character_kupar_lingo, character_jangubai, character_u_blei_nongthaw, character_u_ryngkew, character_tatara_rabuga, character_saljong, character_tokisy, character_niyam_raja, character_dharani_penu. The relevant event files listed above were inspected individually; this is not an exhaustive full-text audit of unrelated events.
 
 Related reading: [Nine Houses](00-chronicle-of-nine-houses.md), [Formation of Nations](10-formation-of-nations.md), [National Awakenings](11-national-awakenings-and-movements.md).
+
+## VI. The two islands
+
+The lodging house stood above workings that eventually consumed some of the ground on which it depended. The survey party, by contrast, reached a forest whose inhabitants could recount how their country had come into the air. No chart warrants placing the mine beneath their tree.
+
+| Register | Testimony and limits |
+| --- | --- |
+| `character_manibhadra`, `character_taksavarman` | The Harappan financier considered an investment and the Naga aristocrat a concession. Their rivalry belongs to the private papers. Neither secured title to the wood. |
+| `character_tissa`, `character_aruka` | The Vedda shipowner proposed the flight. The Jharwa organiser examined materials of interest to the guilds. The pilot remains unnamed. |
+| `character_mrenalini`, `character_aryadeva` | The Vanga proprietress kept the house with the human registrar. The accounts agree on their marriage and loss of office. The epithet apsara supplies no classification of the proprietress. |
+| `character_aparajita` | The Vyom-Yakshini envoy recognised the standing of the inhabitants. Her association with the registrar establishes no marriage or issue. |
+| `character_valisena`, `character_sardula` | Mortal teachers descended from the isolated community. Spiritual instruction went to the registrar and primal cultivation to the envoy. Both teachers died peacefully. |
+| `character_jaher_era` | The existing reformer represents the workers. Keep the grove legal roll separate from the undated order of the rival petitions. |
+
+The first seven profiles remain drafts. Read the charter, survey and transmission alongside [the voyage](15-the-mountain-that-flew.md). The charter precedes the takeover. The survey builds on established navigation and leads to the gift. [The mining account](16-the-fall-of-four-marbles.md) distinguishes the workers’ movement from the longer loss of ground. The latter outlasted the first investors.

@@ -1,0 +1,20 @@
+{
+  "id": "character_rakshak_takshak",
+  "type": "character",
+  "name": "Rakshak Takshak",
+  "aliases": [
+    "Takshak"
+  ],
+  "species": "human",
+  "status": "unknown",
+  "roles": [
+    "Naga ruler"
+  ],
+  "notes": "The Naga remember Takshak among their rulers. Diplomatic service and the keeping of guarded places figure in the clan account, beside stories of a serpent with wings of stone. The ruler belonged to human history. The antiquity of the serpent rites gives us neither the length of his reign nor a pedigree for the several peoples who came to profess them.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/harappan-convergence/23-character-and-tribal-epoch-register.md",
+    "database/factions/faction_naga_clan.json",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

@@ -15,9 +15,9 @@ The direct precedents are [The Chronicle of Convergence](../harappan-convergence
 
 ## Companion historical testimony
 
-- [The Mountain That Flew — the inheritance of the ancients](15-the-mountain-that-flew.md): proposed account of Garudasaur ascension, aerial rediscovery and Jaher Era's private ancestry; manuscript only, not a structured canon amendment.
+- [The Mountain That Flew](15-the-mountain-that-flew.md) follows the aerial survey and two traditions of cultivation. The proposed parentage of Jaher Era is withdrawn.
 
-- [The Fall of the House of Four Marbles](16-the-fall-of-four-marbles.md): Jaher Era's civil movement, the decline of aerial mining and the proposed Plateau Station memorial; manuscript only.
+- [The Fall of the House of Four Marbles](16-the-fall-of-four-marbles.md) follows the conversion of the lodging house, Jaher Era’s civil movement and the proposed memorial. See the [register](14-character-event-register.md#vi-the-two-islands).
 
 ## Histories of existing nations
 1. [Harappan–Lothal Industrial Union](states/01-harappan-lothal.md)
@@ -48,7 +48,7 @@ These are *provisional local testimonies*, not the narrative organisation or a c
 
 Names originating in real Bön, Meitei, Tani, Sarna, Gondi, Khasi, Garo, Toda and Kondh traditions are used as **superficial inspiration for explicitly fictional mortal individuals**. The books do **not** claim real sacred beings were human historical rulers, nor assign all members of a living ethnolinguistic group to an invented nation.
 
-**Review status:** manuscript proposal under editorial review. No structured game database, character biographies, approved geography or canonical timeline has been modified.
+**Review status:** the national histories remain proposals. The public acts, private reconstructions and the longer history of extraction are distinguished in the [register](14-character-event-register.md).
 
 
 ## Character epoch correction
@@ -56,4 +56,4 @@ All nineteen individuals in the Nine Houses register are mortal political actors
 
 
 ## Database concordance
-The [Register of Persons and Public Acts](14-character-event-register.md) distinguishes ten recorded draft events involving the nineteen living Early Machinery actors from proposed associations with existing events whose participant lists are empty. The database uses `epoch_current` for these people; null event epochs remain unassigned. Named political settlements in this manuscript are interpretive proposals unless the register explicitly records participation. Earlier institutions are not personal biographies.
+The [Register of Persons and Public Acts](14-character-event-register.md) distinguishes the original draft acts involving the nineteen Early Machinery figures and the later Four Marbles entries from proposed associations with existing events whose participant lists are empty. The database uses `epoch_current` for these people; null event epochs remain unassigned. Named political settlements in this manuscript are interpretive proposals unless the register explicitly records participation. Earlier institutions are not personal biographies.

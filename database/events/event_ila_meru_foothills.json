@@ -1,0 +1,22 @@
+{
+  "id": "event_ila_meru_foothills",
+  "type": "event",
+  "title": "Ila Records the Two Foothill Habitats",
+  "epoch": "epoch_post_cataclysm",
+  "participants": [
+    "npc_ila"
+  ],
+  "location": "field_map_meru_foothills",
+  "predecessors": [],
+  "successors": [
+    "event_meru_hidden_valley_inquiry"
+  ],
+  "summary": "Ila’s party walks south from the Rail-Head. The western shelf and the shaded eastern slope supply the two observations. Only with permission may a single stalk be carried sealed to the Atelier. The foothill record ends below the proposed high refuge.",
+  "canon": "primary",
+  "sources": [
+    "docs/decisions.md#the-soma-party-walks-south-to-meru--settled-2026-12-05",
+    "database/npcs/npc_ila.json",
+    "database/field_maps/field_map_meru_foothills.json",
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md"
+  ]
+}

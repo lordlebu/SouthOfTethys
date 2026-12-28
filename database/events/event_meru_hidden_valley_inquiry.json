@@ -1,0 +1,19 @@
+{
+  "id": "event_meru_hidden_valley_inquiry",
+  "type": "event",
+  "title": "The Proposed Inquiry Beyond Meru Base Camp",
+  "epoch": "epoch_post_cataclysm",
+  "participants": [],
+  "location": "place_mount_meru",
+  "predecessors": [
+    "event_ila_meru_foothills"
+  ],
+  "successors": [],
+  "summary": "The University proposes a search for surviving Soma above the established foothill route. The account imagines Gandharva water keepers, cultivators and watchkeepers sharing authority with a later Mariçi. Neither entry nor a grant of plants is attested.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "database/npcs/npc_ila.json",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

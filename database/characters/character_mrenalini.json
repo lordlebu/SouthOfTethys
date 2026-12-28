@@ -1,0 +1,20 @@
+{
+  "id": "character_mrenalini",
+  "type": "character",
+  "name": "Mṛṇālinī",
+  "relations": {
+    "spouse": "character_aryadeva"
+  },
+  "status": "unknown",
+  "roles": [
+    "Vanga proprietress"
+  ],
+  "notes": "Mṛṇālinī of Vanga kept the lodging house with her husband Āryadeva. The alms tablets and the offers entered before witnesses belong to the account of her defence of public shelter. She joined the aerial survey beyond her usual circuit. When credit failed she surrendered the administration and remained on the island in reduced circumstances. The epithet apsara leaves her origins uncertain.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/story-drafts/the-temple-that-kept-the-sky.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

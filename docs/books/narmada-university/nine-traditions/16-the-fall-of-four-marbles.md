@@ -33,11 +33,11 @@ Among its inhabitants were descendants of once-prosperous households, indebted m
 
 ## III. The emergence of Jaher Era
 
-Jaher Era, the daughter of Āryadeva and Aparājitā in the proposed genealogy, grew up during this transformation.
+Among the claims Jaher Era advanced at Four Marbles was the right to draw water. The concern had taken over the buildings and the workings. How far did its purchase extend over a spring on which the households depended?
 
-Through her father's household, she witnessed the decline of the old commercial elite. Through her maternal ancestry and the cultivation entrusted by the Vanara and Tendua guardians, she retained an unusual affinity with the natural world.
+The island accounts preserve the decline of families once admitted to the upper rooms as patrons. Many now depended on wages from the same premises. Their common interest in the water brought them into the movement remembered under Jaher Era’s name.
 
-By adulthood, she had become a representative of the island's working population.
+The petitions belong to her public life in Early Machinery. They give no account of her childhood.
 
 Her movement demanded fair wages, safe working conditions, access to common water sources and protection of the island's remaining vegetation.
 
@@ -75,7 +75,7 @@ In later generations, Jaher Era was commemorated at Narmada as a defender of the
 
 A sandstone monument was erected in her memory near the railway approach to Narmada University.
 
-It depicted Jaher Era holding a sapling, with a Vanara and a Tendua carved beside her. The figures recalled an inheritance older than the commercial houses, mining colonies and industrial republics.
+It depicted Jaher Era holding a sapling, with a Vanara and a Tendua carved beside her. The figures recalled the two arts of cultivation. Commemoration alone cannot show whether either teaching reached her.
 
 Four hundred and eleven years after the Great Shattering, the monument remained beside the restored railway.
 
@@ -96,9 +96,9 @@ What survived was neither the wealth of its patrons nor the authority of its pro
 - **Author-directed additions:** multiple elite scandals undermine investment; commercial takeover converts the Prajapati establishment into an initially successful mining colony; Āryadeva and Mṛṇālinī live in reduced circumstances; Jaher Era leads a civil movement among workers, predominantly fallen elites; multigenerational Prāṇa crystal extraction causes loss of island terrain and declining mining productivity.
 - **Proposed connective reconstruction:** mainland migration, continuity with woodland movements, pre-Shattering commemoration and surviving monument at Plateau Station. Exact dates, island coordinates, Mṛṇālinī's later life and the relationship between the earlier temple story and mortal lifetimes remain open.
 - **Geography and physics:** the House of Four Marbles island is not automatically the Garudasaur sanctuary. The precise relationship between Prāṇa crystals, anomalous lodestone and inverted gravity remains unresolved; no new gate, portable levitation mechanism or cause of the Shattering is established.
-- **Genealogy:** follows the proposed account in [The Mountain That Flew](15-the-mountain-that-flew.md); Jaher Era remains an individual, not a reincarnation. The existing character record classifies her as human and does not establish parentage.
-- **Authoring boundary:** manuscript only. Following [AUTHORING.md](../../../../database/AUTHORING.md), future historical event records may cover the decline, mining conversion, civil movement, mining depletion and commemoration; use existing event records where appropriate and avoid duplicates. Exact epoch assignments and location references must be resolved before creating entities. The existing `character_jaher_era` should be extended rather than duplicated.
-- **Game integration proposal:** retain `station_narmada_plateau` and its anchor `poi_narmada_university`; a future approved discovery `discovery_jaher_era_legacy` could reveal the monument. Proposed observation: “A woman carved in stone holds a young tree. A monkey and a spotted feline sit beside her feet. The inscription has almost disappeared, but somebody has planted fresh seedlings around the pedestal.” No new station, game mechanic, sprite or structured canon record is introduced here.
+- **Genealogy:** the proposed parentage has been withdrawn. The reformer’s species and any later transmission to her remain open. She is a distinct mortal individual.
+- **Structured record:** see the [two-island register](14-character-event-register.md#vi-the-two-islands). The proposed memorial and mainland journey remain outside the event graph.
+- **Scope:** the island remains unlocated. No playable destination or mineral mechanic follows from this account.
 - **Validation:** any subsequent structured authoring requires manifest regeneration, lore linting, playability and export-boundary checks. This manuscript does not alter the database or game bundle.
 
 *Related reading:* [The Temple That Kept the Sky](../../../story-drafts/the-temple-that-kept-the-sky.md), [The Mountain That Flew](15-the-mountain-that-flew.md), [The Two Thousand and Two Hundred Years](13-two-thousand-two-hundred-years.md), and [The Grove Testimonies](04-sarna-grove-testimonies.md).

@@ -1,0 +1,18 @@
+{
+  "id": "faction_marici_guardianship",
+  "type": "faction",
+  "name": "Guardianship of Mariçi",
+  "culture": "yaksha",
+  "notes": "An inherited Yaksha office charged with protecting Soma after Indra defeated the first guardian. The mode of selection is unrecorded. The proposed Gandharva watch and cultivation offices remain a separate question.",
+  "members": [
+    "character_first_marici"
+  ],
+  "aliases": [
+    "Mariçi"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

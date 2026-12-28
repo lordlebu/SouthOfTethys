@@ -14,14 +14,14 @@ Each era below is canon as it stood then. An entity that names no epoch is prese
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
-| places | 20 | 26 |
+| regions |  | 9 |
+| places | 20 | 28 |
 | settlements |  | 1 |
-| characters | 9 | 4 |
-| factions |  | 6 |
-| events | 8 | 17 |
+| characters | 10 | 15 |
+| factions |  | 9 |
+| events | 8 | 23 |
 | artifacts |  | 6 |
-| mythology |  | 11 |
+| mythology |  | 22 |
 | fauna |  | 267 |
 | flora |  | 120 |
 | foodways |  | 19 |
@@ -59,14 +59,14 @@ graph TD
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
-| places | 21 | 26 |
+| regions |  | 9 |
+| places | 21 | 28 |
 | settlements |  | 1 |
-| characters | 8 | 4 |
-| factions |  | 6 |
-| events | 19 | 17 |
+| characters | 9 | 15 |
+| factions |  | 9 |
+| events | 20 | 23 |
 | artifacts |  | 6 |
-| mythology |  | 11 |
+| mythology |  | 22 |
 | fauna |  | 267 |
 | flora |  | 120 |
 | foodways |  | 19 |
@@ -79,28 +79,28 @@ graph TD
     E1["Forging of the Dragon’s Spine (sample)"]
     E2["First Warning from the Deep (draft)"]
     E3["Broken Forest Paths (draft)"]
-    E4["Gathering under the Sun (draft)"]
-    E5["Covenant of Three Domains (draft)"]
-    E6["Fall of the Fang Vanguard (draft)"]
-    E7["Shadow Pact of Saraswati"]
-    E8["The Primordial Union under the Asura Planet"]
-    E9["War against the Asuran Courts (draft)"]
-    E10["Closing of the Wounded Lands (draft)"]
-    E11["Dispute of the Reclaimed Forests (draft)"]
-    E12["Broken Accord (draft)"]
-    E13["War of the Feathered Crowns (draft)"]
-    E14["Withdrawal of the Feathered Kingdoms (draft)"]
-    E15["Vanaran Ascendancy (draft)"]
-    E16["Keepers of the Living Memory (draft)"]
-    E17["The Great Devolvement"]
-    E18["First Covenant of Beast and Human (draft)"]
-    E0 --> E7
+    E4["The Ascent of the Inhabited Forest"]
+    E5["Gathering under the Sun (draft)"]
+    E6["Covenant of Three Domains (draft)"]
+    E7["Fall of the Fang Vanguard (draft)"]
+    E8["Shadow Pact of Saraswati"]
+    E9["The Primordial Union under the Asura Planet"]
+    E10["War against the Asuran Courts (draft)"]
+    E11["Closing of the Wounded Lands (draft)"]
+    E12["Dispute of the Reclaimed Forests (draft)"]
+    E13["Broken Accord (draft)"]
+    E14["War of the Feathered Crowns (draft)"]
+    E15["Withdrawal of the Feathered Kingdoms (draft)"]
+    E16["Vanaran Ascendancy (draft)"]
+    E17["Keepers of the Living Memory (draft)"]
+    E18["The Great Devolvement"]
+    E19["First Covenant of Beast and Human (draft)"]
+    E0 --> E8
     E2 --> E3
-    E3 --> E4
-    E4 --> E5
+    E3 --> E5
     E5 --> E6
-    E6 --> E9
-    E9 --> E10
+    E6 --> E7
+    E7 --> E10
     E10 --> E11
     E11 --> E12
     E12 --> E13
@@ -109,6 +109,7 @@ graph TD
     E15 --> E16
     E16 --> E17
     E17 --> E18
+    E18 --> E19
 ```
 
 ### Map
@@ -125,15 +126,15 @@ graph TD
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
-| places | 26 | 26 |
+| regions |  | 9 |
+| places | 26 | 28 |
 | settlements |  | 1 |
 | points of interest | 1 |  |
-| characters | 28 | 4 |
-| factions |  | 6 |
-| events | 16 | 17 |
+| characters | 28 | 15 |
+| factions |  | 9 |
+| events | 17 | 23 |
 | artifacts |  | 6 |
-| mythology |  | 11 |
+| mythology |  | 22 |
 | fauna |  | 267 |
 | flora |  | 120 |
 | foodways |  | 19 |
@@ -148,20 +149,22 @@ graph TD
     E3["Dispute over Inherited Household Obligations (draft)"]
     E4["Divodāsa and the Frontier Court (draft)"]
     E5["The Jharwa First-Wave & The Shell Pact"]
-    E6["Jharwa Passage into the Yaksha South (draft)"]
-    E7["Nārada and the Travelling Witnesses (draft)"]
-    E8["Opening of the Naraka Lok Portal"]
-    E9["The Narmada Apothecary Herb Quest"]
-    E10["The Retreat of Owlman"]
-    E11["Sarishne Encounters Manjalaya at a Gate Disturbance (draft)"]
-    E12["River Passage of the Bharata Force (draft)"]
-    E13["Victory Recitals at the Bharata Court (draft)"]
-    E14["Viśvāmitra Lays Down His Seat (draft)"]
-    E15["Wiznu and Aryaman Appeal to the Thunder-Bearer (draft)"]
-    E1 --> E13
-    E2 --> E8
-    E5 --> E10
-    E8 --> E9
+    E6["The Court Rites Survive in Fragments"]
+    E7["Jharwa Passage into the Yaksha South (draft)"]
+    E8["Nārada and the Travelling Witnesses (draft)"]
+    E9["Opening of the Naraka Lok Portal"]
+    E10["The Narmada Apothecary Herb Quest"]
+    E11["The Retreat of Owlman"]
+    E12["Sarishne Encounters Manjalaya at a Gate Disturbance (draft)"]
+    E13["River Passage of the Bharata Force (draft)"]
+    E14["Victory Recitals at the Bharata Court (draft)"]
+    E15["Viśvāmitra Lays Down His Seat (draft)"]
+    E16["Wiznu and Aryaman Appeal to the Thunder-Bearer (draft)"]
+    E1 --> E14
+    E2 --> E9
+    E5 --> E11
+    E5 --> E6
+    E9 --> E10
 ```
 
 ### Map
@@ -178,15 +181,15 @@ graph TD
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
-| places | 29 | 26 |
+| regions |  | 9 |
+| places | 29 | 28 |
 | settlements | 1 | 1 |
 | points of interest | 1 |  |
-| characters | 30 | 4 |
-| factions |  | 6 |
-| events | 16 | 17 |
+| characters | 30 | 15 |
+| factions |  | 9 |
+| events | 16 | 23 |
 | artifacts |  | 6 |
-| mythology |  | 11 |
+| mythology |  | 22 |
 | fauna |  | 267 |
 | flora |  | 120 |
 | foodways |  | 19 |
@@ -245,15 +248,15 @@ The id stays `epoch_current` deliberately. Fifty-five entities reference it and 
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
-| places | 82 | 26 |
+| regions |  | 9 |
+| places | 82 | 28 |
 | settlements | 1 | 1 |
 | points of interest | 1 |  |
-| characters | 30 | 4 |
-| factions | 9 | 6 |
-| events | 37 | 17 |
+| characters | 30 | 15 |
+| factions | 9 | 9 |
+| events | 38 | 23 |
 | artifacts |  | 6 |
-| mythology |  | 11 |
+| mythology |  | 22 |
 | fauna |  | 267 |
 | flora |  | 120 |
 | foodways | 1 | 19 |
@@ -266,43 +269,44 @@ graph TD
     E1["The Antarctic Ice Wall Expedition"]
     E2["Lothal’s Factory Drainage Dispute (draft)"]
     E3["The Cartographic & Mercantile Accord"]
-    E4["Chandraketugarh Garudasaur Blood Feud"]
-    E5["Delta Embankment Repair and Relief Settlement (draft)"]
-    E6["The Delta Outrigger Skirmishes"]
-    E7["Drilling Halted at the Dwarka Gate"]
-    E8["Eastern Seed Reserve Negotiations (draft)"]
-    E9["The Frontier Marrow Wars"]
-    E10["Compact of the Furnace Houses (draft)"]
-    E11["The Great Coal & Dolmen War"]
-    E12["The Great Marrow & Coal War"]
-    E13["The Day the Ground Broke at the Great Junction"]
-    E14["Grove and Hill Obligations Enter a Legal Roll (draft)"]
-    E15["Hill Assembly Affirms Common Spring Access (draft)"]
-    E16["The Mappa Mundi Colonial Insurgencies"]
-    E17["The Mappa Mundi Telegraph Sabotage"]
-    E18["The Moriah Spore-Blight"]
-    E19["Narmada Archives Rival Grove Concession Copies (draft)"]
-    E20["Narmada Compares Shadow Tables with Telegraph Time (draft)"]
-    E21["The Narmada Upriver Expedition"]
-    E22["The Gondwana Spacetime Teleportation"]
-    E23["The Battered Ekranoplan's Ice Wall Voyage"]
-    E24["Nilgiri Freight Route Hearing (draft)"]
-    E25["The Paratethyan Lock Blockades"]
-    E26["Polar Voyagers Arrive at Tamralinga"]
-    E27["Dispute over Patent Claims on Charcoal Measures (draft)"]
-    E28["Rail Succession Wars (draft)"]
-    E29["Highland Hearing at the Landslip (draft)"]
-    E30["The Saraswati Canal Drains"]
-    E31["Highland Winter Passage Agreement (draft)"]
-    E32["Tide-Lock Three Opens"]
-    E33["Nilgiri Shared Pasture Agreement (draft)"]
-    E34["The Undersea Lava River and the Red Fog"]
-    E35["Upland Watershed Quarry Pact (draft)"]
-    E36["Debate over a Shared Seasonal Reckoning (draft)"]
-    E11 --> E12
-    E15 --> E29
+    E4["Delta Embankment Repair and Relief Settlement (draft)"]
+    E5["The Delta Outrigger Skirmishes"]
+    E6["Drilling Halted at the Dwarka Gate"]
+    E7["Eastern Seed Reserve Negotiations (draft)"]
+    E8["The Frontier Marrow Wars"]
+    E9["Compact of the Furnace Houses (draft)"]
+    E10["The Great Coal & Dolmen War"]
+    E11["The Great Marrow & Coal War"]
+    E12["The Day the Ground Broke at the Great Junction"]
+    E13["Grove and Hill Obligations Enter a Legal Roll (draft)"]
+    E14["Hill Assembly Affirms Common Spring Access (draft)"]
+    E15["The Mappa Mundi Colonial Insurgencies"]
+    E16["The Mappa Mundi Telegraph Sabotage"]
+    E17["The Moriah Spore-Blight"]
+    E18["Narmada Archives Rival Grove Concession Copies (draft)"]
+    E19["Narmada Compares Shadow Tables with Telegraph Time (draft)"]
+    E20["The Narmada Upriver Expedition"]
+    E21["The Gondwana Spacetime Teleportation"]
+    E22["The Battered Ekranoplan's Ice Wall Voyage"]
+    E23["Nilgiri Freight Route Hearing (draft)"]
+    E24["The Paratethyan Lock Blockades"]
+    E25["Polar Voyagers Arrive at Tamralinga"]
+    E26["Dispute over Patent Claims on Charcoal Measures (draft)"]
+    E27["Rail Succession Wars (draft)"]
+    E28["Highland Hearing at the Landslip (draft)"]
+    E29["The Saraswati Canal Drains"]
+    E30["Highland Winter Passage Agreement (draft)"]
+    E31["Tide-Lock Three Opens"]
+    E32["Nilgiri Shared Pasture Agreement (draft)"]
+    E33["The Undersea Lava River and the Red Fog"]
+    E34["Upland Watershed Quarry Pact (draft)"]
+    E35["Debate over a Shared Seasonal Reckoning (draft)"]
+    E36["Chandraketugarh Garudasaur Blood Feud"]
+    E37["The Workers of Four Marbles Claim Their Commons (draft)"]
+    E10 --> E11
+    E14 --> E28
+    E20 --> E21
     E21 --> E22
-    E22 --> E23
 ```
 
 ### Map
@@ -319,19 +323,19 @@ Drawn from the era's own chart: 66 place(s) and 38 people(s), before the Shatter
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
-| places | 30 | 26 |
+| regions |  | 9 |
+| places | 30 | 28 |
 | settlements | 1 | 1 |
-| field maps | 5 |  |
-| points of interest | 53 |  |
-| characters | 7 | 4 |
-| npcs | 41 |  |
+| field maps | 6 |  |
+| points of interest | 63 |  |
+| characters | 7 | 15 |
+| npcs | 44 |  |
 | happenings | 36 |  |
-| factions | 4 | 6 |
-| events | 5 | 17 |
+| factions | 4 | 9 |
+| events | 7 | 23 |
 | artifacts |  | 6 |
-| mythology |  | 11 |
-| discoveries | 55 |  |
+| mythology |  | 22 |
+| discoveries | 57 |  |
 | field questions | 10 |  |
 | vocabulary | 10 |  |
 | fauna |  | 267 |
@@ -345,12 +349,15 @@ Drawn from the era's own chart: 66 place(s) and 38 people(s), before the Shatter
 ```mermaid
 graph TD
     E0["The Golden Season on the Wetlands"]
-    E1["The Night of Red Teeth"]
-    E2["The Ark Meets Ananya"]
-    E3["The Solarpunk Odyssey of the Ark"]
-    E4["The Last Puja"]
-    E0 --> E1
+    E1["Ila Records the Two Foothill Habitats"]
+    E2["The Proposed Inquiry Beyond Meru Base Camp (draft)"]
+    E3["The Night of Red Teeth"]
+    E4["The Ark Meets Ananya"]
+    E5["The Solarpunk Odyssey of the Ark"]
+    E6["The Last Puja"]
+    E0 --> E3
     E1 --> E2
+    E3 --> E4
 ```
 
 ### Map

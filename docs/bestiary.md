@@ -191,7 +191,7 @@ A species that can be met in play carries its biomes; one marked *lore* is writt
 | **Shringasaurus**<br>*Shringasaurus indicus* | *common · Reptile · plains · forest · hills* | Two horns come up out of the scrub before the head does, curved forward like a bull's and set above the eyes rather than on the nose. |
 | **Silver-Leaved Oracle Fig**<br>*Ficus bhutakana* | *rare · Tree · forest · landmark · memory · ritual* | A massive fig tree grown from a magical moon-seed, its roots acting as a biological archive tree whispering memories in the wind. |
 | **Sivatherium**<br>*Sivatherium giganteum* | *rare · Mammal · hills · forest* | Four horns, and the back pair are flat as a palm held open. |
-| **Soma**<br>The pressed plant · Meru stalk · *Ephedra merui* | *rare · Shrub · lore only · mountains · hills · drink · psychoactive · ritual · physic* | Green jointed stalks with no leaves at all, in a crack of grey rock. |
+| **Soma**<br>The pressed plant · Meru stalk · *Ephedra merui* | *rare · Shrub · mountains · hills · drink · psychoactive · ritual · physic* | Green jointed stalks with no leaves at all, in a crack of grey rock. |
 | **Sweet-Nectar Mahua**<br>*Madhuca narmadensis* | *common · Tree · forest* | An indigenous tree producing sweet, fermentable cream-colored flowers that are central to the local tribal ecology and brewing traditions. |
 | **Toxic Red Spore-Moss**<br>*Dictyonema venenum* | *rare · Lichen · hills · mountains* | A dangerous, rust-colored variant of Garudasaur moss that releases airborne spores causing temporary respiratory paralysis in intruders. |
 | **Vindhya Bark-Gecko**<br>*Hemidactylus vindhyensis* | *common · Reptile · forest* | A master of camouflage, its skin texture perfectly matching the rough wood of old mahua trees. |

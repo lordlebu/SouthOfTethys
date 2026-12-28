@@ -95,11 +95,11 @@ Their authority is exercised alongside Mariçi's. He may speak for access, but h
 
 ## VIII. Mariçi and the judgment of Indra
 
-The proposed mountain tradition remembers Mariçi as a Yaksha who once sought to possess the Soma-bearing country. In the tale, Indra, the Thunder-Bearer, defeated him. The judgment was not his destruction but his appointment to a guardianship: he would henceforth defend that which he had attempted to monopolize.
+The mountain accounts call the defeated Yaksha Mariçi. Indra, the Thunder-Bearer, overcame the first guardian. The older tale adds that the Yaksha had tried to possess the country of Soma and was charged with protecting it. The date of the encounter has not come down to us.
 
-The chronology is deliberately incomplete. The confrontation belongs to an undated mythic past, followed by the custodianship of Mariçi and the Gandharvas, the later industrial assault on Meru, the Shattering and the apparent disappearance of the high plant. No exact epoch, divine incarnation or relationship to other named figures is established. The episode supplements rather than replaces Indra's existing thunder and tectonic traditions.
+Mariçi became the title of those who took up that charge. A guardian might instruct a successor outside the household. The preservation of the name tells us little of the number of intervening keepers, and nothing of their descent.
 
-Mariçi is proud, suspicious of commercial claims and capable of generosity to those who honour the conditions of hospitality. His former ambition is the source of his severity. He knows what it means to confuse custody with ownership.
+In the proposed account of the lake a later Mariçi receives the visitors. The severity with which this guardian weighs a merchant’s request recalls the lesson of the first defeat. The speaker knows the episode by transmission.
 
 A proposed dialogue preserves the moral argument:
 
@@ -147,13 +147,13 @@ A manuscript returned with empty hands and all its witnesses alive is still a ma
 
 ### Canon and proposed additions
 
-| Established on the repository's main branch | Proposed here, pending review |
+| Established testimony | Proposed here, pending review |
 | --- | --- |
 | True Soma is *Ephedra merui*. Its known habitats are the protected western and eastern foothill sites. | A surviving high-altitude sanctuary; possible population continuity and habitat mechanisms. |
 | Republic excavation and the Shattering destroyed the known upper north-face habitat. | A high cave, summit route, secluded lake and additional camps; no surveyed coordinates. |
 | Meru Base Camp and the S1 foothills field map exist; Ila's party walks south from The Rail-Head. The passenger railway has a foothill terminus. | Seasonal camp enlargement and a caravan-supported later expedition, with wagon left below. No change to the existing foot transfer. |
-| Glass-herbalist permission, a single stalk, sealed unpressed transport and the Atelier vigil are established. Soma is never traded. | Gandharva custodial offices, Mariçi's authority, and a gift/service relationship. Paid exchange is explicitly unresolved. |
-| Indra's established celestial identity and thunder/tectonic associations remain intact. | Mariçi's defeat and judgment by Indra, with epoch and chronology open. |
+| Glass-herbalist permission, a single stalk, sealed unpressed transport and the Atelier vigil are established. Soma is never traded. | Gandharva custodial offices, the later guardian’s local authority, and a gift/service relationship. Paid exchange is explicitly unresolved. |
+| Indra defeated the first Yaksha guardian. Mariçi is a continuing office. | The epoch, the terms of judgment and a later keeper’s meeting with the expedition remain open. |
 
 ### Pinaka & Gandiv — narrative integration (non-binding game handoff)
 
@@ -202,4 +202,4 @@ Shankar N. Kashyap, *Harappa: The Lure of Soma* (2013), as identified in the own
 - Is authorized paid exchange ever to be allowed, or must all distribution remain gifts and permitted non-commercial custody?
 - How should the larger expedition connect to the established S1 foothill journey and the game's later caravan and camp systems?
 
-No structured entity, timeline, map, export, game data or deployment is modified by this manuscript. Any approved discoveries or changes to the established no-trade rule require a separate canon review.
+The undated defeat and the proposed inquiry have separate records. The foothill witness is [Ila](../../../database/npcs/npc_ila.json), distinct from [Ilā of the migration households](../../../database/characters/character_ila.json). No ascent, new harvest or sale is established.

@@ -1,0 +1,15 @@
+{
+  "id": "mythology_rudra",
+  "type": "mythology",
+  "name": "Rudra",
+  "domain": [
+    "wilderness"
+  ],
+  "aspect": "Danger and healing in the forest",
+  "notes": "Where the guides of Pūṣan sought a passage, the keepers of forest remedies sometimes urged delay. Vedda testimony joins illness and the means of healing under the name Rudra. Mortal knowledge of the forest could pass between healers without settling the claim that a power inhabited it.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/celestial-rudra.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

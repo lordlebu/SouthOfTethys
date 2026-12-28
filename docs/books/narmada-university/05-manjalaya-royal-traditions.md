@@ -23,3 +23,7 @@ A later tradition places Sarishne and her Oni partner Gagdji at Manjalaya's peac
 
 ## Closing Judgment
 Manjalaya's history concerns the limits of passage, power and testimony. It is not a warrant to merge Rakshasa, Oni and Asura identities.
+
+## A note on the seat of Pashupati
+
+The people of Pashupati Chakravarthy’s court remembered learning from Vanaras who understood the living country. Their descendants could repeat the gestures long after the reasons for them had passed out of instruction. The court survived the first Jharwa arrivals by several generations. Accounts of the rite of Varunesh, the ruler’s son, locate a gate. They leave the seat of his father’s authority unplaced.

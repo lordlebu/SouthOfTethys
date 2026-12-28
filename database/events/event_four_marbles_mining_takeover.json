@@ -1,0 +1,24 @@
+{
+  "id": "event_four_marbles_mining_takeover",
+  "type": "event",
+  "title": "The Sanctuary Passes to the Mining Concern",
+  "epoch": null,
+  "participants": [
+    "character_mrenalini",
+    "character_aryadeva"
+  ],
+  "location": "place_four_marbles",
+  "predecessors": [
+    "event_four_marbles_lodging_charter"
+  ],
+  "successors": [
+    "event_four_marbles_workers_movement",
+    "event_four_marbles_terrain_loss"
+  ],
+  "summary": "Scandals and withdrawals of credit left the lodging house unable to maintain its landing. Mṛṇālinī and Āryadeva relinquished control. The new managers converted chambers to quarters and worked the Prāṇa deposits beneath the sanctuary.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

@@ -1861,3 +1861,34 @@ the Camp in the Kilns at Lothal and the Caravan Ground at North Dwarka.
 The Elephantbird passenger service retains its keeper, vehicle and illustrated
 crossing. The separate private permission allows the party to explore the road
 on playable maps. It grants no access on other roads or waterways.
+
+## Narmada University — mortality, offices and transmission
+
+The owner’s chronicle review distinguishes a life from the history of a name. Preserve the
+six epochs in their declared order. A tradition may recall a mortal bearer without dating
+that person. The time between two accounts supplies no evidence of longevity, biological
+descent or reincarnation.
+
+- **Courts and Asuras.** [Volume III, §VI](books/narmada-university/03-daedrasura-inheritance.md)
+  and the August Kunti ruling establish Shukradeva’s part in the manipulation. He was human.
+  Keep the secondary event’s date separate from Daedrasura’s dossier. The
+  [court rulings](pashupati_jharwa_eight_decision_audit.md) support Pashupati and his son
+  Varunesh. Preserve the undated seat, concealed witnesses and protected Princess record.
+- **Naga history.** [The convergence register](books/narmada-university/harappan-convergence/23-character-and-tribal-epoch-register.md)
+  now distinguishes the historical ruler Rakshak Takshak from the older serpent ancestry
+  account. No pedigree follows. The Vedda guilds received the eastern teaching from later
+  custodians. The southern exchange followed Jharwa passage without requiring a royal audience.
+- **Transmission.** The [atlas](books/narmada-university/ancestral-transmissions/00-ancestral-transmission-atlas.md)
+  indexes the names under which practices were remembered. Secondary testimony records the
+  tradition itself. Illustrative portraits, individual disputes and suggested later affiliations
+  remain proposals. Prajāpati is a religious office or institution.
+- **Meru.** [Volume XIII, §§I and VIII](books/narmada-university/13-hidden-valley-of-meru.md)
+  separates the foothill observations from the draft ascent. Indra defeated the original
+  Yaksha guardian. Mariçi continued as a title without requiring blood succession. Keep
+  Indra’s celestial identity, the glass-herbalists’ permission and the prohibition on trade.
+- **Four Marbles.** [The island register](books/narmada-university/nine-traditions/14-character-event-register.md#vi-the-two-islands)
+  distinguishes author-directed events from the draft voyage. Vālisena and Śārdūla were mortal
+  descendants of the isolated community. Both died peacefully after transmitting spiritual
+  and primal cultivation respectively. Jaher Era’s public career stands independently of
+  the withdrawn genealogy. Her species, biological parents and any cultivation remain open.
+  No testimony here settles the cause of the Shattering.

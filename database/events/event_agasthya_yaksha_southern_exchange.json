@@ -7,12 +7,15 @@
   "participants": [
     "character_agasthya"
   ],
-  "predecessors": [],
+  "predecessors": [
+    "event_jharwa_passage_into_yaksha_south"
+  ],
   "successors": [],
   "summary": "A Kia teacher travelled south and exchanged practices of water management, teaching, civic mediation and recordkeeping. Yaksha custodians chose which practices to adapt and retained their sovereignty.",
   "canon": "draft",
   "sources": [
     "docs/books/narmada-university/harappan-convergence/20-agasthya-the-kia-southward-road.md",
-    "docs/books/narmada-university/harappan-convergence/22-lore-linked-tribal-concordance.md"
+    "docs/books/narmada-university/harappan-convergence/22-lore-linked-tribal-concordance.md",
+    "docs/books/narmada-university/harappan-convergence/24-historical-event-and-witness-register.md"
   ]
 }

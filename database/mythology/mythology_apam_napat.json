@@ -1,0 +1,15 @@
+{
+  "id": "mythology_apam_napat",
+  "type": "mythology",
+  "name": "Apām Napāt",
+  "domain": [
+    "waterside testimony"
+  ],
+  "aspect": "The watch for heat and flame over water",
+  "notes": "The shore accounts distinguish the person who watched from the power said to inhabit the water. Mortal observers could pass on the signs of heat at a submerged site. The name may belong to the office or to the extraordinary presence alleged there. Flame alone establishes no Asura intervention.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/waters-apam-napat.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

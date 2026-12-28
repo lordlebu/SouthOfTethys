@@ -3,13 +3,13 @@
 *Studies in Ancient Testimony — Narmada University*  
 *A companion inquiry to the histories of Civilization Dawn and the Nations of Machinery*
 
-**Historical scope:** Deep Antiquity to Early Age of Machinery. **Status:** proposed historical reconstruction for editorial review. The relative chronology follows [The Two Thousand and Two Hundred Years](13-two-thousand-two-hundred-years.md); neither its dates nor the private genealogy proposed here constitute established database testimony.
+**Historical scope:** Deep Antiquity to Early Age of Machinery. **Status:** proposed historical reconstruction for editorial review. The relative chronology follows [The Two Thousand and Two Hundred Years](13-two-thousand-two-hundred-years.md); its dates are provisional and the former genealogy has been withdrawn.
 
 ## Preface — On the inheritance of vanished peoples
 
 The disappearance of a people from the inhabited mainland does not establish its extinction. Natural history records the Vanaras, Tenduas and Garudasaurs of the ancient world; the political historian asks whether their knowledge survived the societies that first cultivated it.
 
-The following reconstruction concerns an isolated forest, the commercial travellers who encountered its inhabitants and the possible inheritance of Jaher Era, whose public career belongs to the Early Age of Machinery.
+The following reconstruction concerns an isolated forest, the commercial travellers who encountered its inhabitants and the work of Jaher Era in the Early Age of Machinery.
 
 ## I. When the mountains were alive
 
@@ -34,7 +34,7 @@ Meanwhile the mainland saw migrations, Civilization Dawn, the growth of crowns a
 | Civilization Dawn | Forest sanctuary remains apart | Cities and established whale-blimp trade |
 | Chartered Workshops | Surviving lineages maintain their traditions | Guilds, credit and upper-route surveys |
 | Closing Industrial Transformation | Contact with commercial travellers | Emerging industrial institutions |
-| Early Machinery | Proposed inheritance continues in Jaher Era | Political struggles over land and resources |
+| Early Machinery | Jaher Era represents workers and woodland claims | Political struggles over land and resources |
 
 ## III. The House of Four Marbles
 
@@ -74,7 +74,7 @@ From the forest edge two inhabitants watched the approaching craft. To them it w
 
 ## VI. The witnesses beneath the ancient tree
 
-While the other delegates examined the terrain, Āryadeva and Aparājitā entered the forest. They encountered a surviving Vanara and an articulate Tendua, provisionally named Vālisena and Śārdūla in the working manuscript. Their precise forms, names and individual histories remain open to editorial refinement.
+While the other delegates examined the terrain, Āryadeva and Aparājitā entered the forest. They encountered a surviving Vanara and an articulate Tendua, named Vālisena and Śārdūla in the working manuscript. Their precise forms, names and individual histories remain open to editorial refinement.
 
 A reconstructed conversation preserves the argument of the encounter:
 
@@ -104,22 +104,13 @@ They chose to entrust that cultivation voluntarily to Āryadeva and Aparājitā.
 >
 > “Let your children inherit our cultivation,” said the Tendua, “but not our isolation.”
 
-The gift took place beneath the ancient tree. Its exact resonance mechanism, the extent of the inherited abilities and the subsequent fate of the donors remain unresolved. The account neither establishes a repeatable game mechanic nor identifies the recipients as reincarnations of the donors.
+Beneath the tree Vālisena finished the instruction of the purohit. Śārdūla gave the envoy the last of the forest teaching. Each died peacefully after completing the transmission. Their people had survived the long separation through the birth of successive generations. The two who received the travellers knew of the ascent as their elders had taught it to them.
 
-## IX. The daughter of four inheritances
+## IX. What the travellers carried away
 
-Following the voyage, Aparājitā bore Āryadeva a daughter. This reconstruction identifies her with Jaher Era, the later woodland-rights reformer.
+The account of the landing names two recipients. Āryadeva carried away the spiritual discipline of Vālisena. Aparājitā had learnt from Śārdūla to attend to the life of the forest. Both had accepted an obligation to preserve what they had received. The account falls silent on the next transmission.
 
-| Source | Nature of the proposed inheritance |
-| --- | --- |
-| Āryadeva | Human biological ancestry |
-| Aparājitā | Vyom-Yakshini biological ancestry |
-| Vanara cultivator | Spiritual cultivation, not biological parentage |
-| Tendua cultivator | Primal cultivation, not biological parentage |
-
-The daughter appeared predominantly human and displayed an unusual sensitivity to forests and atmospheric conditions. She remained an individual in her own right, not a vessel for another consciousness. Her proposed supernatural ancestry does not prove any particular power, lifespan or political destiny.
-
-Her birth did not resolve the private consequences of the registrar's relationship with Aparājitā. Mṛṇālinī's subsequent life and the possibility of further children remain open.
+A later arrangement of the papers made the woodland reformer the daughter of the registrar and the envoy. Its compiler had brought together the testimony of the voyage and the petitions concerning the commons. The petitions name the waters and trees for which the workers sought protection. They supply no evidence of the parentage of their advocate.
 
 ## X. The grove testimonies of Early Machinery
 
@@ -127,23 +118,18 @@ As industrial activity expanded, woodland communities faced competing claims ove
 
 Her public career is already represented in [The Grove Testimonies](04-sarna-grove-testimonies.md) and the [Register of Persons and Public Acts](14-character-event-register.md). Her recorded draft participation in Grove and Hill Obligations Enter a Legal Roll remains distinct from the proposed association with the Narmada archive of rival grove concessions. Singbonga and Marang Buru remain separate mortal political actors; no common ancestry or meeting is inferred.
 
-Her proposed childhood supplies a private antecedent to that public history. It does not replace the political argument for woodland rights with a claim to supernatural authority. A forest community's rights do not depend on the ancestry of its advocate.
+The right of a household to the spring it maintained had been contested in many places. The island workers put the question to a mining concern that had acquired the premises of a lodging house. The same question reached Narmada in petitions concerning the woodlands below.
 
 ## Closing judgment — Continuity without dominion
 
 The Garudasaur preserved a forest without setting out to preserve a civilization. Its inhabitants preserved cultivation without being able to restore the world of their ancestors. The expedition discovered a country without thereby acquiring it.
 
-Through the proposed genealogy of Jaher Era, antiquity enters the modern world not as an excavated resource or a conquered territory, but as a living inheritance.
-
----
+The question asked by the keepers of the forest survived the occasion of the landing. What had the travellers acquired by reaching a country already inhabited? In the later proceedings the question was asked of those who held a concession.
 
 ## Editorial register (out of universe)
 
-- **Existing setting:** prehistoric Vanaras, articulate Tenduas and Garudasaurs; floating islands and whale-blimp commerce already known in Civilization Dawn; the existing draft of the House of Four Marbles; Jaher Era's Early Machinery political career.
-- **Author-directed additions:** the Garudasaur is the living mountain itself; the forest ascends with its inhabitants and reaches a sky island; the later commercial expedition encounters surviving cultivators who voluntarily entrust cultivation to Āryadeva and Aparājitā for their descendants.
-- **Proposed reconstruction:** the scandal and voyage, the two cultivators' provisional names, their dialogue, and Jaher Era as the daughter of the purohit and Yakshini. No claim is made that the fictional reformer represents a real sacred figure.
-- **Chronology:** the rediscovery and birth should occur sufficiently close to Early Machinery for Jaher Era to be a mortal adult political actor around or after the proposed Year 2,200 threshold. This is a relative placement, not a canonical date. The earlier temple draft is placed in the broad Charter/commercial phase; its relationship to this later episode must be resolved without silently assuming centuries of human longevity.
-- **Open questions:** island coordinates, Garudasaur's ultimate fate, exact mechanism of cultivation, donors' later fate, precise lifetimes, species classification and reconciliation of the guardians' visual forms with existing fauna testimony.
-- **Database boundary:** this is a manuscript-only addition. The existing [Jaher Era character record](../../../../database/characters/character_jaher_era.json) continues to classify her as human and contains no proposed parentage. No character, event, place, manifest, species vocabulary, playable storyline or other structured record is created or changed. Future structured authoring, if separately authorised, must follow [AUTHORING.md](../../../../database/AUTHORING.md).
+- The living mountain, isolation over generations and voluntary transmissions are author-directed. The teachers died peacefully. The exact mechanism, the fate of the Garudasaur and the location of the forest remain open.
+- The seven commercial biographies and the circumstances of the voyage remain draft. The charter may be older than the administration remembered in the later testimony. Do not extend the couple’s lives across commercial periods to harmonise the accounts.
+- The proposed identification of Jaher Era as the child of Āryadeva and Aparājitā is withdrawn. Her parentage, species and any inheritance of cultivation are open. Neither a blood relationship nor reincarnation follows from instruction.
 
-*Related reading:* [From Houses to Nations](10-formation-of-nations.md), [The Two Thousand and Two Hundred Years](13-two-thousand-two-hundred-years.md), [The Grove Testimonies](04-sarna-grove-testimonies.md), and [Register of Persons and Public Acts](14-character-event-register.md).
+See the [register of persons and acts](14-character-event-register.md#vi-the-two-islands) and [the fall of the House](16-the-fall-of-four-marbles.md).

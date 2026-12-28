@@ -38,4 +38,16 @@ Indr, Varuṇa, Mitra and Dyauṣ retain existing celestial identities. Varuṇa
 ## Review questions
 Which later custodians possess traceable testimony? Which sites show genuine earlier phases? Where did a ritual become a political claim? Which anomalies have mundane explanations? Which names identify people, offices, collectives or invocations of existing deities?
 
-**Scope:** Narmada University manuscripts only. No structured canon, timeline, location, game or deployment modifications.
+## Register of transmission
+
+The first custodians were commonly mortal. A recitation could retain the name of a charge long after the voice that first pronounced it was forgotten. The following entries index what the University heard. A conjectured route or miracle remains a question even where the testimony has an entry.
+
+| Collection | Reading in the archive |
+| --- | --- |
+| Hearth and passage | The eleven named bearers retain their draft biographies. The household dispute and the appeal to Indr record distinct acts. No divine appearance follows from the appeal. |
+| Water | Āpas names custodians collectively. Apām Napāt preserves a question about heat over water. The Ṛbhus are makers joined by craft. The Nāsatyas record paired rescue, with individual names unknown. |
+| Boundaries | Nirṛti counsels closure where Manyu favours defence. Rākā concerns public reconciliation and Kuhū the protection of witnesses. These are transmitted duties or observances with no secure personal genealogy. |
+| Foundations | Prajāpati passes between religious officeholders. Skambha preserves questions asked of unusual foundations. The register has no warrant to name a universal builder. |
+| Wilderness and sky | Rudra’s healers and the Maruts’ storm watches preserve contested and collective traditions. The existing celestial records remain distinct from the work of mortal observers. |
+
+Consult [the traditions](../../../../database/mythology/) and [Prajāpati](../../../../database/factions/faction_prajapati.json). The account of a duty is secondary testimony. Individual portraits, proposed tribes of origin and specific disputes retain their editorial labels.

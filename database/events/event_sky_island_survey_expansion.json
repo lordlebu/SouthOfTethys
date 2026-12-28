@@ -6,10 +6,13 @@
   "location": null,
   "participants": [],
   "predecessors": [],
-  "successors": [],
+  "successors": [
+    "event_four_marbles_survey"
+  ],
   "summary": "The University proposes a long expansion from existing whale-blimp routes toward systematic surveys, extraction and industrial transport. The dates and individual firsts remain open.",
   "canon": "draft",
   "sources": [
-    "docs/books/narmada-university/nine-traditions/13-two-thousand-two-hundred-years.md"
+    "docs/books/narmada-university/nine-traditions/13-two-thousand-two-hundred-years.md",
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md"
   ]
 }

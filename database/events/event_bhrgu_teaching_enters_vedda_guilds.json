@@ -5,11 +5,16 @@
   "epoch": null,
   "location": "place_chandraketugarh",
   "participants": [],
-  "predecessors": [],
-  "successors": [],
+  "predecessors": [
+    "event_aurva_garudasaur_blood_teaching"
+  ],
+  "successors": [
+    "event_chandraketugarh_garudasaur_blood_feud"
+  ],
   "summary": "Later inheritors of the eastern Bhṛgu line brought techniques for handling and conserving Garudasaur blood to existing Vedda healing guilds. The University manuscript reports “Garudasura moss” as a Chandraketugarh guild term for that material. The intermediate places and dates remain open.",
   "canon": "draft",
   "sources": [
-    "docs/books/narmada-university/harappan-convergence/19-aurva-urva-and-the-eastern-fire-houses.md"
+    "docs/books/narmada-university/harappan-convergence/19-aurva-urva-and-the-eastern-fire-houses.md",
+    "docs/books/narmada-university/harappan-convergence/24-historical-event-and-witness-register.md"
   ]
 }

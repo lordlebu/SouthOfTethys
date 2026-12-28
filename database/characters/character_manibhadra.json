@@ -1,0 +1,17 @@
+{
+  "id": "character_manibhadra",
+  "type": "character",
+  "name": "Maṇibhadra",
+  "culture": "harappan",
+  "status": "unknown",
+  "roles": [
+    "Harappan financier"
+  ],
+  "notes": "Maṇibhadra came to Four Marbles to consider the employment of Harappan capital on the upper routes. His rivalry with Takṣavarman for the attention of the envoy enters the private account of the negotiations. On the wooded island he saw an occasion for investment. The papers preserve no grant against which he could have advanced the money.",
+  "canon": "draft",
+  "sources": [
+    "docs/books/narmada-university/nine-traditions/15-the-mountain-that-flew.md",
+    "docs/books/narmada-university/nine-traditions/16-the-fall-of-four-marbles.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}

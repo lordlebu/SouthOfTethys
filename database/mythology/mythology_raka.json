@@ -1,0 +1,15 @@
+{
+  "id": "mythology_raka",
+  "type": "mythology",
+  "name": "Rākā",
+  "domain": [
+    "assemblies"
+  ],
+  "aspect": "Settlement of shares at the full moon",
+  "notes": "The allotment of provisions did not end a claim. At the full moon a dissatisfied household could seek reconciliation before the assembly. The comparison with Bhaga concerns the interval between distribution and settlement. The name Rākā may recall a mediator or the gathering itself.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/ancestral-transmissions/boundaries-raka.md",
+    "docs/decisions.md#narmada-university--mortality-offices-and-transmission"
+  ]
+}
