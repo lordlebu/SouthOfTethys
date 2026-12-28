@@ -3,9 +3,16 @@
 Everything canon holds is a **noun**. Pick the right one, write one JSON file, update the
 manifest, run the gate. Four steps, and the gate tells you if you got it wrong.
 
-If you only read one thing: **the folder you choose decides whether your writing reaches the
-game.** Twelve folders are exported into the browser bundle and nine are not, and putting a
-hundred lore entries in an exported folder is the one mistake here with a cost attached.
+## Before writing — trace the claim
+
+1. Start with the existing entity and [source guide](../docs/README.md). Check later explicit
+   owner decisions for corrections. Record source path and section, affected IDs and disposition
+   in the existing decision or TODO entry. Preserve provenance, canon status and source_index.
+2. Keep disputed testimony attributed. Leave unknowns open. A generated book cannot corroborate
+   its input. For a structured chapter, dry-run `python utils/ingest_draft.py <file.md>` before
+   applying reviewed changes. Never promote a draft by proximity to approved material.
+3. Check `BUNDLE` and `NOT_EXPORTED` in [the exporter](../utils/export_canon_bundle.py) before
+   choosing a folder. Check the gates and regenerate affected views after editing.
 
 **Making is not written here any more** (2 October 2026). Materials, items, processes, recipes,
 vehicles and homesteads are the game's own data, in its `data/making/`. Canon gives the world its
@@ -371,7 +378,16 @@ it is a story told, not somebody who was there. The moment it negotiates, travel
 participant, it belongs in `characters/`. This has happened twice, to Owlman and to the Ammonite
 Man, and both times an outside reader noticed before the gate did. The gate checks it now.
 
+**Family links.** Record each supported parent/child pair in both directions. Mirror spouses
+and siblings. Spouse accepts null, one ID or an array. Never fill a missing parent from a
+marriage or siblings from a shared parent. Keep rebirth and divine binding in `reincarnation_of`.
+Preserve explicit era order, place states and coordinates. First appearance supplies no birth date.
+
 ## 3. Update the manifest
+
+For corrections to existing records with unchanged IDs and counts, keep the version and verify
+the export dry run. Use `python utils/update_index.py` to rebuild without a bump. For a minor
+release follow the version and pin steps in [session craft](../.claude/skills/session-craft/SKILL.md).
 
 ```bash
 python utils/update_index.py --bump minor
@@ -414,7 +430,7 @@ python utils/check_playability.py      # can a player actually reach it
 python utils/check_export_boundary.py  # can it reach the game by accident
 ```
 
-All three run in CI and all three must pass. Then regenerate what reads canon:
+All three run in CI and all three must pass. Then regenerate the affected views from this list:
 
 ```bash
 python utils/generate_timeline.py
@@ -473,9 +489,8 @@ check. That is why the templates above are inline in this file.
 **No epoch means every era — and for a place you drew, that is now an error.** Silence reads
 as timeless rather than unplaced, which is deliberate and is what fauna has always meant: a
 crocodile does not belong to an era. It is wrong for a city. So the rule is split. A place
-carrying `coordinates`, an `extent` or a `path` **must** name its `epochs`; everything else may
-stay silent. That narrowness is the point — canon has 22 places it has not located, and dating
-them is not the price of drawing a map.
+or settlement carrying `coordinates`, an `extent`, a `path` or an inherited position through
+`within` **must** name its `epochs`. Unlocated places may stay undated.
 
 **Writing a fixture rather than a story point?** Mark it `"sample": true`. Nothing that is not
 itself a sample may reference it, so it stays deletable.

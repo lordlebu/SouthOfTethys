@@ -13,6 +13,9 @@
     "prince",
     "dark_tantrist"
   ],
+  "relations": {
+    "spouse": "character_manjalaya"
+  },
   "notes": "Debauched son of Pashupati Chakravarthy. Used unicorn sacrifice and dark tantra to open Dwarka Gate and summon Asura princess Manjalaya. Father of the Asura-Tainted Princess.",
   "canon": "primary",
   "sources": [

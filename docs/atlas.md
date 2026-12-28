@@ -14,7 +14,7 @@ Each era below is canon as it stood then. An entity that names no epoch is prese
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
+| regions |  | 9 |
 | places | 20 | 26 |
 | settlements |  | 1 |
 | characters | 9 | 4 |
@@ -59,7 +59,7 @@ graph TD
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
+| regions |  | 9 |
 | places | 21 | 26 |
 | settlements |  | 1 |
 | characters | 8 | 4 |
@@ -125,7 +125,7 @@ graph TD
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
+| regions |  | 9 |
 | places | 26 | 26 |
 | settlements |  | 1 |
 | points of interest | 1 |  |
@@ -178,7 +178,7 @@ graph TD
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
+| regions |  | 9 |
 | places | 29 | 26 |
 | settlements | 1 | 1 |
 | points of interest | 1 |  |
@@ -245,7 +245,7 @@ The id stays `epoch_current` deliberately. Fifty-five entities reference it and 
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
+| regions |  | 9 |
 | places | 82 | 26 |
 | settlements | 1 | 1 |
 | points of interest | 1 |  |
@@ -319,19 +319,19 @@ Drawn from the era's own chart: 66 place(s) and 38 people(s), before the Shatter
 
 | | dated to this era | timeless |
 |---|---:|---:|
-| regions |  | 8 |
+| regions |  | 9 |
 | places | 30 | 26 |
 | settlements | 1 | 1 |
-| field maps | 5 |  |
-| points of interest | 53 |  |
+| field maps | 6 |  |
+| points of interest | 63 |  |
 | characters | 7 | 4 |
-| npcs | 41 |  |
+| npcs | 44 |  |
 | happenings | 36 |  |
 | factions | 4 | 6 |
 | events | 5 | 17 |
 | artifacts |  | 6 |
 | mythology |  | 11 |
-| discoveries | 55 |  |
+| discoveries | 57 |  |
 | field questions | 10 |  |
 | vocabulary | 10 |  |
 | fauna |  | 267 |

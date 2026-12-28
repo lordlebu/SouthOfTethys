@@ -572,3 +572,59 @@ graph LR
 6 character(s), 1 event(s) they appear in, 2 group(s).
 
 **Present in no event of this era:** Kalyani, Vairochana, Vusajc Karthakur.
+
+## Recorded family links
+
+Across eras, including secondary accounts. Parentage is untyped. Drafts and rebirths are excluded.
+
+### Parent → child
+
+- Kavi → Kael
+- Kavik → Aasha
+- Kavik → Mehme
+- Kavik → Shaashak
+- Khadi → Arin
+- Khadi → Mira
+- Khadi → Sarita
+- Lira → Jarek
+- Lira → Varna
+- Manjalaya → Asura-Tainted Princess
+- Orek → iKnaya
+- Orek → Kavik
+- Orek → Sira
+- Orek → Thren
+- Shaashak → Sarita
+- Torin → Jarek
+- Torin → Varna
+- Vara-Ma → iKnaya
+- Vara-Ma → Kavik
+- Vara-Ma → Sira
+- Vara-Ma → Thren
+
+### Siblings
+
+- Arin and Mira
+- Aasha and Mehme
+- Aasha and Shaashak
+- Bela and Ranu
+- iKnaya and Kavik
+- iKnaya and Sira
+- iKnaya and Thren
+- Jarek and Varna
+- Kavik and Sira
+- Kavik and Thren
+- Mehme and Shaashak
+- Sira and Thren
+
+### Spouses
+
+- Arin and Mehme
+- Bela and Meera
+- Khadi and Nila
+- Khadi and Shaashak
+- Lira and Torin
+- Manjalaya and Varunesh
+- Meera and Ranu
+- Mehme and Mira
+- Mehme and Varna
+- Orek and Vara-Ma

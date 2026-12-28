@@ -31,7 +31,10 @@ import json
 import re
 import sys
 from collections import Counter
+from graphlib import CycleError, TopologicalSorter
 from pathlib import Path
+
+from canon_kinship import INVERSE, declarations, edge
 
 # Windows consoles default to cp1252, which cannot encode the status glyphs below.
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -153,6 +156,42 @@ def all_entities() -> dict[str, tuple[Path, dict]]:
             payload = load(f)
             found[payload.get("id", f.stem)] = (f, payload)
     return found
+
+
+def check_kinship(entities):
+    """Check the current canon dataset, without inferring blood ties or dates."""
+    errors, warnings = [], []
+    characters = {key: data for key, (_, data) in entities.items()
+                  if data.get("type") == "character"}
+    links = {}
+    ancestry = TopologicalSorter()
+    for source, kind, target, field in declarations(characters):
+        where = f"{entities[source][0].name}: {field} -> {target}"
+        if target not in characters:
+            errors.append(f"{where}: expected a character")
+        elif target == source:
+            errors.append(f"{where}: self-link")
+        elif characters[target].get("sample"):
+            continue  # The existing sample isolation gate reports this.
+        elif characters[target].get("canon") == "draft":
+            warnings.append(f"{where}: draft target excluded from kinship")
+        elif (source, kind, target) in links:
+            errors.append(f"{where}: duplicate {kind} link")
+        else:
+            links[source, kind, target] = where
+            left, relation, right = edge(source, kind, target)
+            if relation == "children":
+                ancestry.add(right, left)
+
+    for (source, kind, target), where in links.items():
+        inverse = INVERSE[kind]
+        if (target, inverse, source) not in links:
+            warnings.append(f"{where}: missing {target}.relations.{inverse} -> {source}")
+    try:
+        ancestry.prepare()
+    except CycleError as exc:
+        warnings.append("Review untyped ancestry cycle: " + " -> ".join(exc.args[1]))
+    return errors, warnings
 
 
 def walk_refs(node, key=None):
@@ -1011,6 +1050,11 @@ def main() -> int:
                 f"{name}: says v{m.group(1)} and {m.group(2)} entities; the manifest says "
                 f"v{version} and {total}. Update it in the same commit."
             )
+
+    kin_errors, kin_warnings = check_kinship(entities)
+    errors.extend(kin_errors)
+    for message in kin_warnings:
+        print(f"  WARN  {message}")
 
     # --- a rebirth points backwards, and a myth does not attend things -----------------
     #

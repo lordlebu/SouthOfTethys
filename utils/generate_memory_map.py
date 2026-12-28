@@ -17,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from book_nav import nav
 from canon_epochs import load_epochs
+from canon_kinship import declarations, edge
 
 # Windows consoles default to cp1252, which cannot encode the status glyphs below.
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -173,6 +174,23 @@ def main() -> int:
             doc.append(f"**Present in no event of this era:** {', '.join(unplaced)}.")
         doc += [""]
         drawn += 1
+
+    if not args.era:
+        # Cross-era declarations say nothing about who lived at the same time.
+        family = {edge(source, kind, target)
+                  for source, kind, target, _ in declarations(characters)
+                  if target in characters and characters[target].get("canon") != "draft"}
+        doc += ["## Recorded family links", "",
+                "Across eras, including secondary accounts. Parentage is untyped. "
+                "Drafts and rebirths are excluded.", ""]
+        for kind, title in (("children", "Parent → child"), ("siblings", "Siblings"),
+                            ("spouse", "Spouses")):
+            doc += [f"### {title}", ""]
+            for left, relation, right in sorted(family):
+                if relation == kind:
+                    join = " → " if kind == "children" else " and "
+                    doc.append(f"- {characters[left]['name']}{join}{characters[right]['name']}")
+            doc.append("")
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     OUT_MD.write_text("\n".join(doc), encoding="utf-8")
