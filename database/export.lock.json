@@ -3,10 +3,10 @@
   "counts": {
     "fauna": 235,
     "flora": 114,
-    "regions": 9,
-    "field_maps": 6,
-    "points_of_interest": 63,
-    "npcs": 44,
+    "regions": 10,
+    "field_maps": 7,
+    "points_of_interest": 71,
+    "npcs": 47,
     "happenings": 36,
     "sayings": 33,
     "storylines": 3,
@@ -15,9 +15,9 @@
     "vocabulary": 10
   },
   "sha256": {
-    "canon.lock.json": "6bd443cb0237d6ccc1c144811c16b438182514d6593bd849719bb61fc1400cd9",
-    "knowledge.json": "dcb81edf01ebf01df22ed3ac1c4bb3c1a0fc6dc7f1d5f682a2bc8dec19ba4ebb",
-    "places.json": "4c7c76ab5b047d11fc594343a563b1bd1a4432f908793a7ddab3f0892bb5fdf9",
-    "species.json": "bf9d5715c6aceedafa41ddf630524a7755bbf2030aadc29bfd69270d8afda146"
+    "canon.lock.json": "31c1cac3df7d933953d6e41ec2c42f1e30d071be6b8a7a057b8d76b2624c6396",
+    "knowledge.json": "01907d7119f66cd65ab3dde8550c57daaed0dab6f8dff8446e9cedbbc5fcc99d",
+    "places.json": "16433c7f993970dc4cff64853638b8220d5c1c963c3e74771c3df73b798f14ba",
+    "species.json": "078ae3b589661e9013590cadb87bb99a89c60431cbd80d627ee4fb13a85065d6"
   }
 }

@@ -1,0 +1,28 @@
+{
+  "id": "npc_meru_gardener",
+  "type": "npc",
+  "name": "Gandharva Gardener",
+  "role": "cultivator and lake keeper",
+  "found_at": [
+    "poi_meru_lake"
+  ],
+  "would_settle": false,
+  "knows": [],
+  "lines": [
+    {
+      "text": "See how the loose reeds bend. A foot in the margin would close the little channel."
+    },
+    {
+      "text": "We know the green joints and the red cones. However much you have learned, leave the stalks to us."
+    }
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "notes": "The Gandharvas are a distinct people related to the Yakshas. The nature of the relationship is unclassified.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

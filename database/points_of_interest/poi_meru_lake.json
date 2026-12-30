@@ -1,0 +1,24 @@
+{
+  "id": "poi_meru_lake",
+  "type": "point_of_interest",
+  "name": "Valley Lake",
+  "field_map": "field_map_meru_ascent",
+  "kind": "eco_site",
+  "stands": "either",
+  "terrain": [
+    "hills"
+  ],
+  "description": "The Gandharvas tend the margins of a sheltered lake.",
+  "arrival": "A narrow spillway draws water away from the beds. Someone has set loose reeds against it.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "npcs": [
+    "npc_meru_gardener"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

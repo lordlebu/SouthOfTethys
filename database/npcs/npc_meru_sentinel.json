@@ -1,0 +1,28 @@
+{
+  "id": "npc_meru_sentinel",
+  "type": "npc",
+  "name": "Gandharva Sentinel",
+  "role": "watchkeeper",
+  "found_at": [
+    "poi_meru_threshold"
+  ],
+  "would_settle": false,
+  "knows": [],
+  "lines": [
+    {
+      "text": "A path to our door is not leave to cross it. Tell us what brings you from below."
+    },
+    {
+      "text": "You are free to go back to the cave. We keep that way open."
+    }
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "notes": "The Gandharvas are a distinct people related to the Yakshas. The nature of the relationship is unclassified.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

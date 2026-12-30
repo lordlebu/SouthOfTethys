@@ -1,0 +1,24 @@
+{
+  "id": "poi_meru_terrace",
+  "type": "point_of_interest",
+  "name": "Guardians’ Terrace",
+  "field_map": "field_map_meru_ascent",
+  "kind": "settlement",
+  "stands": "either",
+  "terrain": [
+    "hills"
+  ],
+  "description": "The custodians receive visitors above the lake.",
+  "arrival": "The watchkeeper leaves a space at the edge of the gathering. Beyond it the cultivators are at work.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "npcs": [
+    "npc_meru_keeper"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}
