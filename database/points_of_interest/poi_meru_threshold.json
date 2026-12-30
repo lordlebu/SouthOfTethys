@@ -1,0 +1,27 @@
+{
+  "id": "poi_meru_threshold",
+  "type": "point_of_interest",
+  "name": "Mist Passage",
+  "field_map": "field_map_meru_ascent",
+  "kind": "travel_node",
+  "stands": "either",
+  "terrain": [
+    "mountains"
+  ],
+  "description": "The cave approach and the boundary of hospitality are distinct.",
+  "arrival": "Light catches the damp edge of the stone. A voice asks you to wait.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "npcs": [
+    "npc_meru_sentinel"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ],
+  "discoveries": [
+    "discovery_meru_passage"
+  ]
+}

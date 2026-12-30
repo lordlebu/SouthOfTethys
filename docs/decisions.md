@@ -1892,3 +1892,11 @@ descent or reincarnation.
   and primal cultivation respectively. Jaher Era’s public career stands independently of
   the withdrawn genealogy. Her species, biological parents and any cultivation remain open.
   No testimony here settles the cause of the Shattering.
+
+## Meru second commission
+
+The University may send a later party up from the passage beside Base Camp and back by the same way. Woodland, alpine camps, snow ridges, the high cave and the concealed valley are real places. The northern scar remains a viewpoint. The route has no surveyed world coordinates. The cause of the Shattering and the nature of the concealment remain open.
+
+The Gandharvas are a distinct people related to the Yakshas. No biological classification or precise kinship is implied. They share custodial authority with a later holder of the title Mariçi. Conduct and a direct assessment both matter. Entry, hospitality and a gift are separate decisions.
+
+True Soma survives in the valley. Descent from the lost northern stand remains unproven. Visitors may receive a voluntary gift in custody but may never harvest, buy, sell or barter it. The two foothill encounter sites and the glass-herbalists’ single-stalk permission remain unchanged. [Volume XIII](books/narmada-university/13-hidden-valley-of-meru.md) describes possible outcomes, without presuming a successful expedition.

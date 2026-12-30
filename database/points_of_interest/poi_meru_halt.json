@@ -1,0 +1,21 @@
+{
+  "id": "poi_meru_halt",
+  "type": "point_of_interest",
+  "name": "Sheltered Halt",
+  "field_map": "field_map_meru_ascent",
+  "kind": "wilderness",
+  "stands": "either",
+  "terrain": [
+    "forest"
+  ],
+  "description": "A fold in the wooded slope screens a resting place.",
+  "arrival": "The wind passes over the branches. Here the stones beside the stream are dry.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

@@ -147,8 +147,9 @@ Keep these questions open without filling missing fields from a schema default.
       cultivation. The old human classification is withdrawn. Neither teacher is a parent or
       former incarnation. Keep the workers’ petition distinct from an appearance at the archives.
 - [ ] Establish the epoch of the first Mariçi and the identity of any later holder. The
-      Gandharva community, high valley and surviving Soma population remain proposals. The
-      institution and place schemas lack draft status. Keep the proposals in the draft inquiry.
+      [second commission](../docs/decisions.md#meru-second-commission) establishes the sanctuary.
+      Leave the nature of Gandharva kinship, the mechanism of concealment and the descent of
+      the valley plants open. No particular expedition outcome is established.
 - [ ] Resolve the date of Takshak’s reign, Daedrasura’s conflicting first appearance and
       Owlman’s early attribution only from further evidence. No placement for the old court.
 - [ ] The two island positions, the interval between charter and voyage, and the Garudasaur’s

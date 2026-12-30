@@ -1,0 +1,34 @@
+{
+  "id": "field_map_meru_ascent",
+  "type": "field_map",
+  "name": "Meru Ascent",
+  "region": "region_meru_ascent",
+  "seed_biomes": [
+    "forest",
+    "hills",
+    "mountains"
+  ],
+  "scale": "large",
+  "points_of_interest": [
+    "poi_meru_woodland",
+    "poi_meru_halt",
+    "poi_meru_alpine",
+    "poi_meru_ridge",
+    "poi_meru_high_cave",
+    "poi_meru_threshold",
+    "poi_meru_lake",
+    "poi_meru_terrace"
+  ],
+  "neighbours": [],
+  "arrives_at": "poi_meru_woodland",
+  "arrival": "The trees close behind the camp. The sound of the water stays with you.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "notes": "A later commission on foot. Enter and return beside Meru Base Camp. No passage crosses the broken north face. The valley route is concealed and entry depends on hospitality. This itinerary assigns no world coordinates.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

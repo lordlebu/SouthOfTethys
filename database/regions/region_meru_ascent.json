@@ -1,0 +1,18 @@
+{
+  "id": "region_meru_ascent",
+  "type": "region",
+  "name": "Upper Meru",
+  "continent": "jambhudweepa",
+  "bestiary_region": "narmada-vindhya",
+  "biomes": [
+    "forest",
+    "hills",
+    "mountains"
+  ],
+  "notes": "The mountain country reached by the later University commission. The chart of the old workings does not locate these paths in the present age.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

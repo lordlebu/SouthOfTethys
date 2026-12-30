@@ -1,0 +1,33 @@
+{
+  "id": "npc_meru_keeper",
+  "type": "npc",
+  "name": "Mariçi",
+  "role": "holder of the guardianship",
+  "found_at": [
+    "poi_meru_terrace"
+  ],
+  "would_settle": false,
+  "knows": [
+    "discovery_meru_charge"
+  ],
+  "lines": [
+    {
+      "text": "I received this charge from another. The name belongs to the keeping.",
+      "gives": [
+        "discovery_meru_charge"
+      ]
+    },
+    {
+      "text": "A promise may be mine to offer. The beds are in the cultivators’ care, and their refusal stands."
+    }
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "notes": "A later custodian. The title does not imply blood descent or identity with the guardian defeated by Indra.",
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

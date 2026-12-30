@@ -47,4 +47,4 @@ All nineteen individuals in the Nine Houses register are mortal political actors
 Volumes IX–XII reconstruct Deep Antiquity. [Volume XII’s register](12-reclamation-of-jambhudweepa.md#editorial-extraction-register-out-of-universe) preserves the original draft handoff. The events and reciprocal edges are already indexed.
 
 ## Proposed field expedition (Volume XIII)
-[The Hidden Valley of Meru and the Guardians of Soma](13-hidden-valley-of-meru.md) distinguishes the established foothill journey and the succession of Mariçi from the proposed expedition and Gandharva sanctuary. See also [the two islands](nine-traditions/14-character-event-register.md#vi-the-two-islands) for the House of Four Marbles and the separate forest testimony.
+[The Hidden Valley of Meru and the Guardians of Soma](13-hidden-valley-of-meru.md) distinguishes the established foothill journey, the sanctuary and the succession of Mariçi from the possible outcomes of the later commission. See also [the two islands](nine-traditions/14-character-event-register.md#vi-the-two-islands) for the House of Four Marbles and the separate forest testimony.

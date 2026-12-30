@@ -1,0 +1,26 @@
+{
+  "id": "discovery_meru_passage",
+  "type": "discovery",
+  "name": "The Boundary in the Mist",
+  "discipline": "geography",
+  "found_at": [
+    "poi_meru_threshold"
+  ],
+  "levels": [
+    {
+      "prompt": "A path to our door is not leave to cross it. Tell us what brings you from below.",
+      "entry": "The sentinel distinguished the way through the stone from permission to go further."
+    },
+    {
+      "entry": "From this side I can trace the way back to the cave. I cannot tell what hid it on the approach."
+    }
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

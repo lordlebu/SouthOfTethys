@@ -1,0 +1,21 @@
+{
+  "id": "poi_meru_woodland",
+  "type": "point_of_interest",
+  "name": "Woodland Passage",
+  "field_map": "field_map_meru_ascent",
+  "kind": "travel_node",
+  "stands": "either",
+  "terrain": [
+    "forest"
+  ],
+  "description": "A path beside Base Camp leaves the scar well to one side.",
+  "arrival": "The stream divides around the roots of a tree. A track on either bank leads towards the alpine grass. The same passage takes you home.",
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

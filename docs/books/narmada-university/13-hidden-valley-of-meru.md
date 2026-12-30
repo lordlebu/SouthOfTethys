@@ -11,9 +11,9 @@ The oldest accounts of Soma are particular about its country: the upper northern
 
 What survives is a small, leafless shrub, *Ephedra merui*, its green stalks jointed and its cones red in season. The known remnants stand on the exposed western shelf and the sheltered eastern slope below Meru. The Aravali glass-herbalists tend the knowledge of its use. Their practice is the three pressings, at dawn, noon and dusk, for need rather than sale. The drink borrows wakefulness and relief from hunger, cold and weariness; it does not abolish the debt that follows.
 
-The University has no verified living population on Meru itself. But certain stories, gathered here as a proposed reconstruction rather than as established testimony, suggest that not all of its old ecology was lost. They speak of a lake above the snow, a people who tend a garden without claiming it, and a guardian once punished for wishing to possess the very plant he now protects.
+The first survey ended where the rock fell away. In a valley reached through the high cave, the Gandharvas tend another stand of true Soma. Its existence tells us little of the descent of the plants. A root may live where the account of its journey has been lost.
 
-The commission asks whether such a sanctuary might exist. It must not assume its existence merely because an expedition has been commissioned.
+The party setting out from below has heard only conflicting reports. A commission to enquire is no assurance that the keepers will admit it.
 
 ## I. The two pages of Ila
 
@@ -45,7 +45,7 @@ The High Camp of Narmada is another place entirely: Marn's seasonal household of
 
 ## IV. The seven stages of the mountain road
 
-The following itinerary is a proposed sequence of places, not a surveyed route. Only the foothill approach and its known sites have established records. No present-day coordinates, distances or new transport links are asserted.
+The mountain passage begins beside Base Camp. It returns there without crossing the northern scar. The following itinerary gives the order of the country traversed, without assigning surveyed coordinates.
 
 | Stage | Country | Work of the party |
 | --- | --- | --- |
@@ -75,11 +75,11 @@ In the proposed sanctuary account, snow-covered ridges enclose a surprisingly mi
 
 Its survival could be explained by an isolated refugial microclimate, sheltered drainage and protection from mining, perhaps assisted by unusual currents of Prāṇa Vāyu. Unfamiliar crystalline deposits might be associated with those currents, but an association is not proof of causation. Whether the valley is physically concealed or connected to an anomalous spatial passage remains unresolved. No Dwarka Gate or new realm is established by this proposal.
 
-If the plants are indeed remnants of the original Meru population, the discovery would qualify the University's accepted account without making the destruction of the north face untrue. The identity, continuity and condition of the population would still need evidence. Drawings, observations and permitted testimony are valuable independently of a collected specimen.
+The valley shrubs are true Soma. Whether their forebears grew on the lost northern face remains an open question.
 
 ## VII. The keepers of the lake
 
-The Gandharvas are proposed as the active custodians of the sanctuary. They have a life independent of the visitor: cultivation, watchkeeping, ceremonial memory, water stewardship and relations with neighbouring communities.
+The Gandharvas, a people related to the Yakshas, keep the sanctuary. Their days are occupied with cultivation, watchkeeping, ceremonial memory, the care of water and relations with neighbouring communities.
 
 | Office or occupation | Responsibility |
 | --- | --- |
@@ -89,7 +89,7 @@ The Gandharvas are proposed as the active custodians of the sanctuary. They have
 | Keeper of songs | Preserve oral histories, promises and ceremonial knowledge. |
 | Envoy | Interpret the terms of hospitality and speak with visitors. |
 
-These functions do not imply five castes or a fixed political constitution. The Gandharvas may disagree among themselves about visitors, exchange and the preservation of their country. Their precise biology, lineage and relationship to other celestial and nonhuman peoples remain undetermined. The University must not classify them simply from their name.
+These functions imply neither castes nor a fixed constitution. A keeper of the lake may object where a watchkeeper would welcome a guest. The nature of the kinship with the Yakshas remains unrecorded.
 
 Their authority is exercised alongside Mariçi's. He may speak for access, but he cannot convert the shared sanctuary into private property. The cultivators' refusal and the lake keepers' objections have standing.
 
@@ -115,9 +115,9 @@ This passage is newly composed for the manuscript, not a recovered quotation.
 
 The party's purpose, its conduct towards the Gandharvas, its respect for boundaries and its honesty should determine what kind of relationship it can establish. Trust is not the same as a right to harvest.
 
-A trusted visitor might be offered a small gift. A visitor whose intentions remain uncertain might be asked to assist with the sanctuary's work, bring a message or accept an agreement of restricted exchange. Permission may be withheld even from a well-disposed party if the living plants cannot spare anything.
+A trusted visitor might be offered a small gift. The cultivators may withhold it even from a well-disposed party if the living plants cannot spare anything.
 
-A proposed distinction must be made between the Aravali glass-herbalists and Mariçi's institution. The former never sell Soma; the current botanical record likewise states that it is never traded. A future sanctuary-authorized purchase or barter is an editorial possibility, not an existing exception. Until the owner explicitly approves that change, the manuscript's preferred routes are gift and custodial service without a price placed upon the plant. Service is not a guarantee of a reward.
+The visitor may carry only what the keepers freely entrust. No guest cuts a stalk. Neither coin, goods nor service can purchase an exception. A party may help at the water and go home with nothing more than a better account of the lake.
 
 The party may accept a limit, decline a bargain, request time to consider or leave empty-handed. A hostile party may be refused access or required to withdraw. Taking the plant against the wishes of its keepers is a breach of the sanctuary, not a second form of legitimate acquisition.
 
@@ -143,17 +143,17 @@ A manuscript returned with empty hands and all its witnesses alive is still a ma
 
 ## Editorial register (out of universe)
 
-**Scope.** This is a new proposed narrative volume, not a replacement for existing canon, a completed player expedition, or an implementation specification. Pinaka & Gandiv should culminate in the full ascent, sanctuary encounter and extraction only after its constituent systems are established. Ila's existing foothill observation and vigil remain independent and valid.
+**Scope.** The route and its custodians are established by the [second commission ruling](../../decisions.md#meru-second-commission). Dialogue, individual choices and the outcome of a particular journey remain reconstructions.
 
 ### Canon and proposed additions
 
 | Established testimony | Proposed here, pending review |
 | --- | --- |
-| True Soma is *Ephedra merui*. Its known habitats are the protected western and eastern foothill sites. | A surviving high-altitude sanctuary; possible population continuity and habitat mechanisms. |
-| Republic excavation and the Shattering destroyed the known upper north-face habitat. | A high cave, summit route, secluded lake and additional camps; no surveyed coordinates. |
+| True Soma survives in the valley. Only the two protected foothill habitats admit field collection. | Continuity with the lost stand and the conditions sustaining it. |
+| The northern beds were lost. The woodland, alpine camps, snow ridges, cave and valley are reached from beside Base Camp. | The nature of the concealment and any surveyed geography. |
 | Meru Base Camp and the S1 foothills field map exist; Ila's party walks south from The Rail-Head. The passenger railway has a foothill terminus. | Seasonal camp enlargement and a caravan-supported later expedition, with wagon left below. No change to the existing foot transfer. |
-| Glass-herbalist permission, a single stalk, sealed unpressed transport and the Atelier vigil are established. Soma is never traded. | Gandharva custodial offices, the later guardian’s local authority, and a gift/service relationship. Paid exchange is explicitly unresolved. |
-| Indra defeated the first Yaksha guardian. Mariçi is a continuing office. | The epoch, the terms of judgment and a later keeper’s meeting with the expedition remain open. |
+| The glass-herbalists permit one foothill stalk. The valley allows only voluntary custodial gifts. Soma is never traded. | Particular negotiations and their outcome. |
+| Indra defeated the first Yaksha guardian. A later Mariçi shares authority with the Gandharvas, a people related to the Yakshas. | The epoch of the defeat, exact kinship and personal histories. |
 
 ### Pinaka & Gandiv — narrative integration (non-binding game handoff)
 
@@ -196,10 +196,10 @@ Shankar N. Kashyap, *Harappa: The Lure of Soma* (2013), as identified in the own
 ### Open editorial questions
 
 - Does the sanctuary lie in an isolated physical basin or beyond an anomalous passage, and under what conditions can it be approached?
-- What is the Gandharvas' biological and cultural classification, and what is their relationship to the Yaksha?
+- What form does the kinship between the Gandharvas and Yakshas take?
 - In which epoch did Indra's judgment occur?
 - Is the sanctuary's population demonstrably continuous with the lost north-face population?
-- Is authorized paid exchange ever to be allowed, or must all distribution remain gifts and permitted non-commercial custody?
+- Which responsibilities would the custodians ask of a particular party entrusted with a gift?
 - How should the larger expedition connect to the established S1 foothill journey and the game's later caravan and camp systems?
 
 The undated defeat and the proposed inquiry have separate records. The foothill witness is [Ila](../../../database/npcs/npc_ila.json), distinct from [Ilā of the migration households](../../../database/characters/character_ila.json). No ascent, new harvest or sale is established.

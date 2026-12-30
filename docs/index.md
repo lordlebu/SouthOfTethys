@@ -530,7 +530,7 @@ _Draft history for editorial review._
 ## The Proposed Inquiry Beyond Meru Base Camp
 _Draft history for editorial review._
 **Epoch:** Post-Cataclysmic Era (The Great Shattering)
-**Summary:** The University proposes a search for surviving Soma above the established foothill route. The account imagines Gandharva water keepers, cultivators and watchkeepers sharing authority with a later Mariçi. Neither entry nor a grant of plants is attested.
+**Summary:** The University proposes a second commission to investigate the high country above Base Camp. The route and the sanctuary exist. Entry, an accord, a gift and even a successful return remain contingent outcomes of the proposed journey.
 
 ## The Night of Red Teeth
 **Epoch:** Post-Cataclysmic Era (The Great Shattering)
