@@ -1,0 +1,26 @@
+{
+  "id": "discovery_meru_reeds",
+  "type": "discovery",
+  "name": "Reeds at the Outlet",
+  "discipline": "botany",
+  "found_at": [
+    "poi_meru_lake"
+  ],
+  "levels": [
+    {
+      "prompt": "See how the loose reeds bend. A foot in the margin would close the little channel.",
+      "entry": "The gardener showed me where the loose reeds bend with the current."
+    },
+    {
+      "entry": "The channel runs between the beds. We can see the flow from the dry bank without treading on the margin."
+    }
+  ],
+  "epochs": [
+    "epoch_post_cataclysm"
+  ],
+  "canon": "secondary",
+  "sources": [
+    "docs/books/narmada-university/13-hidden-valley-of-meru.md",
+    "docs/decisions.md#meru-second-commission"
+  ]
+}

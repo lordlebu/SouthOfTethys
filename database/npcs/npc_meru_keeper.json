@@ -7,10 +7,15 @@
     "poi_meru_terrace"
   ],
   "would_settle": false,
-  "knows": [],
+  "knows": [
+    "discovery_meru_charge"
+  ],
   "lines": [
     {
-      "text": "I received this charge from another. The name belongs to the keeping."
+      "text": "I received this charge from another. The name belongs to the keeping.",
+      "gives": [
+        "discovery_meru_charge"
+      ]
     },
     {
       "text": "A promise may be mine to offer. The beds are in the cultivators’ care, and their refusal stands."

@@ -20,5 +20,8 @@
   "sources": [
     "docs/books/narmada-university/13-hidden-valley-of-meru.md",
     "docs/decisions.md#meru-second-commission"
+  ],
+  "discoveries": [
+    "discovery_meru_reeds"
   ]
 }

@@ -4,7 +4,7 @@ Guidance for Claude Code working in this repository.
 
 ## Repository map
 
-Canon lives in `database/`. Its manifest records **v3.16.0, 1115 entities**.
+Canon lives in `database/`. Its manifest records **v3.16.0, 1118 entities**.
 The sibling game owns mechanics, making, presentation and player state.
 
 - [Database architecture](database/README.md) and [authoring](database/AUTHORING.md)

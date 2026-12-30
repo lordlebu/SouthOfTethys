@@ -7,10 +7,15 @@
     "poi_meru_lake"
   ],
   "would_settle": false,
-  "knows": [],
+  "knows": [
+    "discovery_meru_reeds"
+  ],
   "lines": [
     {
-      "text": "See how the loose reeds bend. A foot in the margin would close the little channel."
+      "text": "See how the loose reeds bend. A foot in the margin would close the little channel.",
+      "gives": [
+        "discovery_meru_reeds"
+      ]
     },
     {
       "text": "We know the green joints and the red cones. However much you have learned, leave the stalks to us."

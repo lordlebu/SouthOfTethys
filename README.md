@@ -8,7 +8,7 @@ South of Tethys is a story-as-code worldbuilding engine for Jambhudweepa, an isl
 forests and routes change across six eras. The archive follows people, places and living lineages
 from the age of the Vanaras to the country that survived the Great Shattering.
 
-**v3.16.0 · 1115 entities · indexed structured records**
+**v3.16.0 · 1118 entities · indexed structured records**
 
 The [manifest](database/index.json) includes draft records and retained fixtures.
 

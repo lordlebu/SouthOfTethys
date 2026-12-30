@@ -7,10 +7,15 @@
     "poi_meru_threshold"
   ],
   "would_settle": false,
-  "knows": [],
+  "knows": [
+    "discovery_meru_passage"
+  ],
   "lines": [
     {
-      "text": "A path to our door is not leave to cross it. Tell us what brings you from below."
+      "text": "A path to our door is not leave to cross it. Tell us what brings you from below.",
+      "gives": [
+        "discovery_meru_passage"
+      ]
     },
     {
       "text": "You are free to go back to the cave. We keep that way open."
